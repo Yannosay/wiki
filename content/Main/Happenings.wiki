@@ -1,10 +1,10 @@
-{{Spoiler warning|This article describes all 32 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
-'''Happenings''' are the 32 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=whale yannosay.com/nowhere?happening=whale].
+{{Spoiler warning|This article describes all 45 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
+'''Happenings''' are the 45 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=whale yannosay.com/nowhere?happening=whale].
 
 In the tables, "Loose" means that the digits can be picked up and thrown.
 
 == Common ==
-Each has a chance of about 4.5 %.
+Each has a chance of about 3.4 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do !! Loose
 |-
@@ -39,10 +39,20 @@ Each has a chance of about 4.5 %.
 | [https://yannosay.com/nowhere?happening=watcher watcher] || The 0 opens an eye and looks at the pointer || Click to make it blink || No
 |-
 | [https://yannosay.com/nowhere?happening=glitch glitch] || The picture tears for a moment and acts as if nothing happened || Click a digit to tear it again || No
+|-
+| [https://yannosay.com/nowhere?happening=sand sand] || The digits are made of sand. They burst where they land, and the sand runs over the words and buttons and piles up for good || Drop a digit. Push the sand, or hold the mouse button to scoop it up. After 7 seconds without a touch, the last 4 falls by itself || Yes
+|-
+| [https://yannosay.com/nowhere?happening=jelly jelly] || The digits are made of jelly and wobble || Brush past them, or pull one || No
+|-
+| [https://yannosay.com/nowhere?happening=departures departures] || The digits become a split-flap departure board. It flips to an airport code and ends at 404: "This page has been cancelled." || Click a digit for the next connection || No
+|-
+| [https://yannosay.com/nowhere?happening=clock clock] || The 0 is a clock that shows the real time || Click a digit to let a whole day pass || No
+|-
+| [https://yannosay.com/nowhere?happening=sonar sonar] || It is dark. Sound waves make things visible for a moment || Click to send a wave || No
 |}
 
 == Uncommon ==
-Each has a chance of about 2.3 %.
+Each has a chance of about 1.7 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do !! Loose
 |-
@@ -54,9 +64,9 @@ Each has a chance of about 2.3 %.
 |-
 | [https://yannosay.com/nowhere?happening=snowfall snowfall] || It snows, and snow settles on the digits || Shake a digit to get rid of the snow || Yes
 |-
-| [https://yannosay.com/nowhere?happening=premiere premiere] || Two spotlights search the stage, find the 404 and give it its premiere, with camera flashes || Watch || No
+| [https://yannosay.com/nowhere?happening=premiere premiere] || Two spotlights search the stage, find the 404 and stay on it || Watch || No
 |-
-| [https://yannosay.com/nowhere?happening=leader leader] || An old film countdown runs with scratches and dust. The film is a 404 || Watch || No
+| [https://yannosay.com/nowhere?happening=leader leader] || An old film countdown runs. The film is a 404, and its scratches and dust stay || Watch || No
 |-
 | [https://yannosay.com/nowhere?happening=rally rally] || The digits were always two paddles and a ball. They play to 4 points || Move the pointer up and down to play the left 4 || No
 |-
@@ -64,24 +74,51 @@ Each has a chance of about 2.3 %.
 |-
 | [https://yannosay.com/nowhere?happening=fireflies fireflies] || The light goes out. Fireflies find the digits and trace their shape || Click to scare them away for a moment || No
 |-
-| [https://yannosay.com/nowhere?happening=dust dust] || The digits are made of dust and put themselves together again || Wave the pointer through them || No
+| [https://yannosay.com/nowhere?happening=dust dust] || The digits turn to dust and stay that way. A gust of wind passes now and then || Wave the pointer through them, and they put themselves together again || No
+|-
+| [https://yannosay.com/nowhere?happening=reflection reflection] || The page is mirrored in still water, and drops fall into it || Touch the water to make waves, or click a digit to let more drops fall || No
+|-
+| [https://yannosay.com/nowhere?happening=rain rain] || Rain lands on the digits, the words and the buttons. The pointer carries an umbrella || Keep something dry, or click a digit to make lightning || No
+|-
+| [https://yannosay.com/nowhere?happening=snake snake] || A snake lives between the digits and plays by itself || Click to put down food, or steer with the arrow keys or {{Key|W}} {{Key|A}} {{Key|S}} {{Key|D}} || No
+|-
+| [https://yannosay.com/nowhere?happening=bubbles bubbles] || The 0 blows soap bubbles || Blow them away with the pointer, click one to pop it, or click a digit for more || No
 |}
 
 == Rare ==
-Each has a chance of about 0.9 %.
+Each has a chance of about 0.7 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do
 |-
-| [https://yannosay.com/nowhere?happening=cat cat] || A pixel cat walks in, jumps on the 0, sits down and pushes the last 4 off, bit by bit || Click the 0 to scare it away
+| [https://yannosay.com/nowhere?happening=cat cat] || A pixel cat moves in and stays. It walks, jumps, washes, sleeps, pounces at the pointer and [[#The cat|pushes digits and words down]] || Pick it up, carry it, throw it or pet it
 |-
 | [https://yannosay.com/nowhere?happening=abduction abduction] || A pixel flying saucer takes the 0 with a beam, has a look at it and brings it back || Grab the 0 while it is in the beam, and they leave with nothing
 |-
 | [https://yannosay.com/nowhere?happening=collapse collapse] || The hole in the 0 turns into a black hole that pulls in the digits and the text. The bent light is really calculated, ray by ray || Watch
 |-
-| [https://yannosay.com/nowhere?happening=nighttrain nighttrain] || The last train of the night passes at the bottom and shakes the digits. About one lit window in twenty holds a cat || Look for the cats
+| [https://yannosay.com/nowhere?happening=nighttrain nighttrain] || The last train of the night passes on a rail at the bottom and shakes the digits. The rail stays, but no other train comes. About one lit window in twenty holds a cat || Look for the cats
 |-
 | [https://yannosay.com/nowhere?happening=whale whale] || A whale made of stars swims past behind the digits for about half a minute and lifts them a little || Watch
+|-
+| [https://yannosay.com/nowhere?happening=aurora aurora] || Northern lights appear behind the digits and come closer where the pointer is || Click a digit to make them brighter and faster for a moment
+|-
+| [https://yannosay.com/nowhere?happening=eclipse eclipse] || The 0 becomes a sun, and something dark moves in front of it until only the corona is left || Click a digit to shorten the wait
+|-
+| [https://yannosay.com/nowhere?happening=encounter encounter] || "A wild 404 appears!" A battle like in a role-playing game, and a nod to [[SOREDA]] || Choose [[#The encounter|Fight, Light, Item or Run]]
+|-
+| [https://yannosay.com/nowhere?happening=tetromino tetromino] || The 404 is stacked from falling blocks || Click a digit to knock it over. It is then stacked again
 |}
+
+=== The cat ===
+The cat always lands on its feet: on a digit, a word, a button or the floor. A click pets it, and hearts appear. A digit that is put back in its place stays there until the cat comes by again. A fallen word returns when it is clicked.
+
+=== The encounter ===
+{{Spoiler begin|How the battle can end}}
+* '''Fight''' weakens the 404 until it falls over: "You gain 404 XP. The page is still gone."
+* '''Light''' helps it. After three lights: "The 404 is not lost any more. It joins you!" It adds a hint: "You just have to find something."
+* '''Item''' uses your only item, a broken link: "It leads here."
+* '''Run''' leads to the main page: "Got away safely!"
+{{Spoiler end}}
 
 == Legendary ==
 {{Spoiler begin|liftoff, 1 in 404}}

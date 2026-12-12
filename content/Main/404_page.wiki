@@ -5,7 +5,7 @@
 | image = Screenshot_404_collapse.png
 | caption = The happening "collapse"
 | label1 = Appears at | data1 = Any address that does not exist
-| label2 = Happenings | data2 = 32
+| label2 = Happenings | data2 = 45
 | label3 = Rarest | data3 = 1 in 404
 | below = [https://yannosay.com/nowhere Visit a missing page]
 }}
@@ -13,15 +13,15 @@ The '''404 page''' of [[yannosay.com]] appears at any address that does not exis
 
 == Happenings ==
 {{Main|Happenings}}
-There are 32 '''happenings'''. One is picked at random on each visit, and the last eight you saw are skipped, so you keep getting new ones.
+There are 45 '''happenings'''. One is picked at random on each visit, and the last 12 you saw are skipped, so you keep getting new ones.
 {| class="wikitable"
 ! Rarity !! Number !! Chance for each one per visit
 |-
-| Common || 16 || About 4.5 %
+| Common || 21 || About 3.4 %
 |-
-| Uncommon || 10 || About 2.3 %
+| Uncommon || 14 || About 1.7 %
 |-
-| Rare || 5 || About 0.9 %
+| Rare || 9 || About 0.7 %
 |-
 | Legendary || 1 || 1 in 404
 |}
@@ -31,7 +31,7 @@ The chances apply when nothing is skipped. The legendary happening is drawn sepa
 * Normally the digits stand still. You can only pick them up and throw them in happenings where they are visibly loose.
 * If something goes wrong, the plain page stays.
 * If your system asks for reduced motion, only the calm happenings "rewrite" and "dial" appear.
-* The digits floated for the first time on 18 November 2026. The 32 happenings came with the relaunch on 12 December 2026.
+* The digits floated for the first time on 18 November 2026. The first 32 happenings came with the relaunch on 12 December 2026, and 13 more followed on 13 December.
 
 {{Spoiler begin|How to see a certain happening}}
 Add <code>?happening=</code> and the name to any missing address, for example <code><nowiki>https://yannosay.com/nowhere?happening=whale</nowiki></code>. All names are listed in [[Happenings]].

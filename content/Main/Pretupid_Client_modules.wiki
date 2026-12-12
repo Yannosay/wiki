@@ -1,4 +1,4 @@
-This is a list of the '''modules of [[Pretupid Client]]'''. The public source code has 51 modules {{As of}}. The website of Pretupid names 45, so its text may be older than the source.<ref>{{Cite web |url=https://github.com/Yannosay/pretupid/tree/main/pretupid-client |title=Pretupid Client |website=GitHub |access-date=12 December 2026}}</ref> Descriptions are the ones shown in the game. The ID is the name that server owners use in their rules.
+This is a list of the '''modules of [[Pretupid Client]]'''. The public source code has 51 modules {{As of}}.<ref>{{Cite web |url=https://github.com/Yannosay/pretupid/tree/main/pretupid-client |title=Pretupid Client |website=GitHub |access-date=12 December 2026}}</ref> Descriptions are the ones shown in the game. The ID is the name that server owners use in their rules.
 
 Each module has its own settings page and can get a key to switch it on and off. Only Zoom, Screenies and Cinematic Studio are on from the start.
 

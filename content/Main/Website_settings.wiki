@@ -1,7 +1,9 @@
 The '''settings''' of [[yannosay.com]] open with the gear in the header of every page.
 
 == Dynamic Cursor ==
-"Replaces your mouse cursor with a glass one." The cursor reacts to links and text. It is off by default and only for devices with a mouse. The choice is saved in the browser.
+"Turns your mouse cursor into a drop that stretches, wraps around buttons and gives way when you click." The drop is white and inverts what is beneath it. It becomes a line over text and grows on larger things such as cards. It is off by default and only for devices with a mouse. The choice is saved in the browser.
+
+Until 13 December 2026, the setting showed a glass cursor instead.
 
 == Language ==
 The website is available in English and German. The setting is marked as experimental. Both languages use the same addresses, and the choice is kept in a cookie.

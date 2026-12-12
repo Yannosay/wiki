@@ -15,7 +15,7 @@
 
 == Pages ==
 === Main page ===
-The opening screen shows the wordmark over a night landscape with twinkling stars, a shooting star, a crescent moon and mountain ridges. The layers move at different speeds when you scroll, and follow the mouse slightly. Below it are the current projects, an index of the studio and the latest news.
+The opening screen shows the wordmark over a night landscape with twinkling stars, a shooting star, a crescent moon and mountain ridges. The layers move at different speeds when you scroll. Below it are the current projects, an index of the studio and the latest news.
 
 === Explore ===
 Cards in three groups lead straight to the products. A card shows only a logo. Resting the mouse on it moves the logo up and fades in a tagline and a description.
@@ -44,7 +44,7 @@ Lists everything the studio makes and where to follow along, and answers common 
 
 == Finding more ==
 * Any address that does not exist leads to the [[404 page]], where something different happens on every visit.
-* The [[Website settings|settings]] include a glass cursor and the language.
+* The [[Website settings|settings]] include a [[Website settings#Dynamic Cursor|dynamic cursor]] and the language.
 * The file [[btw.txt]] hints at pages that are not linked anywhere.
 
 == Gallery ==
