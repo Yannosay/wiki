@@ -1,0 +1,75 @@
+{{Infobox
+| class = infobox-dark
+| title = Yannosay Harmony
+| subtitle = Digital audio workstation
+| image = Harmony_icon.png
+| imagesize = 130x130px
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = First release | data2 = 0.0.1-alpha (9 November 2026)
+| label3 = Latest release | data3 = 0.0.3-alpha (12 November 2026)
+| label4 = Platform | data4 = Windows 10 and 11, 64-bit
+| label5 = Written in | data5 = C++20 with JUCE 8
+| label6 = Plugin formats | data6 = VST3, VST 2.x, LV2, SoundFonts
+| label7 = License | data7 = AGPL-3.0
+| below = [https://harmony.yannosay.com harmony.yannosay.com]
+}}
+'''Yannosay Harmony''', or '''Harmony''', is a free, pattern-based digital audio workstation by [[Yannosay Productions]]. Its website promises to "Make music at the speed of thought."<ref name="site">{{Cite web |url=https://harmony.yannosay.com |title=Harmony |website=harmony.yannosay.com |access-date=12 December 2026}}</ref> It is in an alpha stage.
+
+Harmony has no built-in instruments. You bring your own plugins, SoundFonts and samples. Eleven studio effects are included.<ref name="github">{{Cite web |url=https://github.com/Yannosay/harmony |title=harmony |website=GitHub |access-date=12 December 2026}}</ref>
+
+== Features ==
+=== Writing music ===
+* Channel rack with step sequencer, playlist, and a piano roll with ghost notes and scale lock
+* Chord generator with 15 progressions and a drum generator for 11 styles
+* Bass lines, arpeggios and melodies that follow the chords of a pattern
+* MIDI import and export by dragging, pasting or file
+
+=== Sound ===
+* Hosts VST3, VST 2.x and LV2 plugins. They are scanned in a separate process, so a broken plugin cannot crash the program
+* Mixer with 64 inserts and a master, each with 10 effect slots
+* Effects: EQ, filter, compressor, limiter, gate, saturator, reverb, delay, chorus, phaser and utility
+* Automation for volume, pan and any plugin parameter
+
+=== Projects ===
+* Opens FL Studio projects (<code>.flp</code>) and reports what needs a replacement
+* Exports WAV, FLAC, OGG Vorbis and AIFF, also as separate stems
+* A time machine keeps automatic snapshots of a project
+
+== Shortcuts ==
+{| class="wikitable"
+! Keys !! Action
+|-
+| {{Key|Space}} || Play or pause
+|-
+| {{Key|L}} || Switch between pattern and song mode
+|-
+| {{Key|F6}}, {{Key|F7}}, {{Key|F8}}, {{Key|F9}} || Channel rack, piano roll, browser, mixer
+|-
+| {{Key|Ctrl}} + {{Key|K}} || Command palette
+|-
+| {{Key|Ctrl}} + {{Key|G}} || Chord generator
+|-
+| {{Key|Ctrl}} + {{Key|Shift}} + {{Key|G}} || Drum generator
+|-
+| {{Key|Ctrl}} + {{Key|R}} || Render
+|-
+| {{Key|Ctrl}} + {{Key|H}} || Time machine
+|-
+| {{Key|F1}} || Complete list of shortcuts
+|}
+
+== Gallery ==
+<gallery mode="packed" heights="170">
+File:Harmony_playlist.png|Playlist and channel rack
+File:Harmony_piano_roll.png|Piano roll
+File:Harmony_mixer.png|Mixer
+File:Screenshot_Harmony_website.png|The website
+</gallery>
+
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Products]]
+[[Category:Software]]
+[[Category:Music software]]

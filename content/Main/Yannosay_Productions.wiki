@@ -1,0 +1,72 @@
+{{Infobox
+| class = infobox-dark
+| title = Yannosay Productions
+| image = Yannosay_logo.png
+| imagesize = 140x140px
+| alt = The Y logo of Yannosay Productions
+| label1 = Short name | data1 = Yannosay
+| label2 = Type | data2 = Creative studio
+| label3 = Makes | data3 = Games, tools, videos, music and code
+| label4 = Languages | data4 = English, German
+| label5 = Products | data5 = [[SOREDA]]<br>[[Sinth]]<br>[[Pretupid]]<br>[[Minist]]<br>[[Yannosay Harmony]]<br>[[Everything]]
+| label6 = Community | data6 = [https://discord.gg/SUvcrafTQm Discord]
+| below = [https://yannosay.com yannosay.com]
+}}
+'''Yannosay Productions''', often just '''Yannosay''', is a creative studio that makes games, tools, videos, music and code. It describes itself as "A good studio for dumb ideas."<ref name="about">{{Cite web |url=https://yannosay.com/about |title=About |website=yannosay.com |access-date=12 December 2026}}</ref> Its main line is "Games, tools, videos, music or code, find anything you need here."<ref name="home">{{Cite web |url=https://yannosay.com |title=Yannosay Productions |website=yannosay.com |access-date=12 December 2026}}</ref>
+
+The studio's best-known projects are the role-playing game [[SOREDA]], the programming language [[Sinth]] and the Minecraft launcher and client [[Pretupid]].
+
+== Approach ==
+The studio names three promises for its games:<ref name="games">{{Cite web |url=https://yannosay.com/games |title=Games |website=yannosay.com |access-date=12 December 2026}}</ref>
+; Built by hand
+: Art, music, story and code are made by hand.
+; Worlds worth exploring
+: Games that invite you to stay a little longer and look a little closer.
+; Shaped with you
+: Progress and first looks are shared in the [[News]] and on Discord.
+
+Much of its software is free and open source. [[Sinth]], [[Sinth IDE]] and [[Yannosay Harmony]] are published under the AGPL-3.0 license. See [[Open source projects]].
+
+== Products ==
+{| class="wikitable"
+! Product !! What it is !! Status {{As of}}
+|-
+| [[SOREDA]] || Story-driven role-playing game || In development
+|-
+| [[Sinth]] || Compiled language for websites and web apps || Version 5.6.2
+|-
+| [[Sinth IDE]] || Desktop editor for Sinth || Early development, version 0.2.1
+|-
+| [[Pretupid Launcher]] || Minecraft launcher || Version 0.2.1
+|-
+| [[Pretupid Client]] || Fabric mod for Minecraft || Version 0.1.9
+|-
+| [[Minist]] || Session replay for developers || Version 0.1.0
+|-
+| [[Yannosay Harmony]] || Digital audio workstation || Alpha, version 0.0.3
+|-
+| [[Everything]] || Interactive map of every scale of reality || Online
+|-
+| [[YFun]] || Collection of small browser games || Public repository
+|-
+| [[Destonize]] || Desktop organizer || Version 0.0.2
+|-
+| [[Scoria Engine]] || 3D rendering engine || Work in progress
+|}
+
+== Videos ==
+{{Main|YouTube channel}}
+The studio's YouTube channel shows Minecraft roleplays, among them the four-part saga [[The Projects]], as well as introductions and updates.
+
+== Community ==
+The studio keeps in touch through its [[News|news page]], an RSS feed, Discord and YouTube. All addresses are on [[Official links]].
+
+== See also ==
+* [[Timeline]]
+* [[Brand]]
+
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Studio]]

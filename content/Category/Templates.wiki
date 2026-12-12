@@ -1,0 +1,3 @@
+Building blocks for articles. See [[Help:Contents]].
+
+[[Category:Wiki]]

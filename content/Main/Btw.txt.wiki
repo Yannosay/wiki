@@ -1,0 +1,15 @@
+{{DISPLAYTITLE:btw.txt}}
+{{Spoiler warning|This article says what is hidden in the file.}}
+'''btw.txt''' is a text file on [[yannosay.com]] at https://yannosay.com/btw.txt. At first it looks like a normal credits file, with the sections TEAM, SITE and THANKS. It thanks "Everyone who plays, reads, watches and breaks our stuff."
+
+The section PS is the official hint that the website has [[Secret pages|secret pages]]: "some pages are not linked anywhere, but they still exist."
+
+{{Spoiler begin|What comes after the PS}}
+A very long empty stretch follows. At the end is a list of all secret pages under the line "SPOILERS (you scrolled. ok.)". Its last entry says that something happens on every [[404 page]], that "one visit in 404 is worth it", and how to see the [[Happenings#Legendary|rocket launch]] without waiting.
+{{Spoiler end}}
+
+The old address /humans.txt leads to the same file.
+
+{{Navbox Website}}
+[[Category:Website]]
+[[Category:Secrets]]

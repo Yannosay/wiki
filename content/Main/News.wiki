@@ -1,0 +1,30 @@
+The '''News''' page of [[yannosay.com]] publishes announcements, releases and project updates from [[Yannosay Productions]]. It is at https://yannosay.com/news and has an [https://yannosay.com/rss.xml RSS feed].
+
+== Articles ==
+These are all articles {{As of}}.
+{| class="wikitable sortable"
+! Date !! Article !! Tags !! Pinned
+|-
+| 2026-09-27 || [[What even is Sinth|What even is Sinth?]] || sinth, info || Yes
+|-
+| 2026-09-27 || [[Website Overhaul]] || || Yes
+|-
+| 2026-09-28 || [[New Video Dropping Soon]] || announcement, youtube || No
+|}
+
+== On an article page ==
+An article shows its author, date and time in UTC, reading time and, if it was edited, when it was updated. Buttons lead to the previous and next article. Articles can be shared on X, by email, as a copied link or with the share menu of the device.
+
+=== Reading time ===
+The reading time is calculated from:
+* 220 words a minute for text
+* half that speed for code
+* 10 seconds for each of the first 12 images
+The result is rounded and is at least one minute.
+
+== See also ==
+* [[News formatting]]
+
+{{Navbox Website}}
+[[Category:Website]]
+[[Category:News]]

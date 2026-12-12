@@ -1,0 +1,39 @@
+[[File:Yannosay_preview_image.png|thumb|The logo and wordmark on the preview image of the website]]
+The '''brand''' of [[Yannosay Productions]] is dark, calm and typographic, with big type and generous empty space. Humour sits in places you have to find, such as the [[404 page]] and the [[Secret pages|secret pages]].
+
+== Logo ==
+The logo mark is a solid, angular "Y", split into two wings and a stem. It is white on black. The wordmark reads YANNOSAY PRODUCTIONS. On the main page of the website, its O is drawn as a crescent moon. The current logo arrived with the relaunch on 12 December 2026.
+
+<gallery mode="packed" heights="130">
+File:Yannosay_logo.png|Logo mark
+File:Screenshot_Website_main_page.png|Wordmark on the main page
+File:Screenshot_Secret_dvd.png|The logo bouncing on the secret page /dvd
+</gallery>
+
+== Colours ==
+{| class="wikitable"
+! Use !! Value
+|-
+| Background || Near black, from <code>#000000</code> to <code>#0a0a0b</code>
+|-
+| Text || Off-white, <code>#f5f5f6</code>
+|-
+| Everything else || Greys
+|}
+Colour is mostly left to the products themselves: [[Sinth]] is purple, [[Pretupid]] is periwinkle blue and [[Yannosay Harmony]] fades from pink to lilac.
+
+== Fonts ==
+* '''Unbounded''' for headings and text
+* '''Silkscreen''', a pixel font, for example in the heading "For games" on the Explore page
+Both are published under the SIL Open Font License 1.1.
+
+== Page titles ==
+Titles on the website come in two parts, one bold and one thin:
+* '''Our games,''' in the making.
+* '''Our YouTube,''' press play.
+* '''News''' & updates.
+* '''Find anything''' you need.
+* '''A good studio for''' dumb ideas.
+
+{{Navbox Yannosay}}
+[[Category:Studio]]

@@ -1,0 +1,6 @@
+{{File information
+| description = HUD modules of Pretupid Client in the game
+| source = https://pretupid.yannosay.com
+| owner = Yannosay Productions. Minecraft content belongs to Mojang
+}}
+[[Category:Screenshots]]

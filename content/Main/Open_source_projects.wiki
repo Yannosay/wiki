@@ -1,0 +1,33 @@
+[[Yannosay Productions]] publishes many of its projects on [https://github.com/yannosay GitHub]. This list covers the public repositories {{As of}}.
+
+{| class="wikitable sortable"
+! Repository !! What it is !! Main language !! License on GitHub
+|-
+| [https://github.com/Yannosay/sinth sinth] || The [[Sinth]] language, compiler and documentation || TypeScript || AGPL-3.0
+|-
+| [https://github.com/Yannosay/sinth-ide sinth-ide] || [[Sinth IDE]], the desktop editor || Vue || AGPL-3.0
+|-
+| [https://github.com/Yannosay/pretupid pretupid] || [[Pretupid Launcher]], [[Pretupid Client]] and their website || Java || Not recognised by GitHub. The product's site names AGPL-3.0
+|-
+| [https://github.com/Yannosay/harmony harmony] || [[Yannosay Harmony]], a digital audio workstation || C++ || AGPL-3.0
+|-
+| [https://github.com/Yannosay/destonize destonize] || [[Destonize]], a desktop organizer || JavaScript || Own terms
+|-
+| [https://github.com/Yannosay/yfun yfun] || [[YFun]], a site with small browser games || HTML || All rights reserved
+|-
+| [https://github.com/Yannosay/scoria scoria] || [[Scoria Engine]], a 3D rendering engine || C++ || None stated
+|-
+| [https://github.com/Yannosay/resources resources] || The studio's resource library || Vue || None stated
+|-
+| [https://github.com/Yannosay/Yannosay-Open-Source-Manager Yannosay-Open-Source-Manager] || A tool to get all of the studio's open source projects || || MIT
+|-
+| [https://github.com/Yannosay/pretupid-launcher-core-node pretupid-launcher-core-node] || Packages to install and launch Minecraft from Node.js or Electron. Its README is that of the Minecraft Launcher Core by voxelum || || MIT
+|}
+
+Three older repositories, <code>sinth-docs</code>, <code>sinth-docs-content</code> and <code>sinth-vscode</code>, only point to their successors inside the Sinth repository.
+
+{{Notice|A public repository is not always open source. Check the license of each repository before you reuse its code.}}
+
+{{Navbox Yannosay}}
+[[Category:Studio]]
+[[Category:Software]]

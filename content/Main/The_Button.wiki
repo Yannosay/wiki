@@ -1,0 +1,73 @@
+{{Spoiler warning|This article lists everything the button says and does.}}
+{{Infobox
+| title = The Button
+| subtitle = Secret page
+| image = Screenshot_Secret_button.png
+| caption = The button before the first press
+| label1 = Label | data1 = "do not press"
+| label2 = Purpose | data2 = None
+| label3 = Remembers presses | data3 = Yes, also between visits
+| label4 = Last known event | data4 = 1000 presses
+| below = [https://yannosay.com/button yannosay.com/button]
+}}
+'''The Button''' is one of the [[Secret pages|secret pages]] of [[yannosay.com]]. It shows one big red button with the label "do not press" and the line "it does nothing." It remembers how often you pressed it, for example "nothing done 12 times", also between visits.
+
+== What happens ==
+{| class="wikitable"
+! Presses !! What it says !! What happens
+|-
+| 1 || "you pressed it." ||
+|-
+| 2 || "it still does nothing." ||
+|-
+| 3 || "nothing. as promised." ||
+|-
+| 5 || "ok, you can stop now." ||
+|-
+| 7 || "catch me first." || The button runs away from the mouse six times, then says "fine. press it. see if i care."
+|-
+| 10 || "ten. impressive dedication to nothing." ||
+|-
+| 15 || "one of these is real. probably." || Five fake buttons appear
+|-
+| 20 || "australia mode." || The button is upside down
+|-
+| 25 || "you have now done nothing 25 times." ||
+|-
+| 30 || "a party, for no reason." || Confetti
+|-
+| 35 || "lights off." || The background turns dark
+|-
+| 40 || "lights on." || The background turns light again
+|-
+| 42 || "the answer. still nothing though." ||
+|-
+| 50 || "are you ok? the button is shy now." || It shrinks for a few presses, then "it is brave again."
+|-
+| 69 || "nice." ||
+|-
+| 75 || "downloading more nothing..." || Then "download complete. you now have nothing. but more of it."
+|-
+| 100 || "one hundred. you win nothing. congratulations." || The button turns golden for good, with confetti
+|-
+| 150 || "the button has achieved enlightenment." || Rainbow colours
+|-
+| 200 || "oh no. it fell." || Then "it climbed back up. respect."
+|-
+| 250 || "the button is getting tired." ||
+|-
+| 404 || "button not found." || Then "found it. it was behind the couch."
+|-
+| 500 || "internal button error. just kidding. nothing." ||
+|-
+| 1000 || "you are the button now." || Lots of confetti
+|}
+
+== References to other things ==
+* 42 is the answer in ''The Hitchhiker's Guide to the Galaxy'' and has its own [[Secret pages#/42|secret page]].
+* 404 is the number of the [[404 page]].
+* 500 is the HTTP status for an internal server error.
+
+{{Navbox Website}}
+[[Category:Website]]
+[[Category:Secrets]]

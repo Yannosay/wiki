@@ -1,0 +1,6 @@
+{{File information
+| description = The logo of Pretupid
+| source = https://pretupid.yannosay.com
+| owner = Yannosay Productions
+}}
+[[Category:Logos]]

@@ -1,0 +1,6 @@
+{{File information
+| description = The icon of Sinth
+| source = https://sinth.yannosay.com
+| owner = Yannosay Productions
+}}
+[[Category:Logos]]

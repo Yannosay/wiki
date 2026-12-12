@@ -1,0 +1,6 @@
+{{File information
+| description = Screenshot of everything.yannosay.com, taken on 12 December 2026
+| source = https://everything.yannosay.com
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

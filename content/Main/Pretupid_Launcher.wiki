@@ -1,0 +1,66 @@
+{{Infobox
+| title = Pretupid Launcher
+| subtitle = Minecraft launcher
+| image = Pretupid_Launcher_library.webp
+| caption = The library
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = Latest release | data2 = 0.2.1 (21 November 2026)
+| label3 = Platforms | data3 = Windows 10 and 11, macOS 11 or newer, Linux
+| label4 = Memory | data4 = 4 GB, 8 GB recommended
+| label5 = Disk space | data5 = 500 MB plus instances
+| label6 = Sign-in | data6 = Microsoft account
+| label7 = Price | data7 = Free
+| below = [https://pretupid.yannosay.com/download Download]
+}}
+'''Pretupid Launcher''' is a free desktop launcher for Minecraft by [[Yannosay Productions]] and one half of [[Pretupid]]. It brings Vanilla, Fabric, Quilt, Forge and NeoForge together in one place and has the mod platform Modrinth built in.<ref name="features">{{Cite web |url=https://pretupid.yannosay.com/features |title=Features |website=pretupid.yannosay.com |access-date=12 December 2026}}</ref>
+
+== Features ==
+=== Mods and modpacks ===
+* Installs mods, modpacks, resource packs and shaders from Modrinth, together with the mods they need
+* Checks all content for updates and upgrades everything at once
+* Turns mods off without deleting them
+* Accepts <code>.jar</code> mods and <code>.zip</code> packs by drag and drop
+* Imports and exports modpacks as <code>.mrpack</code> files
+
+=== Playing ===
+* Starts instances from the home screen, library, sidebar or system tray
+* Reads the log after a crash and names the likely cause
+* Can join a saved server directly on launch
+* Tracks playtime per instance
+* Duplicates and groups instances
+* Finds or downloads the right Java version
+
+=== Comfort ===
+* Dark or light theme, any accent colour, blocky or rounded corners
+* Repairs broken game files without starting over
+* Downloads an instance ahead of time
+* Shows live game output with search and error highlighting
+* Uses your own picture or any Minecraft block texture as an instance icon
+
+== Security and privacy ==
+* Every download is checked against published checksums. Files that do not match are thrown away.
+* The Microsoft session is encrypted, and the key is kept in the keychain of the system.
+* Modpacks can only write inside their own instance folder and only download from Modrinth, GitHub or GitLab.
+* Launcher updates are signed.
+* There is no telemetry and no Pretupid account.<ref name="security">{{Cite web |url=https://pretupid.yannosay.com/security |title=Security |website=pretupid.yannosay.com |access-date=12 December 2026}}</ref>
+
+== Installation ==
+{| class="wikitable"
+! System !! File
+|-
+| Windows || <code>.exe</code> installer, no admin rights needed
+|-
+| macOS || <code>.dmg</code> for Apple Silicon or Intel
+|-
+| Linux || <code>.AppImage</code>, <code>.deb</code> or <code>.rpm</code>
+|}
+To add [[Pretupid Client]], open a Fabric or Quilt instance and choose '''Install Pretupid Client'''.
+
+== References ==
+<references />
+
+{{Navbox Pretupid}}
+[[Category:Pretupid]]
+[[Category:Products]]
+[[Category:Software]]
+[[Category:Minecraft]]

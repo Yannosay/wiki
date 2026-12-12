@@ -1,0 +1,5 @@
+<includeonly><div class="hatnote">Main article: [[{{{1}}}]]{{#if:{{{2|}}}|, [[{{{2}}}]]}}</div></includeonly><noinclude>
+Points to the article that covers a section in full: <code><nowiki>{{Main|SOREDA}}</nowiki></code>
+
+[[Category:Templates]]
+</noinclude>

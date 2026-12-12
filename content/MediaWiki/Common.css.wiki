@@ -1,0 +1,390 @@
+@media screen {
+	html.skin-theme-clientpref-night {
+		--background-color-base: #0a0a0b;
+		--background-color-neutral-subtle: #121214;
+		--background-color-neutral: #1b1b1f;
+		--background-color-interactive: #1f1f23;
+		--background-color-interactive-subtle: #151518;
+		--border-color-base: #3c3c43;
+		--border-color-subtle: #2a2a2f;
+		--border-color-muted: #222226;
+		--color-base: #ececee;
+		--color-emphasized: #ffffff;
+		--color-subtle: #a3a3ab;
+		--wiki-panel: #121214;
+		--wiki-panel-strong: #1b1b1f;
+		--wiki-line: #2a2a2f;
+		--wiki-spoiler: #8f6bd8;
+	}
+	html.skin-theme-clientpref-night body {
+		background-color: #0a0a0b;
+	}
+	html.skin-theme-clientpref-day .mw-logo-icon {
+		filter: invert(1);
+	}
+}
+
+@media screen and (prefers-color-scheme: light) {
+	html.skin-theme-clientpref-os .mw-logo-icon {
+		filter: invert(1);
+	}
+}
+
+@media screen and (prefers-color-scheme: dark) {
+	html.skin-theme-clientpref-os {
+		--background-color-base: #0a0a0b;
+		--background-color-neutral-subtle: #121214;
+		--background-color-neutral: #1b1b1f;
+		--wiki-panel: #121214;
+		--wiki-panel-strong: #1b1b1f;
+		--wiki-line: #2a2a2f;
+	}
+}
+
+:root {
+	--wiki-panel: #f8f9fa;
+	--wiki-panel-strong: #eaecf0;
+	--wiki-line: #c8ccd1;
+	--wiki-spoiler: #6b48b8;
+}
+
+.mw-logo-wordmark {
+	font-size: 1.25rem;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+	white-space: nowrap;
+}
+
+.mw-logo-container.skin-invert {
+	filter: none !important;
+}
+
+.mw-logo-container.skin-invert .mw-logo-wordmark {
+	color: #101418;
+}
+
+@media screen {
+	html.skin-theme-clientpref-night .mw-logo-container.skin-invert .mw-logo-wordmark {
+		color: #fff;
+	}
+}
+
+@media screen and (prefers-color-scheme: dark) {
+	html.skin-theme-clientpref-os .mw-logo-container.skin-invert .mw-logo-wordmark {
+		color: #fff;
+	}
+}
+
+.mw-logo-icon {
+	width: 2.25rem;
+	height: 2.25rem;
+}
+
+.infobox {
+	float: right;
+	clear: right;
+	width: 290px;
+	margin: 0 0 1.25em 1.5em;
+	border: 1px solid var(--wiki-line);
+	border-spacing: 0;
+	background: var(--wiki-panel);
+	color: inherit;
+	font-size: 0.875em;
+	line-height: 1.45;
+}
+
+.infobox th,
+.infobox td {
+	padding: 0.4em 0.7em;
+	text-align: left;
+	vertical-align: top;
+}
+
+.infobox .infobox-title {
+	padding: 0.6em 0.7em;
+	background: var(--wiki-panel-strong);
+	font-size: 1.2em;
+	text-align: center;
+}
+
+.infobox .infobox-subtitle,
+.infobox .infobox-image,
+.infobox .infobox-below {
+	text-align: center;
+}
+
+.infobox .infobox-label {
+	width: 34%;
+	border-top: 1px solid var(--wiki-line);
+}
+
+.infobox .infobox-data,
+.infobox .infobox-below {
+	border-top: 1px solid var(--wiki-line);
+	overflow-wrap: anywhere;
+}
+
+.infobox-caption {
+	margin-top: 0.3em;
+	color: var(--color-subtle, #54595d);
+}
+
+.infobox-dark .infobox-caption {
+	color: #a3a3ab;
+}
+
+.infobox-image img {
+	max-width: 100%;
+	height: auto;
+}
+
+.infobox-dark .infobox-image,
+.card-image {
+	background: #0a0a0b;
+}
+
+.gallerybox .thumb {
+	background: #0a0a0b;
+}
+
+.gallerytext {
+	overflow-wrap: anywhere;
+}
+
+.hatnote {
+	margin: 0 0 0.8em;
+	padding-left: 1.6em;
+	font-style: italic;
+}
+
+.notice {
+	margin: 0 0 1.2em;
+	padding: 0.7em 1em;
+	border: 1px solid var(--wiki-line);
+	background: var(--wiki-panel);
+}
+
+.notice-spoiler {
+	border-color: var(--wiki-spoiler);
+}
+
+.notice,
+.spoiler,
+.main-hero {
+	overflow: hidden;
+}
+
+.spoiler {
+	margin: 1em 0;
+	padding: 0.7em 1em;
+	border: 1px solid var(--wiki-line);
+	background: var(--wiki-panel);
+}
+
+.spoiler-title {
+	font-weight: 700;
+}
+
+.wiki-quote {
+	margin: 1em 0;
+	padding: 0.2em 0 0.2em 1.2em;
+	border-left: 1px solid var(--color-subtle, #54595d);
+}
+
+.wiki-quote p {
+	margin: 0;
+	font-size: 1.1em;
+}
+
+.wiki-quote-source {
+	margin-top: 0.3em;
+	color: var(--color-subtle, #54595d);
+	font-size: 0.875em;
+}
+
+.navbox {
+	clear: both;
+	width: 100%;
+	margin: 2em 0 0.5em;
+	border: 1px solid var(--wiki-line);
+	border-spacing: 0;
+	background: var(--wiki-panel);
+	font-size: 0.875em;
+}
+
+.navbox + .navbox {
+	margin-top: 0.5em;
+}
+
+.navbox th,
+.navbox td {
+	padding: 0.4em 0.8em;
+	border-top: 1px solid var(--wiki-line);
+	text-align: left;
+}
+
+.navbox th {
+	width: 10em;
+	background: var(--wiki-panel-strong);
+}
+
+.navbox .navbox-title {
+	width: auto;
+	border-top: 0;
+	text-align: center;
+}
+
+kbd {
+	padding: 0.1em 0.45em;
+	border: 1px solid var(--border-color-base, #a2a9b1);
+	border-radius: 3px;
+	background: var(--wiki-panel);
+	font-size: 0.85em;
+	white-space: nowrap;
+}
+
+.table-scroll {
+	overflow-x: auto;
+}
+
+.page-Main_Page .mw-body-header,
+.page-Main_Page #siteSub {
+	display: none;
+}
+
+.main-hero {
+	display: grid;
+	grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+	align-items: center;
+	gap: 1.5rem;
+	margin: 0.5rem 0 1.5rem;
+	padding: 1.5rem 1.75rem;
+	border: 1px solid var(--wiki-line);
+	background: var(--wiki-panel);
+}
+
+.main-hero-title {
+	margin-bottom: 0.4rem;
+	color: var(--color-emphasized, #101418);
+	font-size: 1.9rem;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.main-hero p {
+	margin: 0.3em 0;
+}
+
+.main-hero .mw-inputbox-centered {
+	padding: 0;
+}
+
+.main-hero form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.main-hero .mw-inputbox-input {
+	flex: 1 1 10rem;
+	min-width: 0;
+	margin: 0;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
+	gap: 1rem;
+	margin: 1rem 0 1.5rem;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	border: 1px solid var(--wiki-line);
+	background: var(--wiki-panel);
+}
+
+.card-image {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 8rem;
+	padding: 0.75rem;
+	box-sizing: border-box;
+}
+
+.card-image img {
+	max-width: 100%;
+	max-height: 6.5rem;
+	width: auto;
+	height: auto;
+}
+
+.card-title {
+	padding: 0.7rem 0.9rem 0;
+	font-size: 1.1em;
+	font-weight: 700;
+}
+
+.card-text {
+	padding: 0.2rem 0.9rem 0.9rem;
+}
+
+.main-columns {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+	gap: 1.5rem 2rem;
+}
+
+.main-columns h2 {
+	margin-top: 0;
+}
+
+.video-frame img {
+	width: 100%;
+	height: auto;
+}
+
+@media (max-width: 720px) {
+	.mw-header.vector-header {
+		flex-flow: row nowrap;
+	}
+
+	.mw-header .vector-header-start {
+		flex: 0 1 auto;
+		width: auto;
+		min-width: 0;
+	}
+
+	.mw-header .vector-header-end {
+		flex: 1 1 auto;
+		width: auto;
+		margin-left: 0;
+	}
+
+	.infobox {
+		float: none;
+		width: 100%;
+		margin: 0 0 1.25em;
+	}
+
+	.main-hero {
+		grid-template-columns: minmax(0, 1fr);
+		padding: 1.1rem;
+	}
+
+	.navbox th {
+		width: 7em;
+	}
+
+	.wikitable {
+		display: block;
+		max-width: 100%;
+		overflow-x: auto;
+	}
+}
+
+html figure[typeof~='mw:File/Thumb'] > a > img.mw-file-element {
+	background: #0a0a0b !important;
+}

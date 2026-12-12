@@ -1,0 +1,106 @@
+{{Infobox
+| class = infobox-dark
+| title = Minist
+| subtitle = Session replay for developers
+| image = Minist_wordmark.svg
+| imagesize = 180x80px
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = Version | data2 = 0.1.0
+| label3 = Platforms | data3 = macOS 12 or later, Windows 10 and 11, Linux
+| label4 = File format | data4 = <code>.minist</code>
+| label5 = Works offline | data5 = Yes
+| label6 = Telemetry | data6 = None
+| below = [https://minist.yannosay.com minist.yannosay.com]
+}}
+'''Minist''' is a session replay tool for developers by [[Yannosay Productions]]. It records terminal output, file changes, test runs and your own marks on one timeline that you can scrub, annotate and share. Its tagline is "Record the inner loop. Replay it exactly."<ref name="site">{{Cite web |url=https://minist.yannosay.com |title=Minist |website=minist.yannosay.com |access-date=12 December 2026}}</ref>
+
+== How it works ==
+# '''Record.''' Open a terminal in Minist and work as usual.
+# '''Scrub.''' Drag the playhead to any moment and the terminal is rebuilt exactly as it was.
+# '''Share.''' Export a signed <code>.minist</code> file, or upload one session and send a link that can be revoked.
+
+== What a session holds ==
+{| class="wikitable"
+! Event !! Contents
+|-
+| <code>terminal.output</code> || What the shell prints, with its timing
+|-
+| <code>terminal.input</code> || Keystrokes. Off by default
+|-
+| <code>fs.change</code> || Created, changed, renamed and deleted files with a checksum, never the content
+|-
+| <code>test.run</code> || Results from Vitest, Jest, pytest, cargo test and go test
+|-
+| <code>mark.user</code> || A label and an optional note
+|-
+| <code>session.meta</code> || Shell, terminal size, platform and how the session ended
+|}
+<ref name="recording">{{Cite web |url=https://minist.yannosay.com/docs/recording |title=Recording |website=Minist documentation |access-date=12 December 2026}}</ref>
+
+== Privacy ==
+Recording and replay work offline, and nothing is uploaded unless you share it. Tokens, keys, secret environment values and the path of your home folder are replaced before anything is written to disk. This cannot be undone, because the original text is never stored. A secret that is encoded before it is printed may not be recognised.<ref name="redaction">{{Cite web |url=https://minist.yannosay.com/docs/redaction |title=Redaction |website=Minist documentation |access-date=12 December 2026}}</ref>
+
+== Bundle format ==
+A <code>.minist</code> file is a ZIP archive with exactly three entries:
+{| class="wikitable"
+! Entry !! Contents
+|-
+| <code>manifest.json</code> || Version, session details, checksums and a report of what was removed
+|-
+| <code>events.ndjson</code> || One event per line, in order
+|-
+| <code>annotations.json</code> || Annotations, in order
+|}
+The same session always produces an identical file.
+
+== Keyboard shortcuts ==
+'''Mod''' is {{Key|⌘}} on macOS and {{Key|Ctrl}} + {{Key|Shift}} on Windows and Linux.
+{| class="wikitable"
+! Keys !! Action
+|-
+| Mod + {{Key|R}} || New recording
+|-
+| Mod + {{Key|M}} || Add a mark while recording
+|-
+| Mod + {{Key|.}} || Stop recording
+|-
+| Mod + {{Key|K}} || Command palette
+|-
+| {{Key|Space}} || Play or pause
+|-
+| {{Key|J}} and {{Key|L}} || One event back or forward
+|-
+| {{Key|[}} and {{Key|]}} || Previous or next mark
+|-
+| {{Key|T}} || Next test run
+|-
+| Mod + {{Key|E}} || Export the bundle
+|}
+
+== Plans ==
+Plans {{As of}}. Check the [https://minist.yannosay.com/pricing pricing page] for current details.
+{| class="wikitable"
+! Plan !! Price !! What it includes
+|-
+| Free || $0 || Unlimited local recording, 5 shared replays a month, kept for 30 days
+|-
+| Pro || Listed at $0 || For teams of 2 to 20, shared library, unlimited links, kept for 90 days
+|-
+| Enterprise || "Not offered at this time" || Single sign-on, audit log, self-hosting
+|}
+
+== Version history ==
+Version 0.1.0 is the first release of Minist as a session replay tool. According to its changelog, it replaces an earlier assistant product entirely.
+
+== Gallery ==
+<gallery mode="packed" heights="160">
+File:Screenshot_Minist_website.png|The website of Minist
+</gallery>
+
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Products]]
+[[Category:Software]]
+[[Category:Developer tools]]

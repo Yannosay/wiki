@@ -1,0 +1,18 @@
+{{Infobox
+| title = Scoria Engine
+| subtitle = Rendering engine
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = Status | data2 = Work in progress
+| label3 = Written in | data3 = C++
+| label4 = Graphics | data4 = Vulkan
+| label5 = Repository since | data5 = 8 September 2026
+| below = [https://github.com/Yannosay/scoria GitHub]
+}}
+'''Scoria Engine''' is an unfinished engine by [[Yannosay Productions]] "for realistic 3D renderings".<ref>{{Cite web |url=https://github.com/Yannosay/scoria |title=scoria |website=GitHub |access-date=12 December 2026}}</ref> It is written in C++ and uses the Vulkan SDK, GLFW and glslang. It is built with CMake, Ninja and vcpkg. There is no release {{As of}}.
+
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Products]]
+[[Category:Software]]

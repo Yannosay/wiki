@@ -1,0 +1,6 @@
+{{File information
+| description = Artwork of a character from SOREDA
+| source = https://soreda.yannosay.com
+| owner = Yannosay Productions
+}}
+[[Category:Artwork]]

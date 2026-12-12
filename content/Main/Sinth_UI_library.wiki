@@ -1,0 +1,37 @@
+The '''Sinth UI library''', imported as <code>sinth:ui</code>, is the component library built into [[Sinth]]. It has 28 components and a <code>toast()</code> function, all written in Sinth itself. Every component works with the keyboard and follows the light or dark mode of the system.<ref>{{Cite web |url=https://sinth.yannosay.com/docs/components/sinth-ui |title=The sinth:ui library |website=Sinth documentation |access-date=12 December 2026}}</ref>
+
+<syntaxhighlight lang="text">
+import { Button, Field, Modal } from "sinth:ui"
+</syntaxhighlight>
+
+== Components ==
+{| class="wikitable"
+! Group !! Components
+|-
+| Actions and feedback || Button, Dropdown, Alert, Badge, Toaster, Tooltip, Spinner, ProgressBar, Skeleton, EmptyState
+|-
+| Forms || Field, Select, Toggle
+|-
+| Overlays and disclosure || Modal, Tabs, Accordion
+|-
+| Data and navigation || Table, Pagination, Breadcrumbs, Navbar, Avatar, Kbd
+|-
+| Layout || Content, Columns, Inline, VStack, Card, Divider
+|}
+
+== Theming ==
+Design tokens change the look of the whole site or of one part. They cover colours, accent and status colours, shape and depth, type and motion.
+<syntaxhighlight lang="text">
+style {
+  :root { --ui-accent: "#0ea5e9"; --ui-radius: "6px" }
+}
+</syntaxhighlight>
+
+== Size ==
+Components that a page does not use are left out of its JavaScript. According to the documentation, a page with all 28 components ships about 11 kB of compressed JavaScript, and the shared stylesheet is 5.2 kB.
+
+== References ==
+<references />
+
+{{Navbox Sinth}}
+[[Category:Sinth]]

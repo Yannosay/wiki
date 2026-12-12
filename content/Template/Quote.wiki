@@ -1,0 +1,5 @@
+<includeonly><blockquote class="wiki-quote"><p>{{{1}}}</p>{{#if:{{{2|}}}|<div class="wiki-quote-source">{{{2}}}</div>}}</blockquote></includeonly><noinclude>
+Shows a quotation: <code><nowiki>{{Quote|A good studio for dumb ideas.|About page}}</nowiki></code>
+
+[[Category:Templates]]
+</noinclude>

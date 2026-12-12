@@ -1,0 +1,6 @@
+{{File information
+| description = A version of the Sinth logo with a rainbow star
+| source = https://yannosay.com
+| owner = Yannosay Productions
+}}
+[[Category:Logos]]

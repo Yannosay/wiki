@@ -1,0 +1,47 @@
+Everyone with a GitHub account can suggest a change to this wiki. Every page is a text file in the [https://github.com/Yannosay/wiki repository of the wiki].
+
+== Edit a page ==
+# Open the page and choose '''Edit source''' at the top. GitHub opens the text of the page.
+# Change the text and propose the change.
+# After it is accepted and the wiki is published again, the change is online.
+
+'''View history''' shows all earlier versions of a page.
+
+== Create a page ==
+Add a file to the folder <code>content/Main</code>. The name of the file is the title of the page, with underscores for spaces and the ending <code>.wiki</code>. Images go to <code>content/files</code>.
+
+== Formatting ==
+Pages use the same markup as Wikipedia.
+{| class="wikitable"
+! You write !! You get
+|-
+| <code><nowiki>'''bold'''</nowiki></code> || '''bold'''
+|-
+| <code><nowiki>''italic''</nowiki></code> || ''italic''
+|-
+| <code><nowiki>[[SOREDA]]</nowiki></code> || [[SOREDA]]
+|-
+| <code><nowiki>[[SOREDA|the game]]</nowiki></code> || [[SOREDA|the game]]
+|-
+| <code><nowiki>[https://yannosay.com website]</nowiki></code> || [https://yannosay.com website]
+|-
+| <code><nowiki>== Heading ==</nowiki></code> || A heading
+|-
+| <code><nowiki>* item</nowiki></code> || A list
+|-
+| <code><nowiki>[[File:Yannosay_logo.png|thumb|The logo]]</nowiki></code> || An image with a caption
+|-
+| <code><nowiki>[[Category:Games]]</nowiki></code> || Puts the page into a category
+|}
+
+== Templates ==
+* [[Template:Infobox]] for the fact box
+* [[Template:Cite web]] for sources
+* [[Template:Spoiler warning]], [[Template:Spoiler begin]] and [[Template:Spoiler end]] for spoilers
+* [[Template:Main]], [[Template:Hatnote]], [[Template:Notice]], [[Template:Quote]] and [[Template:Key]]
+All of them are in [[:Category:Templates]]. Please also read the [[Yannosay Wiki:Style guide|style guide]].
+
+== Appearance ==
+The wiki is dark from the start. The menu '''Appearance''' switches between light, dark and the setting of your system, and changes the text size and width.
+
+[[Category:Wiki]]

@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "constellation" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=constellation
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

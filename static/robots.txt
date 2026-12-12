@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /index.php
+Disallow: /rest.php
+Disallow: /wiki/Special:Search
+Disallow: /wiki/Special:Random
+Disallow: /wiki/Special:WhatLinksHere/
+
+Sitemap: https://wiki.yannosay.com/sitemap.xml

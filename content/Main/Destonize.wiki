@@ -1,0 +1,18 @@
+{{Infobox
+| title = Destonize
+| subtitle = Desktop organizer
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = First release | data2 = 6 September 2026
+| label3 = Latest release | data3 = 0.0.2 (12 September 2026)
+| label4 = Platform | data4 = Windows
+| label5 = Price | data5 = Free
+| below = [https://github.com/Yannosay/destonize GitHub]
+}}
+'''Destonize''' is a free desktop organizer by [[Yannosay Productions]] that "finally makes tidying up your desktop easy."<ref>{{Cite web |url=https://github.com/Yannosay/destonize |title=destonize |website=GitHub |access-date=12 December 2026}}</ref> It is built with .NET 8 for Windows. Version 0.0.1 came out on 6 September 2026 and version 0.0.2, which tested the automatic updater and added small fixes, on 12 September 2026.
+
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Products]]
+[[Category:Software]]

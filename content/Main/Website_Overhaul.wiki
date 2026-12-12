@@ -1,0 +1,14 @@
+{{Infobox
+| title = Website Overhaul
+| subtitle = News article
+| label1 = Author | data1 = Yannosay
+| label2 = Published | data2 = 27 September 2026
+| label3 = Reading time | data3 = 1 minute
+| below = [https://yannosay.com/news/website-overhaul Read the article]
+}}
+'''Website Overhaul''' is a [[News|news article]] on [[yannosay.com]], published on 27 September 2026 and pinned on the news page. It announces a major relaunch of the website with bug fixes, new free tools, updated content and a better design.
+
+A checklist in the article shows that the layout, the navigation and the news system were done at the time, while the tools section and the final check of the content were still open. About the date it says: "When it is ready, it's ready!" The relaunch followed on 12 December 2026.
+
+{{Navbox Website}}
+[[Category:News]]

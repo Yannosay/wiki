@@ -1,0 +1,66 @@
+{{DISPLAYTITLE:yannosay.com}}
+{{Infobox
+| class = infobox-dark
+| title = yannosay.com
+| subtitle = Website
+| image = Screenshot_Website_main_page.png
+| caption = The main page
+| label1 = Owner | data1 = [[Yannosay Productions]]
+| label2 = Languages | data2 = English, German
+| label3 = Relaunched | data3 = 12 December 2026
+| label4 = News feed | data4 = [https://yannosay.com/rss.xml RSS]
+| below = [https://yannosay.com yannosay.com]
+}}
+'''yannosay.com''' is the website of [[Yannosay Productions]]. It presents the studio's products and videos, publishes the [[News]] and hides a number of [[Secret pages|secret pages]]. Its current form went online with the relaunch on 12 December 2026.<ref>{{Cite web |url=https://yannosay.com |title=Yannosay Productions |website=yannosay.com |access-date=12 December 2026}}</ref>
+
+== Pages ==
+=== Main page ===
+The opening screen shows the wordmark over a night landscape with twinkling stars, a shooting star, a crescent moon and mountain ridges. The layers move at different speeds when you scroll, and follow the mouse slightly. Below it are the current projects, an index of the studio and the latest news.
+
+=== Explore ===
+Cards in three groups lead straight to the products. A card shows only a logo. Resting the mouse on it moves the logo up and fades in a tagline and a description.
+{| class="wikitable"
+! Group !! Cards
+|-
+| Coding || GitHub ("Open source, out in the open."), npm ("One install away.")
+|-
+| Yannosay Developer Collection || [[Minist]], [[Sinth]]
+|-
+| For games || [[Pretupid]]
+|}
+
+=== News ===
+{{Main|News}}
+Up to three pinned articles stand under "Featured" and the rest under "More articles". Articles can be filtered by tag.
+
+=== Games ===
+Shows [[SOREDA]] with the status "In development".
+
+=== YouTube ===
+Shows the featured video "[[Meet Sinth]]" and explains the kinds of videos on the [[YouTube channel]].
+
+=== About ===
+Lists everything the studio makes and where to follow along, and answers common questions.
+
+== Finding more ==
+* Any address that does not exist leads to the [[404 page]], where something different happens on every visit.
+* The [[Website settings|settings]] include a glass cursor and the language.
+* The file [[btw.txt]] hints at pages that are not linked anywhere.
+
+== Gallery ==
+<gallery mode="packed" heights="150">
+File:Screenshot_Website_explore.png|Explore
+File:Screenshot_Website_news.png|News
+File:Screenshot_Website_games.png|Games
+File:Screenshot_Website_about.png|About
+</gallery>
+
+== Earlier versions ==
+The news page was added on 31 May 2026. The redesign began on 7 November 2026 with a new About page. [[SOREDA]] and [[Pretupid]] joined on 17 November 2026, when the sections Movies and Illustrations were dropped.
+
+== References ==
+<references />
+
+{{Navbox Website}}
+{{Navbox Yannosay}}
+[[Category:Website]]

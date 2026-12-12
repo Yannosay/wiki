@@ -1,0 +1,5 @@
+<includeonly><kbd>{{{1}}}</kbd></includeonly><noinclude>
+Shows a keyboard key: {{Key|Ctrl}}
+
+[[Category:Templates]]
+</noinclude>

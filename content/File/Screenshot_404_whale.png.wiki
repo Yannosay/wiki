@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "whale" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=whale
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

@@ -1,0 +1,6 @@
+{{File information
+| description = The cover image of the Sinth repository
+| source = https://github.com/Yannosay/sinth
+| owner = Yannosay Productions
+}}
+[[Category:Artwork]]

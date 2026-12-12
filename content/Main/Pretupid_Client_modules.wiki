@@ -1,0 +1,134 @@
+This is a list of the '''modules of [[Pretupid Client]]'''. The public source code has 51 modules {{As of}}. The website of Pretupid names 45, so its text may be older than the source.<ref>{{Cite web |url=https://github.com/Yannosay/pretupid/tree/main/pretupid-client |title=Pretupid Client |website=GitHub |access-date=12 December 2026}}</ref> Descriptions are the ones shown in the game. The ID is the name that server owners use in their rules.
+
+Each module has its own settings page and can get a key to switch it on and off. Only Zoom, Screenies and Cinematic Studio are on from the start.
+
+== HUD ==
+{| class="wikitable sortable"
+! Module !! Description !! ID
+|-
+| Armor Status || Equipped armor and held items with durability. || <code>armor</code>
+|-
+| Biome Display || Shows the biome you are standing in. || <code>biome</code>
+|-
+| CPS Counter || Counts your clicks per second. || <code>cps</code>
+|-
+| Clock || Real-world time or in-game day and time. || <code>clock</code>
+|-
+| Combo Counter || Consecutive hits without being hit back. || <code>combo</code>
+|-
+| Compass Strip || A smooth heading strip with cardinal points. || <code>direction</code>
+|-
+| Coordinates || Position, facing, biome and portal coordinates. || <code>coordinates</code>
+|-
+| Day & Time || Shows the in-game day and the time of day. || <code>day</code>
+|-
+| FPS Display || Shows your frames per second. || <code>fps</code>
+|-
+| Hunger & Saturation || Shows hidden saturation so you know when to eat. || <code>saturation</code>
+|-
+| Item Counter || Counts arrows, totems, pearls and more in your inventory. || <code>item_counter</code>
+|-
+| Keystrokes || Animated movement and mouse keys. || <code>keystrokes</code>
+|-
+| Light Level || Block light where you stand. Red means mobs can spawn. || <code>light_level</code>
+|-
+| Looking At || Names the block or entity under your crosshair. || <code>look_at</code>
+|-
+| Memory Usage || Java memory used by the game. || <code>memory</code>
+|-
+| Now Playing || Shows the current Minecraft song. Press M to skip, loop, queue or pick any track. || <code>now_playing</code>
+|-
+| Ping Display || Shows your latency to the server. || <code>ping</code>
+|-
+| Potion Effects || Active effects with icons and timers. || <code>potions</code>
+|-
+| Reach Display || Distance of your last hit. || <code>reach</code>
+|-
+| Server Display || The server you are playing on. || <code>server</code>
+|-
+| Session Timer || How long you have been playing this session. || <code>session</code>
+|-
+| Speed || Your current movement speed. || <code>speed</code>
+|-
+| Speedrun Timer || Times your run with Nether and End splits and compares them to your personal best. || <code>speedrun</code>
+|}
+
+== Performance ==
+{| class="wikitable sortable"
+! Module !! Description !! ID
+|-
+| Dynamic FPS || Saves power and heat by lowering FPS when you are not playing. || <code>dynamic_fps</code>
+|-
+| Entity Culling || Skips drawing entities and block entities that are far away or hidden behind solid blocks. || <code>entity_culling</code>
+|-
+| FPS Boost || One-click optimizer for video settings. Turning it off restores your previous settings. || <code>fps_boost</code>
+|-
+| Particle Limiter || Caps and thins out particles in heavy scenes. || <code>particle_limiter</code>
+|}
+
+== Visual ==
+{| class="wikitable sortable"
+! Module !! Description !! ID
+|-
+| Block Outline || Changes the color and thickness of the outline around the block you look at. || <code>block_outline</code>
+|-
+| Cinematic Studio || Camera paths with keyframes, easing, templates and frame rendering for videos. || <code>cinematic</code>
+|-
+| Clear Weather || Hides rain and thunder on your screen only. || <code>clear_weather</code>
+|-
+| Crosshair || Design your own crosshair. || <code>crosshair</code>
+|-
+| Freecam || Fly the camera away from your player while your player stays where it is. || <code>freecam</code>
+|-
+| Freelook || Look around your player without changing where you walk or aim. || <code>freelook</code>
+|-
+| Fullbright || See clearly in caves and at night. || <code>fullbright</code>
+|-
+| Low Fire || Lowers the fire overlay so you can see. || <code>low_fire</code>
+|-
+| Motion Blur || Smooth frame blending while moving the camera. || <code>motion_blur</code>
+|-
+| No Hurt Cam || Removes the camera shake when taking damage. || <code>no_hurt_cam</code>
+|-
+| Own Nametag || Shows your own nametag in third-person view. || <code>own_nametag</code>
+|-
+| Zoom || Smooth, scrollable zoom on a key. || <code>zoom</code>
+|}
+
+== Utility ==
+{| class="wikitable sortable"
+! Module !! Description !! ID
+|-
+| Chat Macros || Send messages or commands with a single key. || <code>chat_macros</code>
+|-
+| Chat Timestamps || Adds the time to every chat message. || <code>chat_timestamps</code>
+|-
+| Compact Chat || Merges repeated chat messages into one line with a counter. || <code>compact_chat</code>
+|-
+| Death Coordinates || Posts where you died in chat, with a copy button. || <code>death_coordinates</code>
+|-
+| Durability Alert || Warns you before tools and armor break. || <code>durability_alert</code>
+|-
+| Low Health Warning || Pulsing red vignette when your health is low. || <code>low_health_warning</code>
+|-
+| Minimap || A lightweight map of the terrain around you with your waypoints on it. || <code>minimap</code>
+|-
+| Nick Hider || Replaces your name in chat, your nametag and the tab list. Only you see it. || <code>nick_hider</code>
+|-
+| Screenies || F4 takes a screenshot without the HUD at up to three times your screen size and opens Screenie Studio. F7 opens the Meme Editor. || <code>screenies</code>
+|-
+| Tab Ping || Shows ping in milliseconds in the player list. || <code>tab_ping</code>
+|-
+| Toggle Sprint || Toggle sprint and sneak with a status display. || <code>toggle_sprint</code>
+|-
+| Waypoints || Saves places per world, shows them as markers in the world and points you back to them. Press N or type /pretupid waypoint to manage them. || <code>waypoints</code>
+|}
+
+Motion Blur needs Minecraft 1.21.6 or newer.
+
+== References ==
+<references />
+
+{{Navbox Pretupid}}
+[[Category:Pretupid]]
+[[Category:Minecraft]]

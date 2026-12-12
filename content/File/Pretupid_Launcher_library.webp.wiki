@@ -1,0 +1,6 @@
+{{File information
+| description = The library of Pretupid Launcher
+| source = https://pretupid.yannosay.com
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

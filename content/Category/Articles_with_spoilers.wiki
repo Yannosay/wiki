@@ -1,0 +1,3 @@
+Articles that show the spoiler notice. They are added by [[Template:Spoiler warning]].
+
+[[Category:Wiki]]

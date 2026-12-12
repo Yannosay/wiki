@@ -1,0 +1,51 @@
+{{Infobox
+| class = infobox-dark
+| title = SOREDA
+| subtitle = Role-playing game
+| image = SOREDA_character.png
+| caption = Artwork of the character shown on the official site
+| alt = A figure with long, flowing green hair who covers the face with one arm
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = Genre | data2 = Story-driven RPG
+| label3 = Status | data3 = In development
+| label4 = Release | data4 = "In a few years"
+| label5 = Inspired by | data5 = ''DELTARUNE'', ''OMORI'', ''EARTHBOUND''
+| label6 = Music and art | data6 = Handmade, without AI
+| below = [https://soreda.yannosay.com soreda.yannosay.com]
+}}
+'''SOREDA''' is a story-driven role-playing game in development by [[Yannosay Productions]]. It is inspired by ''DELTARUNE'', ''OMORI'' and ''EARTHBOUND''.<ref name="site">{{Cite web |url=https://soreda.yannosay.com |title=SOREDA |website=soreda.yannosay.com |access-date=12 December 2026}}</ref>
+
+== Premise ==
+{{Quote|FIGHT or LIGHT to survive in a universe where everything is as easy and pleasant as a walk in the park!|Pitch on the Games page<ref name="games">{{Cite web |url=https://yannosay.com/games |title=Games |website=yannosay.com |access-date=12 December 2026}}</ref>}}
+
+"FIGHT or LIGHT" is the official spelling. The main page of the studio describes the game as "a silly role-playing game" and adds: "You just have to find something."<ref name="home">{{Cite web |url=https://yannosay.com |title=Yannosay Productions |website=yannosay.com |access-date=12 December 2026}}</ref> The game's own site sounds darker: "Discover hidden truths, build your party, and fight to survive in a universe where every choice echoes."<ref name="site" />
+
+Little else is known. The studio has not published the story, the names of characters, platforms or a price.
+
+== Development ==
+[[File:SOREDA_logo.png|thumb|left|The logo]]
+The official site says that the game releases "in a few years" and that the devlog was started so people can join the journey. The music and art are made by hand by the developer, "NO AI USED!!"<ref name="site" />
+
+Updates come out in two ways:
+* the [https://soreda.yannosay.com/devlog.html devlog] on the official site
+* a mailing list called the Dispatch, with "development updates, lore drops, and exclusive content"
+
+SOREDA was added to [[yannosay.com]] on 17 November 2026.
+
+== Gallery ==
+<gallery mode="packed" heights="150">
+File:Screenshot_SOREDA_website.png|The official site
+File:Screenshot_Website_games.png|SOREDA on the Games page
+</gallery>
+
+== Possible hints ==
+{{Spoiler begin|A line on a secret page}}
+One of the seven fortunes on the [[Secret pages#/random-url|secret page /random-url]] reads "a walk in the park is not always friendly." It echoes the pitch of the game. The studio has not confirmed a connection.
+{{Spoiler end}}
+
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Games]]
+[[Category:Products]]

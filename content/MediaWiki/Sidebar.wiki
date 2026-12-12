@@ -1,0 +1,24 @@
+* navigation
+** mainpage|mainpage-description
+** Special:AllPages|All pages
+** Special:Random|randompage
+** Help:Contents|Help
+* Products
+** SOREDA|SOREDA
+** Sinth|Sinth
+** Pretupid|Pretupid
+** Minist|Minist
+** Yannosay Harmony|Harmony
+** Everything|Everything
+* Studio
+** Yannosay Productions|About the studio
+** Timeline|Timeline
+** YouTube channel|YouTube channel
+** Official links|Official links
+** Frequently asked questions|FAQ
+* Website
+** yannosay.com|yannosay.com
+** News|News
+** 404 page|404 page
+** Secret pages|Secret pages
+* TOOLBOX

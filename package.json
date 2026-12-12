@@ -1,0 +1,20 @@
+{
+  "name": "yannosay-wiki",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Yannosay Wiki, built with MediaWiki and served from Cloudflare Workers",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "build": "node scripts/build.mjs && node scripts/export.mjs",
+    "check": "node scripts/check.mjs",
+    "dev": "wrangler dev",
+    "deploy": "npm run build && npm run check && wrangler deploy"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "wrangler": "^4.125.0"
+  }
+}

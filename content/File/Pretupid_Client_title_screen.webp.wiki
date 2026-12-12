@@ -1,0 +1,6 @@
+{{File information
+| description = The main menu of Minecraft with Pretupid Client
+| source = https://pretupid.yannosay.com
+| owner = Yannosay Productions. Minecraft content belongs to Mojang
+}}
+[[Category:Screenshots]]

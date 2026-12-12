@@ -1,0 +1,51 @@
+<div class="main-hero"><div>
+<div class="main-hero-title">Welcome to the Yannosay Wiki</div>
+Games, tools, videos, music and code by [[Yannosay Productions]], and every hidden corner of [[yannosay.com]]. There are {{NUMBEROFARTICLES}} articles so far.
+</div><div>
+<inputbox>
+type=fulltext
+width=30
+placeholder=Search the wiki
+searchbuttonlabel=Search
+break=no
+</inputbox>
+</div></div>
+
+<div class="cards">
+{{Card|image=SOREDA_character.png|link=SOREDA|text=The story-driven role-playing game in development.}}
+{{Card|image=Sinth_logo.png|link=Sinth|text=A compiled, reactive language for websites and web apps.}}
+{{Card|image=Pretupid_logo.png|link=Pretupid|text=A Minecraft launcher and a client mod, free and without ads.}}
+{{Card|image=Minist_wordmark.svg|link=Minist|text=Session replay for developers.}}
+{{Card|image=Harmony_icon.png|link=Yannosay Harmony|title=Harmony|text=A dark, pattern-based music program that hosts plugins.}}
+{{Card|image=Everything_preview.png|link=Everything|text=A zoomable map from the Planck length to the multiverse.}}
+{{Card|image=Video_How_I_Ruined_a_Village.jpg|link=The Projects|text=The four-part Minecraft roleplay saga on YouTube.}}
+{{Card|image=Screenshot_404_collapse.png|link=404 page|text=32 different things that happen when a page is missing.}}
+</div>
+
+<div class="main-columns"><div>
+== Featured article ==
+'''[[SOREDA]]''' is a role-playing game inspired by ''DELTARUNE'', ''OMORI'' and ''EARTHBOUND''. Its pitch asks you to "FIGHT or LIGHT to survive in a universe where everything is as easy and pleasant as a walk in the park!" The game's music and art are handmade, and it is still in development. '''[[SOREDA|Read more]]'''
+</div><div>
+== Did you know ==
+* Sinth stands for "'''S'''inth '''I'''s '''N'''ot '''T'''hat '''H'''ard", so the name contains itself. ([[Sinth]])
+* The chance of seeing the rocket launch on the 404 page is 1 in 404. ([[Happenings]])
+* The teapot page answers with the real HTTP status 418. ([[Secret pages]])
+* Pressing [[The Button]] does nothing, and it says so many times.
+</div><div>
+== Latest from the studio ==
+* '''12 December 2026''': [[yannosay.com]] relaunches with a new logo and Explore page.
+* '''29 November 2026''': [[Sinth version history|Sinth 5.6.2]] and [[Sinth IDE]] 0.2.1 are released.
+* '''21 November 2026''': [[Pretupid Launcher]] 0.2.1 and [[Pretupid Client]] 0.1.9 are released.
+* '''12 November 2026''': [[Yannosay Harmony]] 0.0.3-alpha is released.
+* [[Timeline|Full timeline]]
+</div><div>
+== Browse ==
+* [[:Category:Games|Games]]
+* [[:Category:Software|Software]]
+* [[:Category:Videos|Videos]]
+* [[:Category:Website|The website]]
+* [[:Category:Secrets|Secrets]] (spoilers)
+* [[Frequently asked questions]]
+* [[Special:AllPages|All pages]] and [[Special:Categories|all categories]]
+* [[Help:Contents|How to edit this wiki]]
+</div></div>

@@ -1,0 +1,20 @@
+<includeonly><table class="infobox {{{class|}}}"><tr><th colspan="2" class="infobox-title">{{{title|{{PAGENAME}}}}}</th></tr>{{#if:{{{subtitle|}}}|<tr><td colspan="2" class="infobox-subtitle">{{{subtitle}}}</td></tr>}}{{#if:{{{image|}}}|<tr><td colspan="2" class="infobox-image">[[File:{{{image}}}|{{{imagesize|260x200px}}}|alt={{{alt|{{{title|{{PAGENAME}}}}}}}}]]{{#if:{{{caption|}}}|<div class="infobox-caption">{{{caption}}}</div>}}</td></tr>}}{{#if:{{{data1|}}}|<tr><th scope="row" class="infobox-label">{{{label1|}}}</th><td class="infobox-data">{{{data1}}}</td></tr>}}{{#if:{{{data2|}}}|<tr><th scope="row" class="infobox-label">{{{label2|}}}</th><td class="infobox-data">{{{data2}}}</td></tr>}}{{#if:{{{data3|}}}|<tr><th scope="row" class="infobox-label">{{{label3|}}}</th><td class="infobox-data">{{{data3}}}</td></tr>}}{{#if:{{{data4|}}}|<tr><th scope="row" class="infobox-label">{{{label4|}}}</th><td class="infobox-data">{{{data4}}}</td></tr>}}{{#if:{{{data5|}}}|<tr><th scope="row" class="infobox-label">{{{label5|}}}</th><td class="infobox-data">{{{data5}}}</td></tr>}}{{#if:{{{data6|}}}|<tr><th scope="row" class="infobox-label">{{{label6|}}}</th><td class="infobox-data">{{{data6}}}</td></tr>}}{{#if:{{{data7|}}}|<tr><th scope="row" class="infobox-label">{{{label7|}}}</th><td class="infobox-data">{{{data7}}}</td></tr>}}{{#if:{{{data8|}}}|<tr><th scope="row" class="infobox-label">{{{label8|}}}</th><td class="infobox-data">{{{data8}}}</td></tr>}}{{#if:{{{data9|}}}|<tr><th scope="row" class="infobox-label">{{{label9|}}}</th><td class="infobox-data">{{{data9}}}</td></tr>}}{{#if:{{{data10|}}}|<tr><th scope="row" class="infobox-label">{{{label10|}}}</th><td class="infobox-data">{{{data10}}}</td></tr>}}{{#if:{{{data11|}}}|<tr><th scope="row" class="infobox-label">{{{label11|}}}</th><td class="infobox-data">{{{data11}}}</td></tr>}}{{#if:{{{data12|}}}|<tr><th scope="row" class="infobox-label">{{{label12|}}}</th><td class="infobox-data">{{{data12}}}</td></tr>}}{{#if:{{{data13|}}}|<tr><th scope="row" class="infobox-label">{{{label13|}}}</th><td class="infobox-data">{{{data13}}}</td></tr>}}{{#if:{{{data14|}}}|<tr><th scope="row" class="infobox-label">{{{label14|}}}</th><td class="infobox-data">{{{data14}}}</td></tr>}}{{#if:{{{data15|}}}|<tr><th scope="row" class="infobox-label">{{{label15|}}}</th><td class="infobox-data">{{{data15}}}</td></tr>}}{{#if:{{{data16|}}}|<tr><th scope="row" class="infobox-label">{{{label16|}}}</th><td class="infobox-data">{{{data16}}}</td></tr>}}{{#if:{{{data17|}}}|<tr><th scope="row" class="infobox-label">{{{label17|}}}</th><td class="infobox-data">{{{data17}}}</td></tr>}}{{#if:{{{data18|}}}|<tr><th scope="row" class="infobox-label">{{{label18|}}}</th><td class="infobox-data">{{{data18}}}</td></tr>}}{{#if:{{{data19|}}}|<tr><th scope="row" class="infobox-label">{{{label19|}}}</th><td class="infobox-data">{{{data19}}}</td></tr>}}{{#if:{{{data20|}}}|<tr><th scope="row" class="infobox-label">{{{label20|}}}</th><td class="infobox-data">{{{data20}}}</td></tr>}}{{#if:{{{below|}}}|<tr><td colspan="2" class="infobox-below">{{{below}}}</td></tr>}}</table></includeonly><noinclude>
+Shows a fact box at the right side of an article.
+
+== Usage ==
+<pre>
+{{Infobox
+| title = SOREDA
+| subtitle = Role-playing game
+| image = SOREDA_character.png
+| caption = The main character
+| label1 = Developer
+| data1 = [[Yannosay Productions]]
+| below = [https://soreda.yannosay.com soreda.yannosay.com]
+}}
+</pre>
+
+Up to 20 label and data pairs are supported. Empty rows are hidden.
+
+[[Category:Templates]]
+</noinclude>

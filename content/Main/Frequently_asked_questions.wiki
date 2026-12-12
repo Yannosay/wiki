@@ -1,0 +1,40 @@
+Answers to '''frequently asked questions''' about [[Yannosay Productions]] and its products.
+
+== Studio ==
+; What is Yannosay Productions?
+: A creative studio that makes games, tools, videos, music and code. See [[Yannosay Productions]].
+; How do I stay up to date?
+: Through the [[News]], its [https://yannosay.com/rss.xml RSS feed], [https://discord.gg/SUvcrafTQm Discord] and the [[YouTube channel]].
+; Who is in the studio, and where is it?
+: The studio has not published this.
+
+== SOREDA ==
+; When does SOREDA come out?
+: "In a few years", according to its site. There is no date. See [[SOREDA]].
+; On which platforms?
+: This has not been announced.
+
+== Sinth ==
+; What is Sinth?
+: "Sinth is a declarative and reactive language for the web. You write .sinth files and the Sinth compiler turns them into pure HTML, CSS and JavaScript." See [[Sinth]].
+; Is Sinth free?
+: Yes. It is free and open source under the AGPL-3.0 license.
+; Where do I get help?
+: Open an issue on [https://github.com/yannosay/sinth GitHub] or ask on [https://discord.gg/SUvcrafTQm Discord].
+
+== Pretupid ==
+; Is Pretupid free?
+: Yes, and it has no ads.
+; Does it belong to Mojang or Microsoft?
+: No. It is not an official Minecraft service and is not approved by or associated with Mojang or Microsoft.
+; Do I need the launcher to use the client?
+: No. [[Pretupid Client]] works with any launcher that can start Fabric.
+
+== Website ==
+; Why does the 404 page look different every time?
+: Because one of 32 [[Happenings|happenings]] is picked on each visit. See [[404 page]].
+; What does the button do?
+: Nothing. See [[The Button]].
+
+{{Navbox Yannosay}}
+[[Category:Studio]]

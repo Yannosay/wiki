@@ -1,0 +1,149 @@
+{{Spoiler warning|This article describes all 32 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
+'''Happenings''' are the 32 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=whale yannosay.com/nowhere?happening=whale].
+
+In the tables, "Loose" means that the digits can be picked up and thrown.
+
+== Common ==
+Each has a chance of about 4.5 %.
+{| class="wikitable sortable"
+! Name !! What happens !! What you can do !! Loose
+|-
+| [https://yannosay.com/nowhere?happening=drift drift] || Gravity is off. The digits float around and bounce off each other and the edges || Throw the digits || Yes
+|-
+| [https://yannosay.com/nowhere?happening=heavy heavy] || Gravity is switched on. The digits fall to the bottom and return later || Click a digit, or wait || Yes
+|-
+| [https://yannosay.com/nowhere?happening=shy shy] || The digits keep their distance from the pointer || Chase them || No
+|-
+| [https://yannosay.com/nowhere?happening=magnet magnet] || The pointer is a magnet || Click to switch between attracting and repelling || No
+|-
+| [https://yannosay.com/nowhere?happening=shuffle shuffle] || The digits change seats: 404, 044, 440 || Click one to swap it with its neighbour || No
+|-
+| [https://yannosay.com/nowhere?happening=stroll stroll] || The 0 gets bored, rolls off one side of the screen and comes back from the other || Watch || No
+|-
+| [https://yannosay.com/nowhere?happening=flicker flicker] || One digit is a broken light tube || Click it to repair it || No
+|-
+| [https://yannosay.com/nowhere?happening=rewrite rewrite] || The headline keeps deleting itself and trying [[#Sentences of rewrite|other words]] || Read || No
+|-
+| [https://yannosay.com/nowhere?happening=dial dial] || Every digit is a dial || Click to count up. [[#Numbers that dial knows|Some numbers know things]] || No
+|-
+| [https://yannosay.com/nowhere?happening=exposure exposure] || Like a photo with long exposure, moving digits leave outlines behind || Throw the digits || Yes
+|-
+| [https://yannosay.com/nowhere?happening=constellation constellation] || Stars come out and connect near the pointer || Click to pin the drawing to the sky || No
+|-
+| [https://yannosay.com/nowhere?happening=meteors meteors] || Shooting stars pass behind the digits and nudge them || Click to send one more || No
+|-
+| [https://yannosay.com/nowhere?happening=monument monument] || The digits turn out to be solid blocks || Move the pointer to turn them || No
+|-
+| [https://yannosay.com/nowhere?happening=balloon balloon] || The 0 is a balloon that fills up until it bursts and blows the 4s aside. A new 0 appears || Keep the pointer on it || No
+|-
+| [https://yannosay.com/nowhere?happening=watcher watcher] || The 0 opens an eye and looks at the pointer || Click to make it blink || No
+|-
+| [https://yannosay.com/nowhere?happening=glitch glitch] || The picture tears for a moment and acts as if nothing happened || Click a digit to tear it again || No
+|}
+
+== Uncommon ==
+Each has a chance of about 2.3 %.
+{| class="wikitable sortable"
+! Name !! What happens !! What you can do !! Loose
+|-
+| [https://yannosay.com/nowhere?happening=hands hands] || The digits slip, and two mechanical hands come down from the ceiling and put them back || Throw a digit away, or take it out of a hand || Yes
+|-
+| [https://yannosay.com/nowhere?happening=torch torch] || Power cut. The pointer is a torch || Click to find the light switch. The light returns by itself after about 20 seconds || No
+|-
+| [https://yannosay.com/nowhere?happening=pendulum pendulum] || The digits hang on strings and knock into each other || Grab one and its string snaps || Yes
+|-
+| [https://yannosay.com/nowhere?happening=snowfall snowfall] || It snows, and snow settles on the digits || Shake a digit to get rid of the snow || Yes
+|-
+| [https://yannosay.com/nowhere?happening=premiere premiere] || Two spotlights search the stage, find the 404 and give it its premiere, with camera flashes || Watch || No
+|-
+| [https://yannosay.com/nowhere?happening=leader leader] || An old film countdown runs with scratches and dust. The film is a 404 || Watch || No
+|-
+| [https://yannosay.com/nowhere?happening=rally rally] || The digits were always two paddles and a ball. They play to 4 points || Move the pointer up and down to play the left 4 || No
+|-
+| [https://yannosay.com/nowhere?happening=flood flood] || Water rises and the digits float. Then somebody pulls the plug || Move to make waves || Yes
+|-
+| [https://yannosay.com/nowhere?happening=fireflies fireflies] || The light goes out. Fireflies find the digits and trace their shape || Click to scare them away for a moment || No
+|-
+| [https://yannosay.com/nowhere?happening=dust dust] || The digits are made of dust and put themselves together again || Wave the pointer through them || No
+|}
+
+== Rare ==
+Each has a chance of about 0.9 %.
+{| class="wikitable sortable"
+! Name !! What happens !! What you can do
+|-
+| [https://yannosay.com/nowhere?happening=cat cat] || A pixel cat walks in, jumps on the 0, sits down and pushes the last 4 off, bit by bit || Click the 0 to scare it away
+|-
+| [https://yannosay.com/nowhere?happening=abduction abduction] || A pixel flying saucer takes the 0 with a beam, has a look at it and brings it back || Grab the 0 while it is in the beam, and they leave with nothing
+|-
+| [https://yannosay.com/nowhere?happening=collapse collapse] || The hole in the 0 turns into a black hole that pulls in the digits and the text. The bent light is really calculated, ray by ray || Watch
+|-
+| [https://yannosay.com/nowhere?happening=nighttrain nighttrain] || The last train of the night passes at the bottom and shakes the digits. About one lit window in twenty holds a cat || Look for the cats
+|-
+| [https://yannosay.com/nowhere?happening=whale whale] || A whale made of stars swims past behind the digits for about half a minute and lifts them a little || Watch
+|}
+
+== Legendary ==
+{{Spoiler begin|liftoff, 1 in 404}}
+[[File:Screenshot_404_liftoff.png|thumb|The rocket on its way through the clouds]]
+A short film. It is night at the studio's launch pad. After a countdown, "Liftoff": a rocket with the Y logo climbs through the clouds, and the stage separates. In space, the 404 appears out of the dark when spotlights on Earth find it. The digits then drift weightlessly and can be pushed around. The capsule flies past a little later and returns once a minute.
+
+"Skip" or the {{Key|Esc}} key ends the film early.
+
+You can wait for luck, or go straight to [https://yannosay.com/nowhere?happening=liftoff the launch]. The last line of [[btw.txt]] gives the same tip.
+{{Spoiler end}}
+
+== Sentences of rewrite ==
+The happening "rewrite" shows four of these at random on each visit.
+{| class="wikitable"
+! English !! German
+|-
+| This page went for a walk. || Diese Seite ist spazieren.
+|-
+| Nothing here. We checked twice. || Hier ist nichts. Wir haben zweimal nachgesehen.
+|-
+| You found the place where a page is not. || Du hast die Stelle gefunden, an der keine Seite ist.
+|-
+| Page not found, but you were. || Seite nicht gefunden, dich schon.
+|-
+| This page is on its lunch break. || Diese Seite macht Mittagspause.
+|-
+| We blame the cat. || Es war die Katze.
+|-
+| 404 pages found. Not this one. || 404 Seiten gefunden. Diese nicht.
+|-
+| Still not here. || Immer noch nicht da.
+|}
+
+== Numbers that dial knows ==
+{| class="wikitable"
+! Number !! What it says or does
+|-
+| 042 || Leads to the secret page [[Secret pages#/42|/42]]
+|-
+| 101 || "Switching protocols."
+|-
+| 200 || "OK. But still not here."
+|-
+| 403 || "You are not supposed to dial that."
+|-
+| 418 || Leads to the secret page [[Secret pages#/teapot|/teapot]]
+|-
+| 500 || "Now it is our fault."
+|-
+| 777 || "Jackpot. You win this page."
+|}
+
+== Gallery ==
+<gallery mode="packed" heights="150">
+File:Screenshot_404_hands.png|hands
+File:Screenshot_404_abduction.png|abduction
+File:Screenshot_404_collapse.png|collapse
+File:Screenshot_404_whale.png|whale
+File:Screenshot_404_snowfall.png|snowfall
+File:Screenshot_404_constellation.png|constellation
+</gallery>
+
+{{Navbox Website}}
+[[Category:Website]]
+[[Category:Secrets]]

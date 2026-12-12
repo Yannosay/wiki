@@ -1,0 +1,5 @@
+<includeonly><div class="spoiler mw-collapsible mw-collapsed" data-expandtext="Reveal" data-collapsetext="Hide"><div class="spoiler-title">{{{1|Spoiler}}}</div><div class="mw-collapsible-content"></includeonly><noinclude>
+Opens a spoiler box. Close it with <code><nowiki>{{Spoiler end}}</nowiki></code>.
+
+[[Category:Templates]]
+</noinclude>

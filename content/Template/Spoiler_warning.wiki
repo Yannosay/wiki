@@ -1,0 +1,5 @@
+<includeonly><div class="notice notice-spoiler" role="note"><strong>Spoilers ahead.</strong> {{{1|This article reveals things that are more fun to find on your own.}}}</div>[[Category:Articles with spoilers]]</includeonly><noinclude>
+Placed at the top of articles that reveal hidden things.
+
+[[Category:Templates]]
+</noinclude>

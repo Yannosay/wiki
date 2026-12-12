@@ -1,0 +1,20 @@
+The '''Yannosay Wiki''' collects what is publicly known about [[Yannosay Productions]], its games, tools and videos, and its website [[yannosay.com]]. It has {{NUMBEROFARTICLES}} articles and {{NUMBEROFFILES}} files.
+
+== Where the information comes from ==
+* the websites of the studio and its products
+* public repositories and package registries
+* public videos and their descriptions
+* a collection of facts from the studio about its website
+
+Facts that change, such as version numbers and prices, carry a date. Things the studio has not published are left out or named as unknown, not guessed.
+
+== Technology ==
+The wiki is built with [https://www.mediawiki.org MediaWiki], the software behind Wikipedia, and its skin Vector. All pages are stored as text in a [https://github.com/Yannosay/wiki public repository], rendered by MediaWiki and delivered by Cloudflare. [[Special:Version]] lists the installed version and extensions.
+
+== Privacy ==
+There are no accounts and no comments. If you change the appearance, for example to light mode, your choice is stored in a cookie in your browser. The wiki also keeps parts of its own code in the browser's storage so pages load faster.
+
+== Trademarks ==
+Minecraft is a trademark of Mojang. Other names belong to their owners. Pretupid is not an official Minecraft service and is not approved by or associated with Mojang or Microsoft.
+
+[[Category:Wiki]]

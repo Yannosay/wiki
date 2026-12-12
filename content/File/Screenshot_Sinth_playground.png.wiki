@@ -1,0 +1,6 @@
+{{File information
+| description = Screenshot of sinth.yannosay.com/playground, taken on 12 December 2026
+| source = https://sinth.yannosay.com/playground
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

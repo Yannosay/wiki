@@ -1,0 +1,5 @@
+<includeonly><table class="navbox" role="navigation"><tr><th colspan="2" class="navbox-title">[[Yannosay Productions]]</th></tr><tr><th scope="row">Games</th><td>[[SOREDA]] · [[YFun]]</td></tr><tr><th scope="row">Developer tools</th><td>[[Sinth]] · [[Sinth IDE]] · [[Minist]]</td></tr><tr><th scope="row">Minecraft</th><td>[[Pretupid]] · [[Pretupid Launcher]] · [[Pretupid Client]]</td></tr><tr><th scope="row">Creative and more</th><td>[[Yannosay Harmony]] · [[Everything]] · [[Destonize]] · [[Scoria Engine]]</td></tr><tr><th scope="row">Videos</th><td>[[YouTube channel]] · [[The Projects]] · [[Meet Sinth]]</td></tr><tr><th scope="row">Website</th><td>[[yannosay.com]] · [[News]] · [[404 page]] · [[Secret pages]] · [[The Button]]</td></tr><tr><th scope="row">Studio</th><td>[[Timeline]] · [[Brand]] · [[Official links]] · [[Open source projects]]</td></tr></table></includeonly><noinclude>
+{{Navbox Yannosay}}
+
+[[Category:Templates]]
+</noinclude>

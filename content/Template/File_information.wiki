@@ -1,0 +1,14 @@
+<includeonly>{| class="wikitable"
+! Description
+| {{{description|}}}
+|-
+! Source
+| {{{source|}}}
+|-
+! Owner
+| {{{owner|}}}
+|}</includeonly><noinclude>
+Describes a file: what it shows, where it comes from and who owns it.
+
+[[Category:Templates]]
+</noinclude>

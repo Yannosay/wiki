@@ -1,0 +1,6 @@
+{{File information
+| description = Thumbnail of the video "How To Start A Channel"
+| source = https://www.youtube.com/watch?v=SDsw1m5_pWQ
+| owner = Yannosay Productions. Minecraft content belongs to Mojang
+}}
+[[Category:Video thumbnails]]

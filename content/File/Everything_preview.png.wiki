@@ -1,0 +1,6 @@
+{{File information
+| description = The preview image of Everything
+| source = https://everything.yannosay.com
+| owner = Yannosay Productions
+}}
+[[Category:Artwork]]

@@ -1,0 +1,91 @@
+{{Infobox
+| class = infobox-dark
+| title = Sinth
+| subtitle = Compiled web language
+| image = Sinth_logo.png
+| alt = The Sinth 5 logo
+| label1 = Full name | data1 = Sinth Is Not That Hard
+| label2 = Developer | data2 = [[Yannosay Productions]]
+| label3 = First release | data3 = 4 May 2026
+| label4 = Latest release | data4 = 5.6.2 (29 November 2026)
+| label5 = License | data5 = AGPL-3.0, with a runtime exception for the sites you build
+| label6 = File extension | data6 = <code>.sinth</code>
+| label7 = Package | data7 = <code>@yannosay/sinth</code>
+| label8 = Requires | data8 = Node.js 18.17 or newer
+| below = [https://sinth.yannosay.com sinth.yannosay.com]
+}}
+'''Sinth''' is a compiled, type-checked, declarative and reactive language for websites and web apps, made by [[Yannosay Productions]]. The name is short for "'''S'''inth '''I'''s '''N'''ot '''T'''hat '''H'''ard", so its first word is the abbreviation itself.<ref name="news">{{Cite web |url=https://yannosay.com/news/what-even-is-sinth |title=What even is Sinth? |website=yannosay.com |date=27 September 2026 |access-date=12 December 2026}}</ref>
+
+A <code>.sinth</code> file holds markup, state, functions and scoped styles in one place. The compiler checks the project and turns it into prerendered HTML, scoped CSS and only the JavaScript each page needs.<ref name="site">{{Cite web |url=https://sinth.yannosay.com |title=Sinth |website=sinth.yannosay.com |access-date=12 December 2026}}</ref>
+
+== Example ==
+<syntaxhighlight lang="text">
+title = "Counter"
+
+var num count = 0
+
+Main {
+  Heading(level: 1) { "Count: " + count }
+  Button(onClick: count += 1) { "Increment" }
+}
+</syntaxhighlight>
+According to the project, this page builds to a 0.5 kB HTML file and 3.5 kB of compressed JavaScript, with runtime and router included.<ref name="github">{{Cite web |url=https://github.com/Yannosay/sinth |title=sinth |website=GitHub |access-date=12 December 2026}}</ref> [[Sinth syntax]] explains the language step by step.
+
+== Getting started ==
+<syntaxhighlight lang="bash">
+npx @yannosay/sinth create my-site
+cd my-site
+npm install
+npm run dev
+</syntaxhighlight>
+Without installing anything, you can write Sinth in the [https://sinth.yannosay.com/playground playground], which runs the real compiler in the browser, or follow the [https://sinth.yannosay.com/docs/getting-started/tutorial tutorial].
+
+== Features ==
+; Reactive state
+: Assigning to a variable updates exactly the parts of the page that use it. Arrays and objects can be changed in place.
+; Compile-time checks
+: <code>sinth check</code> reports unknown names, wrong types, missing arguments and missing component parameters, with a code frame and a hint.
+; Prerendered pages
+: Every file in <code>pages/</code> becomes a prerendered page. Links switch between pages without a full reload.
+; Components
+: Parameters, two-way bindings, slots and scoped styles, plus the [[Sinth UI library]] with 28 accessible components.
+; API routes
+: Files in <code>functions/</code> answer requests with the standard Fetch API.
+; Deployment
+: <code>sinth deploy</code> supports Cloudflare, Vercel and Netlify. GitHub Pages and any static host work too.
+; Desktop apps
+: The same project can become an app for Windows, macOS and Linux.
+; Configuration
+: Environment variables are checked when compiling. Redirects and headers are written once for every host.
+; Security
+: Output is escaped, links are checked and a strict content policy is set by default.
+; AI agents
+: <code>npx sinth skill</code> installs a skill that teaches coding agents to write Sinth.
+
+== Tools ==
+* [[Sinth command line]], the <code>sinth</code> command
+* [[Sinth IDE]], a desktop editor in early development
+* An extension for Visual Studio Code
+
+== History ==
+{{Main|Sinth version history}}
+The first version appeared on npm on 4 May 2026. Sinth 5, released on 7 November 2026, is a ground-up rewrite of the compiler, the runtime and the tools.
+
+== Media ==
+The video "[[Meet Sinth]]" introduces the language. It is the featured video on the YouTube page of the website.
+
+<gallery mode="packed" heights="150">
+File:Screenshot_Sinth_website.png|The website of Sinth
+File:Screenshot_Sinth_playground.png|The playground
+File:Sinth_repository_cover.png|Cover image of the repository
+</gallery>
+
+== References ==
+<references />
+
+{{Navbox Sinth}}
+{{Navbox Yannosay}}
+[[Category:Sinth]]
+[[Category:Products]]
+[[Category:Software]]
+[[Category:Developer tools]]

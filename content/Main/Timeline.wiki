@@ -1,0 +1,70 @@
+This '''timeline''' lists public events in the history of [[Yannosay Productions]]. Dates come from public repositories, package registries, YouTube and the history of the website. Times are in UTC.
+
+== 2025 ==
+{| class="wikitable"
+! Date !! Event
+|-
+| 10 April || "[[The Projects#How To Start A Channel|How To Start A Channel]]", the first video of [[The Projects]], goes online
+|-
+| 27 April || "[[The Projects#I Was Wanted Again|I Was Wanted Again]]", episode 2
+|-
+| 3 May || "20 SUBSCRIBERS" thanks the first viewers
+|-
+| 10 June || "How to Make Stupid Speedruns (this video makes no sense)"
+|-
+| 25 December || "[[The Projects#The Christmas Party|The Christmas Party]]", episode 3
+|}
+
+== 2026 ==
+{| class="wikitable"
+! Date !! Event
+|-
+| 2 February || "Minecraft But I Get Ragebaited"
+|-
+| 4 May || First version of [[Sinth]], 0.0.4, on npm
+|-
+| 8 May || "[[The Projects#How I Ruined a Village|How I Ruined a Village]]" ends [[The Projects]]
+|-
+| 11 May || The Sinth repository is created on GitHub
+|-
+| 14 May || "Sinth - The New Coding Language", shown on the website as "[[Meet Sinth]]"
+|-
+| 31 May || The website gets its [[News|news page]]
+|-
+| 12 June || Sinth 2.0.0 and 3.0.0 are released on the same day
+|-
+| 4 August || Sinth 4.0.0
+|-
+| 16 August || The [[Pretupid]] repository is created on GitHub
+|-
+| 6 September || First release of [[Destonize]]
+|-
+| 27 September || The articles "[[What even is Sinth]]" and "[[Website Overhaul]]"
+|-
+| 28 September || The article "[[New Video Dropping Soon]]"
+|-
+| 7 November || Sinth 5.0.0, a rewrite of the compiler. The website redesign begins and adds an About page
+|-
+| 9 November || First alpha of [[Yannosay Harmony]]
+|-
+| 15 November || First release of [[Pretupid Client]]
+|-
+| 17 November || [[SOREDA]] and Pretupid are added to the website. The Movies and Illustrations sections are dropped
+|-
+| 18 November || The digits on the [[404 page]] float for the first time
+|-
+| 21 November || Pretupid Launcher 0.2.1 and Pretupid Client 0.1.9
+|-
+| 27 November || First release of [[Sinth IDE]]
+|-
+| 29 November || Sinth 5.6.2 and Sinth IDE 0.2.1
+|-
+| 12 December || Relaunch of [[yannosay.com]] with a new logo, a new Explore page, [[Secret pages|secret pages]], 32 [[Happenings|happenings]] and extended [[News formatting|article formatting]]
+|}
+
+== See also ==
+* [[Sinth version history]]
+* [[Pretupid version history]]
+
+{{Navbox Yannosay}}
+[[Category:Studio]]

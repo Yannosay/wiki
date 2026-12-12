@@ -1,0 +1,40 @@
+{{Infobox
+| title = YFun
+| subtitle = Browser games
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = Also called | data2 = YannoFun
+| label3 = Repository | data3 = [https://github.com/Yannosay/yfun GitHub]
+| label4 = Created | data4 = 1 February 2026
+| label5 = License | data5 = All rights reserved
+}}
+'''YFun''', titled '''YannoFun''' on its start page, is a website with small games and toys. Its repository describes it as "Bored? Gotcha, free, no ads - a fun website, highly inspired by Neal!"<ref>{{Cite web |url=https://github.com/Yannosay/yfun |title=yfun |website=GitHub |access-date=12 December 2026}}</ref>
+
+== Contents ==
+{| class="wikitable"
+! Folder !! Title
+|-
+| <code>chattogether</code> || Fun Anonymous Chat
+|-
+| <code>drawtogether</code> || Draw Together
+|-
+| <code>flappybird</code> || Flappy Bird
+|-
+| <code>getbrokefast</code> || Get Broke Fast
+|-
+| <code>gravityballs</code> || Physics Playground
+|-
+| <code>shopyourself</code> || Fake Shop Simulator Ultimate
+|-
+| <code>snake</code> || Snake Game
+|-
+| <code>tictactoe</code> || Ultimate Tic Tac Toe
+|-
+| <code>tntclicker</code> || TNT Clicker
+|}
+
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Games]]
+[[Category:Products]]

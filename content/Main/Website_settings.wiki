@@ -1,0 +1,13 @@
+The '''settings''' of [[yannosay.com]] open with the gear in the header of every page.
+
+== Dynamic Cursor ==
+"Replaces your mouse cursor with a glass one." The cursor reacts to links and text. It is off by default and only for devices with a mouse. The choice is saved in the browser.
+
+== Language ==
+The website is available in English and German. The setting is marked as experimental. Both languages use the same addresses, and the choice is kept in a cookie.
+
+== Reduced motion ==
+There is no switch for this on the website. Visitors whose system asks for reduced motion get a calmer [[404 page]], on which only two [[Happenings|happenings]] appear.
+
+{{Navbox Website}}
+[[Category:Website]]

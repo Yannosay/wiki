@@ -1,0 +1,5 @@
+<includeonly><div class="hatnote">{{{1}}}</div></includeonly><noinclude>
+A short note above an article or section.
+
+[[Category:Templates]]
+</noinclude>

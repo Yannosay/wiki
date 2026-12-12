@@ -1,0 +1,95 @@
+{{Hatnote|This is an overview of Sinth 5. The complete reference is the [https://sinth.yannosay.com/docs official documentation].}}
+The '''syntax of [[Sinth]]''' combines markup, state, logic and styles in one <code>.sinth</code> file. This article covers the parts you meet first.
+
+== A complete page ==
+<syntaxhighlight lang="text">
+var num count = 0
+computed str label = count == 1 ? "time" : "times"
+
+Main {
+  Heading(level: 1) { "Hello, Sinth" }
+  Button(onClick: count += 1) { "Clicked " + count + " " + label }
+}
+
+style {
+  main { fontFamily: "system-ui, sans-serif"; padding: "2rem" }
+  button { font: "inherit"; padding: "0.5rem 1rem" }
+}
+</syntaxhighlight>
+* The first lines declare state.
+* <code>Main</code>, <code>Heading</code> and <code>Button</code> are markup. Attributes stand in parentheses and content in braces.
+* The <code>style</code> block is scoped to the file. Property names use camel case.
+* A comment starts with <code>--</code>.
+
+== Types ==
+{| class="wikitable"
+! Type !! Meaning !! Default value
+|-
+| <code>str</code> || Text || <code>""</code>
+|-
+| <code>num</code> || Number || <code>0</code>
+|-
+| <code>bool</code> || True or false || <code>false</code>
+|-
+| <code>obj</code> || Object || <code>null</code>
+|-
+| <code>any</code> || Any value || <code>null</code>
+|-
+| <code>str[]</code> || List of a type || <code>[]</code>
+|-
+| <code>str?</code> || A value that may be missing || <code>null</code>
+|}
+The type can be left out when there is a first value: <code>var count = 0</code> is a <code>num</code>. The older type <code>int</code> still works but is deprecated.
+
+== Declarations ==
+{| class="wikitable"
+! Keyword !! What it does
+|-
+| <code>var</code> || Reactive state. Assigning to it updates the page
+|-
+| <code>const</code> || A value that cannot be assigned again
+|-
+| <code>computed</code> || A value calculated from others that stays up to date
+|-
+| <code>persist var</code> || State that survives a reload, kept in the browser's local storage
+|}
+
+== Functions and components ==
+This part of a component shows a parameter with a default, state, a computed value and a function. It is shortened from the project's README.<ref>{{Cite web |url=https://github.com/Yannosay/sinth |title=sinth |website=GitHub |access-date=12 December 2026}}</ref>
+<syntaxhighlight lang="text">
+import { Button, Field } from "sinth:ui"
+
+component TodoList(str title = "Todos") {
+  persist var obj[] todos = []
+  var str draft = ""
+  computed num left = todos.filter((t) => not t.done).length
+
+  function add() {
+    if draft.trim() == "" return
+    todos.push({ text: draft.trim(), done: false })
+    draft = ""
+  }
+}
+</syntaxhighlight>
+
+== Choices with match ==
+Since version 5.6.0, <code>match</code> chooses by value, by condition or falls back to <code>else</code>. It works as a value, in functions and in markup.
+
+== Error messages ==
+The compiler names the problem, shows the place and suggests a fix:
+<syntaxhighlight lang="text">
+error[E0302]: Unknown name 'cuont'
+  --> pages/index.sinth:12:20
+hint: Did you mean 'count'?
+</syntaxhighlight>
+
+== Differences from JavaScript ==
+* <code>==</code> is always strict. Comparing a number with text is a compile error.
+* <code>and</code>, <code>or</code> and <code>not</code> are operators.
+* <code>let</code>, <code>switch</code>, <code>class</code> and JSX are errors that show the Sinth way to write them.
+
+== References ==
+<references />
+
+{{Navbox Sinth}}
+[[Category:Sinth]]

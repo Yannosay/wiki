@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "collapse" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=collapse
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

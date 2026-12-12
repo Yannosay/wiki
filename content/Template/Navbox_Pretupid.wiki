@@ -1,0 +1,5 @@
+<includeonly><table class="navbox" role="navigation"><tr><th colspan="2" class="navbox-title">[[Pretupid]]</th></tr><tr><th scope="row">Launcher</th><td>[[Pretupid Launcher]] · [[Pretupid version history]]</td></tr><tr><th scope="row">Client</th><td>[[Pretupid Client]] · [[Pretupid Client modules]]</td></tr><tr><th scope="row">Links</th><td>[https://pretupid.yannosay.com Website] · [https://pretupid.yannosay.com/download Download] · [https://github.com/Yannosay/pretupid GitHub]</td></tr></table></includeonly><noinclude>
+{{Navbox Pretupid}}
+
+[[Category:Templates]]
+</noinclude>

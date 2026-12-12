@@ -1,0 +1,6 @@
+{{File information
+| description = The icon of Sinth IDE
+| source = https://github.com/Yannosay/sinth-ide
+| owner = Yannosay Productions
+}}
+[[Category:Logos]]

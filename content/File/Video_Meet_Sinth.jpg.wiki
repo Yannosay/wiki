@@ -1,0 +1,6 @@
+{{File information
+| description = Thumbnail of the video "Meet Sinth"
+| source = https://www.youtube.com/watch?v=W0tOMTiIF0Q
+| owner = Yannosay Productions
+}}
+[[Category:Video thumbnails]]

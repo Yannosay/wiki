@@ -1,0 +1,13 @@
+{{Infobox
+| title = New Video Dropping Soon
+| subtitle = News article
+| label1 = Author | data1 = Yannosay
+| label2 = Published | data2 = 28 September 2026
+| label3 = Tags | data3 = announcement, youtube
+| label4 = Reading time | data4 = 1 minute
+| below = [https://yannosay.com/news/new-video-dropping-soon Read the article]
+}}
+'''New Video Dropping Soon''' is a short [[News|news article]] on [[yannosay.com]], published on 28 September 2026. It says that a new video will appear on the [[YouTube channel]] in the next days. The public list of videos on the channel has no newer entry than 8 May 2026 {{As of}}.
+
+{{Navbox Website}}
+[[Category:News]]

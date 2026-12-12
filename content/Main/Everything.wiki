@@ -1,0 +1,42 @@
+{{Infobox
+| class = infobox-dark
+| title = Everything
+| subtitle = Interactive map
+| image = Everything_preview.png
+| alt = The title Everything in front of planets
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = Platform | data2 = Web browser
+| label3 = Stars | data3 = 113,000
+| label4 = Galaxies | data4 = 44,000
+| label5 = Price | data5 = Free
+| below = [https://everything.yannosay.com everything.yannosay.com]
+}}
+'''Everything''' is an interactive map of every scale of reality by [[Yannosay Productions]]. You can zoom "from strings and quarks to cells, Earth, 113,000 stars, 44,000 galaxies and the multiverse." The site promises "Real catalogues, real images, sourced facts."<ref>{{Cite web |url=https://everything.yannosay.com |title=Everything |website=everything.yannosay.com |access-date=12 December 2026}}</ref>
+
+== Using the map ==
+{| class="wikitable"
+! Action !! Control
+|-
+| Zoom || Scroll, pinch, or the + and − buttons
+|-
+| Move || Drag
+|-
+| Travel to a place || Double-click it
+|-
+| Search || The Search button or {{Key|/}}
+|-
+| Sound || The Sound button or {{Key|M}}. Sound is off at the start
+|}
+A trail at the top shows where you are, for example "Observable universe, Local Group, Milky Way, The Sun, Earth". A ruler at the bottom shows the current scale. The Sources button lists where facts, pictures and sounds come from.
+
+== Gallery ==
+<gallery mode="packed" heights="160">
+File:Screenshot_Everything_map.png|The area around Earth
+</gallery>
+
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Products]]
+[[Category:Software]]

@@ -1,0 +1,24 @@
+{{Infobox
+| title = Meet Sinth
+| subtitle = Video
+| image = Video_Meet_Sinth.jpg
+| alt = Thumbnail with the words New Language and the Sinth logo
+| label1 = Title on YouTube | data1 = Sinth - The New Coding Language
+| label2 = Channel | data2 = Sinth
+| label3 = Published | data3 = 14 May 2026
+| label4 = Length | data4 = 1:14
+| label5 = About | data5 = [[Sinth]]
+| below = [https://www.youtube.com/watch?v=W0tOMTiIF0Q Watch on YouTube]
+}}
+'''Meet Sinth''' is a short video that introduces the language [[Sinth]]. It is the featured video on the YouTube page of [[yannosay.com]], which calls it "Meet Sinth". On YouTube its title is "Sinth - The New Coding Language", and it is on the separate channel of Sinth rather than on the [[YouTube channel|studio's channel]].<ref>{{Cite web |url=https://www.youtube.com/watch?v=W0tOMTiIF0Q |title=Sinth - The New Coding Language |website=YouTube |access-date=12 December 2026}}</ref>
+
+The description promises "a brief introduction to the language" and says the goal is that you no longer have to use JavaScript. It also invites viewers to the Discord server to help shape the language.
+
+The video was published ten days after the first version of Sinth appeared on npm, so it shows an early state of the language. For the current one, see [[Sinth syntax]].
+
+== References ==
+<references />
+
+{{Navbox Sinth}}
+[[Category:Videos]]
+[[Category:Sinth]]

@@ -1,0 +1,49 @@
+{{Infobox
+| title = YouTube channel
+| subtitle = @yannosay
+| image = Video_Minecraft_But_I_Get_Ragebaited.jpg
+| caption = Thumbnail of "Minecraft But I Get Ragebaited"
+| label1 = Channel | data1 = Yannosay
+| label2 = First video | data2 = 10 April 2025
+| label3 = Topics | data3 = Roleplays, introductions, updates
+| below = [https://www.youtube.com/@yannosay youtube.com/@yannosay]
+}}
+The '''YouTube channel''' of [[Yannosay Productions]] is called Yannosay. Its description reads "I love sharing creative work, so that's what I am doing here!"<ref>{{Cite web |url=https://www.youtube.com/@yannosay |title=Yannosay |website=YouTube |access-date=12 December 2026}}</ref> The website sorts the videos into three kinds:
+* '''Videos''': showcases, introductions and updates
+* '''Roleplays''': story-driven videos with their own characters
+* '''Behind the scenes'''
+
+== Videos ==
+These are the public videos {{As of}}. Dates are in UTC.
+{| class="wikitable sortable"
+! Date !! Title !! Length !! Series
+|-
+| 2025-04-10 || [https://www.youtube.com/watch?v=SDsw1m5_pWQ How To Start A Channel] || 4:54 || [[The Projects]], episode 1
+|-
+| 2025-04-27 || [https://www.youtube.com/watch?v=l-TROFGLsyc I Was Wanted Again] || 11:16 || [[The Projects]], episode 2
+|-
+| 2025-05-03 || [https://www.youtube.com/watch?v=-YOzKt0xPWQ 20 SUBSCRIBERS] || 1:25 ||
+|-
+| 2025-06-10 || [https://www.youtube.com/watch?v=tjjtzzNbojo How to Make Stupid Speedruns (this video makes no sense)] || 4:36 ||
+|-
+| 2025-12-25 || [https://www.youtube.com/watch?v=kxmnOZP7CWE The Christmas Party] || 10:06 || [[The Projects]], episode 3
+|-
+| 2026-02-02 || [https://www.youtube.com/watch?v=UXl4rJYmkQE Minecraft But I Get Ragebaited] || 3:36 ||
+|-
+| 2026-05-08 || [https://www.youtube.com/watch?v=6mpk3kaysOc How I Ruined a Village] || 15:00 || [[The Projects]], episode 4
+|}
+
+The introduction to [[Sinth]], "[[Meet Sinth]]", is on a separate channel.
+
+== Gallery ==
+<gallery mode="packed" heights="130">
+File:Video_How_To_Start_A_Channel.jpg|How To Start A Channel
+File:Video_How_to_Make_Stupid_Speedruns.jpg|How to Make Stupid Speedruns
+File:Video_Minecraft_But_I_Get_Ragebaited.jpg|Minecraft But I Get Ragebaited
+</gallery>
+
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Videos]]

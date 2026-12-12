@@ -1,0 +1,6 @@
+{{File information
+| description = Thumbnail of the video "How I Ruined a Village"
+| source = https://www.youtube.com/watch?v=6mpk3kaysOc
+| owner = Yannosay Productions. Minecraft content belongs to Mojang
+}}
+[[Category:Video thumbnails]]

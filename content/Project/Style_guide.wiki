@@ -1,0 +1,17 @@
+This '''style guide''' keeps the articles of the Yannosay Wiki consistent.
+
+== Content ==
+* Write only what a public source says, and name the source with <code><nowiki>{{Cite web}}</nowiki></code>.
+* Do not guess. If something is unknown, say so or leave it out.
+* Give facts that change a date: <code><nowiki>{{As of|12 December 2026}}</nowiki></code>.
+* Keep the spelling of official quotes, for example "FIGHT or LIGHT".
+* Use "they" for people whose pronouns are not stated, and do not publish private details.
+
+== Form ==
+* Start with the name of the subject in bold and one sentence that says what it is.
+* Link a term when it appears for the first time.
+* Write dates as "12 December 2026". In sortable tables, use "2026-12-12".
+* Articles about hidden things start with <code><nowiki>{{Spoiler warning}}</nowiki></code>.
+* End with the matching navigation box and at least one category.
+
+[[Category:Wiki]]

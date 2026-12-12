@@ -1,0 +1,41 @@
+This is the '''version history of [[Sinth]]'''. It lists the main releases. The complete list is in the [https://github.com/Yannosay/sinth/blob/main/CHANGELOG.md changelog].
+
+== Overview ==
+{| class="wikitable"
+! Version !! Date !! Notable changes
+|-
+| 0.0.4 || 4 May 2026 || First version on npm
+|-
+| 2.0.0 || 12 June 2026 ||
+|-
+| 3.0.0 || 12 June 2026 || Released about an hour after 2.0.0
+|-
+| 4.0.0 || 4 August 2026 ||
+|-
+| 4.1.0 || 7 August 2026 || Last version before the rewrite
+|-
+| 5.0.0 || 7 November 2026 || Rewrite of the compiler, runtime and tools
+|-
+| 5.4.0 || 28 November 2026 || Desktop apps, redesigned [[Sinth UI library]]
+|-
+| 5.5.0 || 29 November 2026 || <code>create .</code> for existing folders, custom domains on Cloudflare
+|-
+| 5.6.0 || 29 November 2026 || <code>match</code>, pattern literals, destructuring and hyphenated names
+|-
+| 5.6.2 || 29 November 2026 || Omitted nullable parameters are <code>null</code>
+|}
+
+== Sinth 5 ==
+Sinth 5 was announced in the article "[[What even is Sinth]]". Most Sinth 4 code compiles unchanged. The most visible changes were:
+* compile-time checks with error codes and hints
+* <code>computed</code>, <code>const</code> and <code>persist var</code>
+* components with reactive and two-way parameters, slots and their own state
+* scoped styles with nesting and SCSS support
+* the first version of <code>sinth:ui</code>
+* prerendering of every page
+* a new command line and a development server that keeps state
+
+After an upgrade from Sinth 4, <code>sinth check</code> reports every incompatibility with its location. The documentation has a [https://sinth.yannosay.com/docs/reference/migration migration guide].
+
+{{Navbox Sinth}}
+[[Category:Sinth]]

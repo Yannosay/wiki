@@ -1,0 +1,56 @@
+{{Infobox
+| title = Pretupid
+| subtitle = Minecraft launcher and client
+| image = Pretupid_logo.png
+| imagesize = 140x140px
+| alt = A pixelated blue diamond with the letter P
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = Parts | data2 = [[Pretupid Launcher]]<br>[[Pretupid Client]]
+| label3 = Launcher | data3 = 0.2.1 (21 November 2026)
+| label4 = Client | data4 = 0.1.9 (21 November 2026)
+| label5 = Platforms | data5 = Windows, macOS, Linux
+| label6 = Price | data6 = Free, no ads
+| label7 = License | data7 = AGPL-3.0 according to its site
+| below = [https://pretupid.yannosay.com pretupid.yannosay.com]
+}}
+'''Pretupid''' is a free Minecraft project by [[Yannosay Productions]]. It has two parts that belong together: [[Pretupid Launcher]], a desktop app that installs and starts Minecraft, and [[Pretupid Client]], a mod that adds modules, cosmetics and friends to the game. Its tagline is "The Minecraft launcher that just works."<ref name="explore">{{Cite web |url=https://yannosay.com/explore |title=Explore |website=yannosay.com |access-date=12 December 2026}}</ref>
+
+{{Notice|'''NOT AN OFFICIAL MINECRAFT SERVICE. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.'''}}
+
+== Idea ==
+The About page explains why the launcher exists: modern Minecraft launchers are "slow, bloated, full of ads and filled with in-game purchases". Pretupid is meant to be a fast, reliable launcher that stays out of the way.<ref name="about">{{Cite web |url=https://pretupid.yannosay.com/about |title=About Pretupid Launcher |website=pretupid.yannosay.com |access-date=12 December 2026}}</ref>
+
+== The two parts ==
+{| class="wikitable"
+! !! [[Pretupid Launcher]] !! [[Pretupid Client]]
+|-
+! What it is
+| Desktop app || Fabric mod
+|-
+! What it does
+| Installs Minecraft, mod loaders, mods and modpacks || Adds modules, a movable HUD, cosmetics, emotes and friends
+|-
+! Works without the other part
+| Yes || Yes, with any launcher
+|-
+! Built with
+| Rust, Tauri 2, Vue 3 || Java
+|}
+
+== Gallery ==
+<gallery mode="packed" heights="160">
+File:Pretupid_Launcher_library.webp|The library of the launcher
+File:Pretupid_Launcher_browse.webp|Browsing mods from Modrinth
+File:Pretupid_Client_title_screen.webp|The main menu with the client
+File:Pretupid_Client_in_game.webp|HUD modules in the game
+</gallery>
+
+== References ==
+<references />
+
+{{Navbox Pretupid}}
+{{Navbox Yannosay}}
+[[Category:Pretupid]]
+[[Category:Products]]
+[[Category:Software]]
+[[Category:Minecraft]]

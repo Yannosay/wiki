@@ -1,0 +1,38 @@
+The '''Sinth command line''' is the <code>sinth</code> command that comes with [[Sinth]]. It creates, runs, checks, builds and deploys projects.<ref>{{Cite web |url=https://sinth.yannosay.com/docs/tooling/cli |title=The CLI |website=Sinth documentation |access-date=12 December 2026}}</ref>
+
+{| class="wikitable"
+! Command !! What it does
+|-
+| <code>sinth create</code> || Creates a project. Templates are <code>starter</code>, <code>minimal</code> and <code>blank</code>. <code>create .</code> uses the current folder
+|-
+| <code>sinth dev</code> || Development server with hot reload that keeps state and scroll position, and an error overlay
+|-
+| <code>sinth build</code> || Production build with prerendering, minification, hashed files, headers, redirects, sitemap and <code>llms.txt</code>
+|-
+| <code>sinth preview</code> || Serves the finished build locally
+|-
+| <code>sinth deploy</code> || Builds and deploys to Cloudflare, Vercel or Netlify
+|-
+| <code>sinth check</code> || Checks every page and module without writing files. <code>--json</code> prints results for machines
+|-
+| <code>sinth skill</code> || Installs the Sinth skill for AI coding agents
+|-
+| <code>sinth desktop</code> || Packages the project as a desktop app, with <code>init</code>, <code>dev</code> and <code>build</code>
+|-
+| <code>sinth new</code> || Creates a page or a component
+|-
+| <code>sinth info</code> || Prints versions and project settings for bug reports
+|}
+
+Every command accepts <code>--root</code> followed by a folder. The short forms are <code>init</code> for <code>create</code>, <code>start</code> for <code>dev</code> and <code>serve</code> for <code>preview</code>.
+
+== Environment variables ==
+* <code>SINTH_NO_UPDATE_CHECK=1</code> turns off the update check, which runs at most once a day.
+* <code>NO_COLOR=1</code> turns off coloured output.
+
+== References ==
+<references />
+
+{{Navbox Sinth}}
+[[Category:Sinth]]
+[[Category:Developer tools]]

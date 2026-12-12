@@ -1,0 +1,9 @@
+<includeonly>{{#if:{{{author|}}}|{{{author}}}.&#32;}}[{{{url}}} "{{{title}}}"].{{#if:{{{website|}}}|&#32;''{{{website}}}''.}}{{#if:{{{date|}}}|&#32;{{{date}}}.}}{{#if:{{{access-date|}}}|&#32;Retrieved {{{access-date}}}.}}</includeonly><noinclude>
+Formats a web source inside a reference.
+
+<pre>
+<ref>{{Cite web |url=https://yannosay.com/about |title=About |website=Yannosay Productions |access-date=12 December 2026}}</ref>
+</pre>
+
+[[Category:Templates]]
+</noinclude>

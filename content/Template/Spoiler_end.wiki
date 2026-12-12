@@ -1,0 +1,5 @@
+<includeonly></div></div></includeonly><noinclude>
+Closes a box opened with <code><nowiki>{{Spoiler begin|Title}}</nowiki></code>.
+
+[[Category:Templates]]
+</noinclude>

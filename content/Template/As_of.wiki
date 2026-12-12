@@ -1,0 +1,5 @@
+<includeonly>as of {{{1|12 December 2026}}}</includeonly><noinclude>
+Marks a statement that will age.
+
+[[Category:Templates]]
+</noinclude>

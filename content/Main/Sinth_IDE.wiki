@@ -1,0 +1,48 @@
+{{Infobox
+| title = Sinth IDE
+| subtitle = Desktop editor
+| image = Sinth_IDE_icon.png
+| imagesize = 120x120px
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = First release | data2 = 0.1.0 (27 November 2026)
+| label3 = Latest release | data3 = 0.2.1 (29 November 2026)
+| label4 = Platforms | data4 = Windows, macOS, Linux
+| label5 = Built with | data5 = Tauri, Vue, Monaco
+| label6 = License | data6 = AGPL-3.0
+| below = [https://github.com/Yannosay/sinth-ide GitHub]
+}}
+'''Sinth IDE''' is the free, open source desktop editor for [[Sinth]] projects. It is in early development, so features may change between versions.<ref>{{Cite web |url=https://github.com/Yannosay/sinth-ide |title=sinth-ide |website=GitHub |access-date=12 December 2026}}</ref>
+
+== Features ==
+* '''Run in one click.''' The title bar offers Run, Build, Preview, Check and Deploy.
+* '''Built-in preview''' next to the code that updates on every save, with phone and tablet sizes.
+* '''No compiler setup.''' It uses the project's own compiler and offers to install one if none exists.
+* '''Help while typing''': highlighting, completions, hover documentation, snippets and formatting.
+* '''Problems in place.''' Every save runs <code>sinth check</code> and marks errors in the editor.
+* '''Terminal''' with tabs and search.
+* '''Safe with outside edits.''' Open files pick up changes from git, formatters or AI agents.
+* '''Desktop apps''' can be run and built from the editor.
+
+== Shortcuts ==
+{| class="wikitable"
+! Keys !! Action
+|-
+| {{Key|Ctrl}} + {{Key|P}} || Open a file quickly
+|-
+| {{Key|Ctrl}} + {{Key|Shift}} + {{Key|P}} || Command palette
+|-
+| {{Key|Ctrl}} + {{Key|Shift}} + {{Key|V}} || Preview
+|}
+
+== Installation ==
+Installers are on the [https://github.com/Yannosay/sinth-ide/releases releases page]: <code>.msi</code> or <code>.exe</code> for Windows, <code>.dmg</code> for macOS and <code>.AppImage</code>, <code>.deb</code> or <code>.rpm</code> for Linux. The Sinth compiler needs Node.js 18 or newer. The macOS app is not notarized yet, so the first start needs a right-click and '''Open'''.
+
+== References ==
+<references />
+
+{{Navbox Sinth}}
+{{Navbox Yannosay}}
+[[Category:Sinth]]
+[[Category:Products]]
+[[Category:Software]]
+[[Category:Developer tools]]

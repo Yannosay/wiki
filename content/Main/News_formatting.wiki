@@ -1,0 +1,73 @@
+'''News formatting''' is the markup that authors can use in articles on the [[News]] page of [[yannosay.com]]. It was extended with the relaunch on 12 December 2026. HTML is not supported and gets removed.
+
+== Text ==
+{| class="wikitable"
+! You write !! What it does
+|-
+| <code><nowiki>**bold**</nowiki></code> || Bold
+|-
+| <code><nowiki>*italic*</nowiki></code> || Italic
+|-
+| <code><nowiki>~~struck out~~</nowiki></code> || Struck out
+|-
+| <code><nowiki>==marked==</nowiki></code> || Marked
+|-
+| <code><nowiki>`code`</nowiki></code> || Code
+|-
+| <code><nowiki>10^2^</nowiki></code> || Raised text
+|-
+| <code><nowiki>[[Ctrl]]</nowiki></code> || A keyboard key
+|-
+| <code><nowiki>||secret||</nowiki></code> || A spoiler that opens on click
+|-
+| <code><nowiki>[text](https://...)</nowiki></code> || Link
+|-
+| <code><nowiki>[text](https://...){button}</nowiki></code> || Link that looks like a button
+|}
+
+== Structure ==
+{| class="wikitable"
+! You write !! What it does
+|-
+| <code>##</code>, <code>###</code>, <code>####</code> || Headings. Each gets its own link
+|-
+| <code><nowiki>[toc]</nowiki></code> || Table of contents
+|-
+| <code><nowiki>---</nowiki></code> || Dividing line
+|-
+| <code><nowiki>- [x]</nowiki></code> || Checklist
+|-
+| <code>&gt;</code> || Quote
+|-
+| <code><nowiki>[^1]</nowiki></code> || Footnote
+|-
+| <code><nowiki>:::details Title ... :::</nowiki></code> || Text that folds open
+|}
+Lists, numbered lists and tables work as well.
+
+== Boxes ==
+A quote that starts with one of these words becomes a coloured box. It can have its own title.
+* <code><nowiki>> [!NOTE]</nowiki></code>
+* <code><nowiki>> [!TIP]</nowiki></code>
+* <code><nowiki>> [!IMPORTANT]</nowiki></code>
+* <code><nowiki>> [!WARNING]</nowiki></code>
+* <code><nowiki>> [!CAUTION]</nowiki></code>
+
+== Media and code ==
+{| class="wikitable"
+! You write !! What it does
+|-
+| <code><nowiki>![description](image "caption")</nowiki></code> || Image with a caption. <code>{small}</code> or <code>{medium}</code> sets the size
+|-
+| <code><nowiki>:::gallery ... :::</nowiki></code> || Several images side by side
+|-
+| <code><nowiki>![title](link)</nowiki></code> with a YouTube or Vimeo link || Video
+|-
+| <code><nowiki>![title](file.mp4)</nowiki></code>, <code><nowiki>![title](file.mp3)</nowiki></code> || Video or sound file
+|-
+| <code><nowiki>```js title="hello.js"</nowiki></code> || Code with colours for 21 languages and an optional title
+|}
+
+{{Navbox Website}}
+[[Category:Website]]
+[[Category:News]]

@@ -1,0 +1,5 @@
+<includeonly><div class="card"><div class="card-image {{{class|}}}">[[File:{{{image}}}|{{{size|200x90px}}}|link={{{link}}}|alt=]]</div><div class="card-title">[[{{{link}}}|{{{title|{{{link}}}}}}]]</div><div class="card-text">{{{text}}}</div></div></includeonly><noinclude>
+A card for the main page. Parameters: <code>image</code>, <code>size</code>, <code>link</code>, <code>title</code>, <code>text</code>.
+
+[[Category:Templates]]
+</noinclude>

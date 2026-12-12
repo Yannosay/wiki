@@ -1,0 +1,42 @@
+{{Infobox
+| class = infobox-dark
+| title = The Projects
+| subtitle = Minecraft roleplay series
+| image = Video_How_I_Ruined_a_Village.jpg
+| caption = Thumbnail of the finale
+| label1 = Created and edited by | data1 = Yannosay
+| label2 = Episodes | data2 = 4
+| label3 = First episode | data3 = 10 April 2025
+| label4 = Last episode | data4 = 8 May 2026
+| label5 = Status | data5 = Finished
+| label6 = Channel | data6 = [[YouTube channel|Yannosay]]
+}}
+'''The Projects''', also called '''The Projects Saga''', is a four-part Minecraft roleplay series on the [[YouTube channel]] of [[Yannosay Productions]]. It ran from April 2025 to May 2026. The name comes from the description of the last episode, "The final chapter of The Projects Saga."<ref name="e4">{{Cite web |url=https://www.youtube.com/watch?v=6mpk3kaysOc |title=How I Ruined a Village |website=YouTube |date=8 May 2026 |access-date=12 December 2026}}</ref>
+
+== Episodes ==
+=== How To Start A Channel ===
+[[File:Video_How_To_Start_A_Channel.jpg|thumb|Thumbnail of episode 1]]
+Episode 1 was published on 10 April 2025 and is the first video of the channel. Its description reads "Yep, my first video - wait why am I being hunted :(". T0astey plays Agent 5.<ref name="e1">{{Cite web |url=https://www.youtube.com/watch?v=SDsw1m5_pWQ |title=How To Start A Channel |website=YouTube |date=10 April 2025 |access-date=12 December 2026}}</ref>
+
+<br clear="all">
+=== I Was Wanted Again ===
+[[File:Video_I_Was_Wanted_Again.jpg|thumb|Thumbnail of episode 2]]
+Episode 2 was published on 27 April 2025. The description says that it took more than 30 hours of work and that it was made with the Blockbuster mod. It was first announced as a possible end of the series. The credits name T0astey, Joyamiku as the guard and burgerkill1423 as the sheep.<ref name="e2">{{Cite web |url=https://www.youtube.com/watch?v=l-TROFGLsyc |title=I Was Wanted Again |website=YouTube |date=27 April 2025 |access-date=12 December 2026}}</ref>
+
+<br clear="all">
+=== The Christmas Party ===
+[[File:Video_The_Christmas_Party.jpg|thumb|Thumbnail of episode 3]]
+Episode 3 was published on 25 December 2025, eight months after episode 2. Its description is "Yannosay finds an interesting party!" The thumbnail reads "Project 3: Xmas Party".<ref name="e3">{{Cite web |url=https://www.youtube.com/watch?v=kxmnOZP7CWE |title=The Christmas Party |website=YouTube |date=25 December 2025 |access-date=12 December 2026}}</ref>
+
+<br clear="all">
+=== How I Ruined a Village ===
+[[File:Video_How_I_Ruined_a_Village.jpg|thumb|Thumbnail of episode 4]]
+Episode 4, the finale, was published on 8 May 2026. At 15 minutes it is the longest episode. The credits name the voice actors T0astey, Nilosardo and Cool Red Man.<ref name="e4" />
+
+<br clear="all">
+== References ==
+<references />
+
+{{Navbox Yannosay}}
+[[Category:Videos]]
+[[Category:Minecraft]]

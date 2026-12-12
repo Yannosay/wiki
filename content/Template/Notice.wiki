@@ -1,0 +1,5 @@
+<includeonly><div class="notice" role="note">{{{1}}}</div></includeonly><noinclude>
+A highlighted note.
+
+[[Category:Templates]]
+</noinclude>

@@ -1,0 +1,40 @@
+These are the '''official links''' of [[Yannosay Productions]] and its products.
+
+== Studio ==
+{| class="wikitable"
+! Channel !! Address !! What it is for, in the site's words
+|-
+| Website || https://yannosay.com || "Games, tools, videos, music or code, find anything you need here."
+|-
+| Discord || https://discord.gg/SUvcrafTQm || "Talk with us and the community, get support and see work in progress."
+|-
+| YouTube || https://www.youtube.com/@yannosay || "Watch our videos, roleplays and behind-the-scenes."
+|-
+| GitHub || https://github.com/yannosay || "Browse our open-source code and report issues."
+|-
+| npm || https://www.npmjs.com/org/yannosay || "Install Sinth and our other packages."
+|-
+| RSS || https://yannosay.com/rss.xml || "Get every announcement in your feed reader."
+|}
+
+== Products ==
+{| class="wikitable"
+! Product !! Website !! Source or package
+|-
+| [[SOREDA]] || https://soreda.yannosay.com || [https://soreda.yannosay.com/devlog.html Devlog]
+|-
+| [[Sinth]] || https://sinth.yannosay.com || [https://github.com/yannosay/sinth GitHub], [https://www.npmjs.com/package/@yannosay/sinth npm]
+|-
+| [[Sinth IDE]] || https://sinth.yannosay.com || [https://github.com/Yannosay/sinth-ide GitHub]
+|-
+| [[Pretupid]] || https://pretupid.yannosay.com || [https://github.com/Yannosay/pretupid GitHub]
+|-
+| [[Minist]] || https://minist.yannosay.com || [https://minist.yannosay.com/docs Documentation]
+|-
+| [[Yannosay Harmony]] || https://harmony.yannosay.com || [https://github.com/Yannosay/harmony GitHub]
+|-
+| [[Everything]] || https://everything.yannosay.com || Not published
+|}
+
+{{Navbox Yannosay}}
+[[Category:Studio]]

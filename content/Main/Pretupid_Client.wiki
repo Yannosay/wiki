@@ -1,0 +1,93 @@
+{{Infobox
+| title = Pretupid Client
+| subtitle = Minecraft client mod
+| image = Pretupid_Client_in_game.webp
+| caption = HUD modules in the game
+| label1 = Developer | data1 = [[Yannosay Productions]]
+| label2 = First release | data2 = 15 November 2026
+| label3 = Latest release | data3 = 0.1.9 (21 November 2026)
+| label4 = Minecraft | data4 = 1.21.2 to 26.3
+| label5 = Needs | data5 = Fabric Loader and Fabric API
+| label6 = Menu | data6 = Right {{Key|Shift}}
+| label7 = Price | data7 = Free, no ads
+| below = [https://github.com/Yannosay/pretupid/releases Releases]
+}}
+'''Pretupid Client''' is a free Fabric mod for Minecraft by [[Yannosay Productions]] and one half of [[Pretupid]]. It adds switchable modules, a movable HUD, cosmetics that other Pretupid players can see, emotes, a screenshot studio and friends.<ref name="readme">{{Cite web |url=https://github.com/Yannosay/pretupid/tree/main/pretupid-client |title=Pretupid Client |website=GitHub |access-date=12 December 2026}}</ref>
+
+== Installation ==
+* '''With [[Pretupid Launcher]]:''' choose '''Install Pretupid Client''' on a Fabric or Quilt instance. The launcher picks the right build and keeps it up to date.
+* '''With another launcher:''' put the file for your Minecraft version into the <code>mods</code> folder together with Fabric API.
+
+== Default keys ==
+{| class="wikitable"
+! Key !! Action
+|-
+| Right {{Key|Shift}} || Mod menu
+|-
+| Hold {{Key|G}} || Quick menu
+|-
+| {{Key|H}} || HUD editor
+|-
+| {{Key|N}} || Waypoints
+|-
+| Hold left {{Key|Alt}} || Freelook
+|-
+| {{Key|F4}} || Screenshot without the HUD
+|-
+| {{Key|F6}} || Freecam
+|-
+| {{Key|F7}} || Meme Editor
+|-
+| {{Key|K}} || Set a camera keyframe
+|-
+| {{Key|J}} || Cinematic Studio
+|-
+| {{Key|M}} || Skip, loop or pick the Minecraft song
+|}
+
+== Features ==
+=== Modules ===
+{{Main|Pretupid Client modules}}
+Modules are grouped into HUD, performance, visual and utility. Zoom, Screenies and Cinematic Studio are on by default. Everything else starts off.
+
+=== Cosmetics and emotes ===
+Cosmetics include capes, hats, animated wings, a knight shield, a jetpack, floating pets, trails and a name tag you style yourself. The emote wheel holds six emotes, and each emote can get its own key. Other Pretupid players see all of it.
+
+=== Screenies and memes ===
+Screenie Studio takes a picture without the HUD at up to three times the screen size and adds filters and text. The Meme Editor has layouts and camera angles that retake the picture without leaving the editor.
+
+=== Cinematic Studio ===
+Camera paths are built from keyframes or from the templates orbit, fly-by, crane, dolly zoom and push in. A shot can be rendered as PNG frames at 20 to 60 frames per second.
+
+=== Friends ===
+Friends can chat, see which server others play on and join each other's singleplayer worlds. Friend messages are kept for 30 days. All online features can be switched off.
+
+=== Chat emoji ===
+Typing a code such as <code>:sob:</code> shows an emoji to other Pretupid players. Everyone else gets the message without the codes.
+
+== Commands ==
+{| class="wikitable"
+! Command !! What it does
+|-
+| <code>/pretupid</code> || Opens the mod menu
+|-
+| <code>/pretupid waypoint add</code>, <code>remove</code>, <code>list</code> || Manages waypoints
+|-
+| <code>/pretupid benchmark</code> || Measures frames per second with the performance modules off and on
+|-
+| <code>/pretupid speedrun start</code>, <code>pause</code>, <code>reset</code> || Controls the speedrun timer
+|-
+| <code>/pretupid serverrules</code> || Lists all module names for server owners
+|}
+
+== On servers ==
+Servers can tell the client which modules are not allowed. Those modules pause while you play there and turn back on when you leave. The list from <code>/pretupid serverrules</code> marks the modules that give an advantage in fights between players. On servers, Freecam cannot pass through blocks or fly further than 64 blocks.
+
+== References ==
+<references />
+
+{{Navbox Pretupid}}
+[[Category:Pretupid]]
+[[Category:Products]]
+[[Category:Software]]
+[[Category:Minecraft]]

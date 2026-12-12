@@ -1,0 +1,5 @@
+<includeonly><table class="navbox" role="navigation"><tr><th colspan="2" class="navbox-title">[[Sinth]]</th></tr><tr><th scope="row">Language</th><td>[[Sinth]] · [[Sinth syntax]] · [[Sinth version history]]</td></tr><tr><th scope="row">Tools</th><td>[[Sinth command line]] · [[Sinth UI library]] · [[Sinth IDE]]</td></tr><tr><th scope="row">Media</th><td>[[Meet Sinth]] · [[What even is Sinth]]</td></tr><tr><th scope="row">Links</th><td>[https://sinth.yannosay.com/docs Documentation] · [https://sinth.yannosay.com/playground Playground] · [https://github.com/yannosay/sinth GitHub] · [https://www.npmjs.com/package/@yannosay/sinth npm]</td></tr></table></includeonly><noinclude>
+{{Navbox Sinth}}
+
+[[Category:Templates]]
+</noinclude>
