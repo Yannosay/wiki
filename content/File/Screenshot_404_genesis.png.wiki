@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "genesis" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=genesis
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

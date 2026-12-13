@@ -1,5 +1,5 @@
-{{Spoiler warning|This article describes all 50 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
-'''Happenings''' are the 50 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=whale yannosay.com/nowhere?happening=whale].
+{{Spoiler warning|This article describes all 54 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
+'''Happenings''' are the 54 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=whale yannosay.com/nowhere?happening=whale].
 
 In the tables, "Loose" means that the digits can be picked up and thrown.
 
@@ -145,13 +145,50 @@ After both you can choose "Once more" or "Go home".
 {{Spoiler end}}
 
 == Legendary ==
-{{Spoiler begin|liftoff, 1 in 404}}
+Each of the four has a chance of 1 in 404.
+
+{{Spoiler begin|liftoff}}
 [[File:Screenshot_404_liftoff.png|thumb|The rocket on its way through the clouds]]
 A short film. It is night at the studio's launch pad. After a countdown, "Liftoff": a rocket with the Y logo climbs through the clouds, and the stage separates. In space, the 404 appears out of the dark when spotlights on Earth find it. The digits then drift weightlessly and can be pushed around. The capsule flies past a little later and returns once a minute.
 
 "Skip" or the {{Key|Esc}} key ends the film early.
 
 You can wait for luck, or go straight to [https://yannosay.com/nowhere?happening=liftoff the launch]. The last line of [[btw.txt]] gives the same tip.
+{{Spoiler end}}
+
+{{Spoiler begin|dragon}}
+[[File:Screenshot_404_dragon.png|thumb|The dragon breathes fire]]
+A long red dragon, like those in East Asian stories, flies around the digits. It weaves in front of them and behind them. The pointer becomes a glowing pearl, and the dragon follows it. Click to make it breathe fire. If nobody moves the pointer, it does so by itself now and then.
+
+[https://yannosay.com/nowhere?happening=dragon Meet the dragon]
+{{Spoiler end}}
+
+{{Spoiler begin|forge}}
+[[File:Screenshot_404_forge.png|thumb|The hammer at work]]
+The digits turn to iron and are heated until they glow. A hammer strikes each of them twice, and sparks fly. Then they cool down in a cloud of steam, and the 404 is made of gold. From then on, every click on it is another blow with the hammer, and the shine on the gold follows the pointer.
+
+[https://yannosay.com/nowhere?happening=forge Visit the forge]
+{{Spoiler end}}
+
+{{Spoiler begin|skyline}}
+[[File:Screenshot_404_skyline.png|thumb|The city at night]]
+Night falls over a city, and the digits are its towers. Lights go on and off in the windows, red lamps blink on the roofs, cars drive along the bottom, and a plane crosses the sky. Click a window to switch its light. A click into the hole of the 0 switches all windows at once.
+
+[https://yannosay.com/nowhere?happening=skyline Look at the skyline]
+{{Spoiler end}}
+
+== Mythic ==
+There is only one, with a chance of 1 in 4040.
+
+{{Spoiler begin|genesis}}
+[[File:Screenshot_404_genesis.png|thumb|The stars have become the 404 again]]
+The story of the universe in about a minute and a half. The 404 turns to dust and falls into a single point. After a moment of darkness comes the big bang, and the headline now reads "Everything began with a missing page." The stars gather into a galaxy, the view dives into it, and in the end the stars form a golden 404. After that, the digits dissolve into the galaxy and come back again and again.
+
+Moving the pointer tilts the galaxy. After the big bang, a click sends out a shock wave.
+
+It is the only happening with music: the introduction of ''Also sprach Zarathustra'' by Richard Strauss from 1896, conducted by Philip Milman ([https://creativecommons.org/licenses/by/3.0/ CC BY 3.0]). The sound starts with your first click or key press. A button in the corner turns it on and off.
+
+[https://yannosay.com/nowhere?happening=genesis Watch the beginning]
 {{Spoiler end}}
 
 == Sentences of rewrite ==

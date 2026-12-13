@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "skyline" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=skyline
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

@@ -1,7 +1,7 @@
 The '''settings''' of [[yannosay.com]] open with the gear in the header of every page.
 
 == Dynamic Cursor ==
-"Turns your mouse cursor into a drop that stretches, wraps around buttons and gives way when you click." The drop is white and inverts what is beneath it. It becomes a line over text and grows on larger things such as cards. It is off by default and only for devices with a mouse. The choice is saved in the browser.
+Turns the mouse cursor into a drop that stretches, wraps around buttons and gives way when you click. The setting itself only says: "When off, uses your native cursor." The drop is white and inverts what is beneath it. It becomes a line over text and grows on larger things such as cards. It is off by default and only for devices with a mouse. The choice is saved in the browser.
 
 Until 13 December 2026, the setting showed a glass cursor instead.
 

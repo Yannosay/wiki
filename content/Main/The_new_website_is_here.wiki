@@ -13,7 +13,7 @@
 * '''Design:''' a new look and logo, and a main page that opens with a landscape under the stars. The site works on phones and remembers whether you chose English or German.
 * '''Pages:''' Explore collects the projects and links, including the old tools page. Games shows [[SOREDA]], and About tells who is behind the studio.
 * '''News:''' articles can now contain coloured boxes, galleries, videos, foldable text and spoilers. See [[News formatting]].
-* '''[[404 page]]:''' Yannosay calls it "my favourite part". It has 50 little scenes, the [[Happenings|happenings]], and a button that leads straight to a missing page.
+* '''[[404 page]]:''' Yannosay calls it "my favourite part". It has 54 little scenes, the [[Happenings|happenings]], and a button that leads straight to a missing page.
 * '''Smaller things:''' a [[Website settings#Dynamic Cursor|dynamic cursor]] that is off by default, less detail in the 404 scenes on slower devices, and a few [[Secret pages|secret pages]] that are not linked anywhere.
 
 At the end, the article asks readers to report bugs on Discord and to name their favourite 404.

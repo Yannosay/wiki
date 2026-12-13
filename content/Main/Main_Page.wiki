@@ -19,7 +19,7 @@ break=no
 {{Card|image=Harmony_icon.png|link=Yannosay Harmony|title=Harmony|text=A dark, pattern-based music program that hosts plugins.}}
 {{Card|image=Everything_preview.png|link=Everything|text=A zoomable map from the Planck length to the multiverse.}}
 {{Card|image=Video_How_I_Ruined_a_Village.jpg|link=The Projects|text=The four-part Minecraft roleplay saga on YouTube.}}
-{{Card|image=Screenshot_404_collapse.png|link=404 page|text=50 different things that happen when a page is missing.}}
+{{Card|image=Screenshot_404_collapse.png|link=404 page|text=54 different things that happen when a page is missing.}}
 </div>
 
 <div class="main-columns"><div>

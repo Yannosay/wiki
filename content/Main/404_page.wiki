@@ -5,15 +5,15 @@
 | image = Screenshot_404_collapse.png
 | caption = The happening "collapse"
 | label1 = Appears at | data1 = Any address that does not exist
-| label2 = Happenings | data2 = 50
-| label3 = Rarest | data3 = 1 in 404
+| label2 = Happenings | data2 = 54
+| label3 = Rarest | data3 = 1 in 4040
 | below = [https://yannosay.com/nowhere Visit a missing page]
 }}
 The '''404 page''' of [[yannosay.com]] appears at any address that does not exist. It shows a big "404", "Page not found.", "The page you are looking for does not exist or has been moved." and the buttons "Go home", "Explore" and "News". On every visit, something different happens to it.
 
 == Happenings ==
 {{Main|Happenings}}
-There are 50 '''happenings'''. One is picked at random on each visit, and the last 12 you saw are skipped, so you keep getting new ones.
+There are 54 '''happenings'''. One is picked at random on each visit, and the last 12 you saw are skipped, so you keep getting new ones.
 {| class="wikitable"
 ! Rarity !! Number !! Chance for each one per visit
 |-
@@ -23,15 +23,17 @@ There are 50 '''happenings'''. One is picked at random on each visit, and the la
 |-
 | Rare || 10 || About 0.6 %
 |-
-| Legendary || 1 || 1 in 404
+| Legendary || 4 || 1 in 404
+|-
+| Mythic || 1 || 1 in 4040
 |}
-The chances apply when nothing is skipped. The legendary happening is drawn separately.
+The chances apply when nothing is skipped. The legendary and mythic happenings are drawn separately.
 
 == Good to know ==
 * Normally the digits stand still. You can only pick them up and throw them in happenings where they are visibly loose.
 * If something goes wrong, the plain page stays.
 * If your system asks for reduced motion, only the calm happenings "rewrite" and "dial" appear.
-* The digits floated for the first time on 18 November 2026. The first 32 happenings came with the relaunch on 12 December 2026, and 18 more followed on 13 December.
+* The digits floated for the first time on 18 November 2026. The first 32 happenings came with the relaunch on 12 December 2026, and 22 more followed on 13 December. Among them was the first mythic one.
 
 {{Spoiler begin|How to see a certain happening}}
 Add <code>?happening=</code> and the name to any missing address, for example <code><nowiki>https://yannosay.com/nowhere?happening=whale</nowiki></code>. All names are listed in [[Happenings]].
@@ -42,6 +44,7 @@ Add <code>?happening=</code> and the name to any missing address, for example <c
 File:Screenshot_404_constellation.png|A common happening
 File:Screenshot_404_snowfall.png|An uncommon happening
 File:Screenshot_404_encounter.png|A rare happening
+File:Screenshot_404_skyline.png|A legendary happening
 </gallery>
 
 {{Navbox Website}}
