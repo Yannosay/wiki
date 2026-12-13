@@ -1,0 +1,6 @@
+{{File information
+| description = The first version of the happening "odyssey" on the [[404 page]], replaced on 13 December 2026
+| source = https://yannosay.com/happenings
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

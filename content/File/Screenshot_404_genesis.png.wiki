@@ -1,5 +1,5 @@
 {{File information
-| description = The ending of the happening "odyssey" on the [[404 page]], taken when it was still the separate happening "genesis"
+| description = The former happening "genesis" on the [[404 page]], removed on 13 December 2026
 | source = https://yannosay.com/nowhere
 | owner = Yannosay Productions
 }}

@@ -50,7 +50,7 @@ Each has a chance of about 3 %.
 |-
 | [https://yannosay.com/nowhere?happening=glitch glitch] || The picture tears, its colours split and code appears behind it. Then it acts as if nothing happened || Click a digit to tear it again || No
 |-
-| [https://yannosay.com/nowhere?happening=sand sand] || The digits are made of sand and crumble one by one. The sand piles up on the ground and on the buttons. When everything is quiet, a gust of wind builds the 404 again || Click a digit to make it crumble from there. Sweep the sand with the pointer || No
+| [https://yannosay.com/nowhere?happening=sand sand] || The digits are made of sand. If one is thrown against the edge, the ground or a button, it bursts, and the sand piles up. When everything is quiet, the sand rises and builds the digit again || Throw a digit, or sweep the sand with the pointer || Yes
 |-
 | [https://yannosay.com/nowhere?happening=jelly jelly] || The digits are made of jelly and wobble || Brush past them, or pull one || No
 |-
@@ -108,17 +108,17 @@ Each has a chance of about 0.6 %.
 |-
 | [https://yannosay.com/nowhere?happening=cat cat] || A pixel cat moves in and stays. It walks, jumps, washes, sleeps, pounces at the pointer and [[#The cat|pushes digits and words down]] || Pick it up, carry it, throw it or pet it
 |-
-| [https://yannosay.com/nowhere?happening=abduction abduction] || A pixel flying saucer takes the 0 with a beam, has a look at it and brings it back || Grab the 0 while it is in the beam, and they leave with nothing
+| [https://yannosay.com/nowhere?happening=abduction abduction] || A pixel flying saucer comes to a meadow with a barn and five cows. It takes the 0 with its beam, and after that it is after the cows as well. The digits return to their places, and the cows come back by parachute || After the first abduction, fly the saucer with the pointer. Hold the mouse button to beam up cows and digits
 |-
 | [https://yannosay.com/nowhere?happening=collapse collapse] || The hole in the 0 turns into a black hole that pulls in the digits and the text. The bent light is really calculated, ray by ray || Watch
 |-
-| [https://yannosay.com/nowhere?happening=nighttrain nighttrain] || The last train of the night passes on a rail at the bottom and shakes the digits. The rail stays, but no other train comes. About one lit window in twenty holds a cat || Look for the cats
+| [https://yannosay.com/nowhere?happening=nighttrain nighttrain] || A steam train crosses a stone bridge in a moonlit valley with mountains and a village. Everything is mirrored in the water, and the digits shake when the train passes. Another one comes after a few seconds. About one lit window in twenty holds a cat || Click to whistle, which startles a flock of birds and calls a train if none is there. Look for the cats
 |-
-| [https://yannosay.com/nowhere?happening=aurora aurora] || Northern lights appear behind the digits and come closer where the pointer is || Click a digit to make them brighter and faster for a moment
+| [https://yannosay.com/nowhere?happening=aurora aurora] || Northern lights move over a lake with snowy mountains, and the water mirrors them. They are brighter around the pointer || Click to send a wave of light through the sky
 |-
 | [https://yannosay.com/nowhere?happening=eclipse eclipse] || The 0 becomes a sun, and something dark moves in front of it until only the corona is left || Click a digit to shorten the wait
 |-
-| [https://yannosay.com/nowhere?happening=encounter encounter] || Somebody drew a 404, and it wants to fight. A hand-drawn battle in which feelings count || Choose [[#The encounter|Attack, Feel, Snack or Run]]
+| [https://yannosay.com/nowhere?happening=encounter encounter] || Somebody has drawn a combative 404. A hand-drawn battle in which feelings count || Choose [[#The encounter|Attack, Feel, Snack or Run]]
 |-
 | [https://yannosay.com/nowhere?happening=tetromino tetromino] || The 404 is stacked from falling blocks || Click a digit to knock it over. It is then stacked again
 |-
@@ -132,7 +132,7 @@ Each has a chance of about 0.6 %.
 |-
 | [https://yannosay.com/nowhere?happening=wool wool] || The digits are knitted with two needles from a ball of red wool. The thread and the ball move like real ones || Pull the ball, or click it or a digit, to unravel the 404. It is then knitted again
 |-
-| [https://yannosay.com/nowhere?happening=domino domino] || The digits are built from dominoes, which fall over in a wave and show their coloured backs. Then they stand up again || Click a digit to start the wave there
+| [https://yannosay.com/nowhere?happening=domino domino] || A long line of dominoes runs across the page, and the digits are part of it. The first one tips over, and the wave turns the whole line into the colours of the rainbow. Then they all stand up again || Click anywhere to tip the nearest domino. The wave runs in both directions from there
 |}
 
 === The cat ===
@@ -148,15 +148,15 @@ A fight drawn with a wobbly pen, in the spirit of the game ''OMORI''. The 404 ge
 |-
 | Feel || Laugh makes you happy, Sigh sad and Grumble angry. This costs your turn. Back does not
 |-
-| Snack || Gives back some courage. You have two per fight: "You eat a cookie. You even accepted it yourself."
+| Snack || Gives back some courage. You have two per fight: "You eat a cookie that you accepted yourself."
 |-
 | Run || Leads to the main page: "You walk off the edge of the paper."
 |}
 "Happy beats sad. Sad beats angry. Angry beats happy." The better mood does 1.6 times the damage, the worse one only 0.6 times. This also counts for the attacks of the 404. Both start calm, and calm has no advantage or disadvantage. The 404 can change its mood instead of attacking.
 
 {{Spoiler begin|How the fight can end}}
-* '''You win:''' "The 404 has had enough. It sits down next to you." Then it draws you a map: "It is a straight line to the home page."
-* '''You lose:''' "You have no courage left. The 404 lends you its blanket."
+* '''You win:''' "The 404 has had enough and sits down next to you." Then follows: "It draws you a map that is just a straight line to the home page."
+* '''You lose:''' "You have no courage left, so the 404 lends you its blanket."
 After both you can choose "Once more" or "Go home".
 {{Spoiler end}}
 
@@ -195,8 +195,8 @@ Dusk falls over a city by the water, and the 404 is a pink and blue neon sign ab
 {{Spoiler end}}
 
 {{Spoiler begin|clockwork}}
-[[File:Screenshot_404_clockwork.png|thumb|The cuckoo in the 0]]
-The digits are golden cases full of turning gears in brass, copper and steel. A click on them winds the clockwork up, and the gears run faster. After the third click, a blue cuckoo comes out of the hole in the 0. Left alone, it also appears by itself now and then.
+[[File:Screenshot_404_clockwork.png|thumb|The cuckoo on its spring]]
+The digits are golden cases full of turning gears in brass, copper and steel. A click on them winds the clockwork up, and the gears run faster. After the third click, a blue cuckoo on a spring comes out of the hole in the 0. Left alone, it also appears by itself now and then.
 
 [https://yannosay.com/nowhere?happening=clockwork Wind it up]
 {{Spoiler end}}
@@ -238,23 +238,30 @@ There is only one, "Odyssey", and it never comes up by chance while it is locked
 After the last one is found, the next visit to the collection plays a scene once: all the pictures fly into the gap between two 4s, and the mythic happening appears. It can then be started from there, and it also plays on the next missing page you open.
 
 {{Spoiler begin|odyssey}}
-[[File:Screenshot_404_odyssey.png|thumb|The zero flies past the other happenings]]
-A film of about ten minutes, "best with sound and in full screen". The 0 of the 404 is missing, and this is the story of its journey.
+[[File:Screenshot_404_odyssey.png|thumb|The zero and the other pages in the morning]]
+"A flight of about three minutes that is best with sound." You play the 0 of the 404 and chase the missing page, which flies ahead of you as a paper plane.
 
-'''Story:''' "This page is missing something. So the zero went to look for it." It flies through the night, is carried out to sea by the rain, finds something glowing in the deep, passes a city that stayed awake for it and wakes something very old. Then all the others come and fly with it. It climbs higher, meets invaders, sees the sun go out and falls into a black hole. On the other side, "every page that was ever lost, every light that was left on, flew home together." The last line is "Nothing is missing any more."
+'''Story:'''
+# '''The valley:''' "The wind has blown the missing page away." It takes the words and the two 4s as well, and the 0 sets off after the page at sunset.
+# '''The sea:''' "It is heading out to sea." Night falls, and the moon shines on the waves.
+# '''The storm:''' "There is a storm between you and the page." Gusts push the 0 aside, and dark rocks rise out of the water. Then lightning strikes the page, and it falls.
+# '''The canyon:''' "It must have come down somewhere in here." Only the light of the 0 shows the way. The page lies on the ground, and then it takes off again.
+# '''The morning:''' "All the pages you have found so far came to help." 59 paper planes rise from the clouds and fly along, one for each of the other happenings. "Stay right behind it to catch up."
 
-'''How it works:''' the film switches between flights and shots.
-* In the five flights, you steer the 0 past pictures of the other happenings. Holding the mouse button makes it glow and reach further. There are 404 lights to collect.
-* In the shots between them, several real happenings play together on one page, such as the ship, the dragon and the shooting stars.
-* Ten golden lights are hidden, one in each flight and the rest in the shots. The end shows how many of both you brought home.
-* "Skip" jumps to the next chapter, and "Leave" returns to the collection. The current chapter is saved in the browser, so you can continue later.
+[[File:Screenshot_404_odyssey_storm.png|thumb|In the storm]]
+'''How to fly:'''
+* Steer with the mouse, a finger, the arrow keys or {{Key|W}} {{Key|A}} {{Key|S}} {{Key|D}}.
+* The page leaves a trail of lights. Collecting them makes the 0 faster, and the number is shown at the top. The lights follow the beat of the music, and each one plays a note.
+* Flying close to the ground makes the 0 faster as well. Hitting a rock slows it down.
+* You cannot lose. If you do not catch up by yourself, the page is caught at the end of the music anyway.
+* "Sound off" mutes the flight, and "Leave" returns to the collection. Nothing is saved, so each flight starts from the beginning.
 
-[[File:Screenshot_404_genesis.png|thumb|The stars have become the 404 again]]
-'''Ending:''' the film ends with the story of the universe. The 404 turns to dust and falls into a single point. After a moment of darkness comes the big bang, and the headline now reads "Everything began with a missing page." The stars gather into a galaxy, and in the end they form a golden 404. After the big bang, a click sends out a shock wave.
+[[File:Screenshot_404_odyssey_end.png|thumb|The missing page]]
+'''Ending:''' the paper plane unfolds until it covers the whole screen. "You have found the missing page." Below is the number of lights you collected. Then the page fades, and behind it is the ordinary 404.
 
-'''Music:'''
-* ''Jupiter, the Bringer of Jollity'' from ''The Planets'' by Gustav Holst, arranged by Merlin Patterson and played by the United States Air Force Heritage of America Band ([https://commons.wikimedia.org/wiki/File:Holst_The_Planets_Jupiter.ogg public domain]). Every cut of the film sits on an accent or a change of mood in this recording.
-* The introduction of ''Also sprach Zarathustra'' by Richard Strauss for the ending, conducted by Philip Milman ([https://creativecommons.org/licenses/by/3.0/ CC BY 3.0]).
+'''Music:''' ''Adventures'' by A Himitsu, released by Argofox in 2015 ([https://creativecommons.org/licenses/by/3.0/ CC BY 3.0], [https://soundcloud.com/argofox/a-himitsu-adventures listen on SoundCloud]). Every change of scenery sits on a bar line of the music.
+
+An earlier version was a film of about ten minutes. See [[#Former happenings|former happenings]].
 {{Spoiler end}}
 
 == Sentences of rewrite ==
@@ -264,7 +271,7 @@ The happening "rewrite" shows four of these at random on each visit.
 |-
 | This page went for a walk. || Diese Seite ist spazieren.
 |-
-| Nothing here. We checked twice. || Hier ist nichts. Wir haben zweimal nachgesehen.
+| We checked twice and there is nothing here. || Wir haben zweimal nachgesehen und hier ist nichts.
 |-
 | You found the place where a page is not. || Du hast die Stelle gefunden, an der keine Seite ist.
 |-
@@ -274,7 +281,7 @@ The happening "rewrite" shows four of these at random on each visit.
 |-
 | We blame the cat. || Es war die Katze.
 |-
-| 404 pages found. Not this one. || 404 Seiten gefunden. Diese nicht.
+| We found 404 pages, just not this one. || Wir haben 404 Seiten gefunden, nur diese nicht.
 |-
 | Still not here. || Immer noch nicht da.
 |}
@@ -287,7 +294,7 @@ The happening "rewrite" shows four of these at random on each visit.
 |-
 | 101 || "Switching protocols."
 |-
-| 200 || "OK. But still not here."
+| 200 || "OK, but still not here."
 |-
 | 403 || "You are not supposed to dial that."
 |-
@@ -295,7 +302,7 @@ The happening "rewrite" shows four of these at random on each visit.
 |-
 | 500 || "Now it is our fault."
 |-
-| 777 || "Jackpot. You win this page."
+| 777 || "You have won this missing page."
 |}
 
 == Notes of lens ==
@@ -316,7 +323,7 @@ The happening "rewrite" shows four of these at random on each visit.
 |}
 
 == Former happenings ==
-All of these were changed or removed on 13 December 2026. Their names no longer work in the address and lead to a random happening.
+All of these were removed or replaced on 13 December 2026. The names "liftoff", "whale", "sonar" and "genesis" no longer work in the address and lead to a random happening.
 {| class="wikitable"
 ! Name !! Rarity !! What happened
 |-
@@ -326,11 +333,15 @@ All of these were changed or removed on 13 December 2026. Their names no longer 
 |-
 | sonar || Common || It was dark, and sound waves made things visible for a moment
 |-
-| genesis || Mythic || The story of the universe in about a minute and a half, with a chance of 1 in 4040. It is now the ending of "odyssey"
+| genesis || Mythic || The story of the universe in about a minute and a half, with a chance of 1 in 4040. It then became the ending of the first "odyssey" and was removed together with it. Its music was the introduction of ''Also sprach Zarathustra'' by Richard Strauss
+|-
+| odyssey (first version) || Mythic || A film of about ten minutes in which the 0 flew past the other happenings and collected 404 lights. Several real happenings played together between the flights, and the current chapter was saved. Its music was ''Jupiter'' from ''The Planets'' by Gustav Holst. The [[#Mythic|new version]] replaced it on the same day
 |}
 <gallery mode="packed" heights="150">
 File:Screenshot_404_liftoff.png|liftoff
 File:Screenshot_404_whale.png|whale
+File:Screenshot_404_genesis.png|genesis
+File:Screenshot_404_odyssey_film.png|odyssey (first version)
 </gallery>
 
 == Gallery ==
@@ -343,6 +354,10 @@ File:Screenshot_404_ants.png|ants
 File:Screenshot_404_hands.png|hands
 File:Screenshot_404_snowfall.png|snowfall
 File:Screenshot_404_abduction.png|abduction
+File:Screenshot_404_nighttrain.png|nighttrain
+File:Screenshot_404_aurora.png|aurora
+File:Screenshot_404_domino.png|domino
+File:Screenshot_404_sand.png|sand
 File:Screenshot_404_collapse.png|collapse
 File:Screenshot_404_overgrowth.png|overgrowth
 File:Screenshot_404_lava.png|lava
