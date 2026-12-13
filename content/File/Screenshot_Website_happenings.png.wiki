@@ -1,0 +1,6 @@
+{{File information
+| description = Screenshot of yannosay.com/happenings with 12 happenings found, taken on 13 December 2026
+| source = https://yannosay.com/happenings
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

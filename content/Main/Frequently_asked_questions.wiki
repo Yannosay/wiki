@@ -32,7 +32,9 @@ Answers to '''frequently asked questions''' about [[Yannosay Productions]] and i
 
 == Website ==
 ; Why does the 404 page look different every time?
-: Because one of 54 [[Happenings|happenings]] is picked on each visit. See [[404 page]].
+: Because one of 60 [[Happenings|happenings]] appears on each visit. See [[404 page]].
+; Can I see which ones I have found?
+: Yes, on [https://yannosay.com/happenings yannosay.com/happenings]. The progress is saved in your browser.
 ; What does the button do?
 : Nothing. See [[The Button]].
 

@@ -8,6 +8,9 @@ Until 13 December 2026, the setting showed a glass cursor instead.
 == Language ==
 The website is available in English and German. The setting is marked as experimental. Both languages use the same addresses, and the choice is kept in a cookie.
 
+== Happenings ==
+Under the heading "404 pages", a button opens [https://yannosay.com/happenings yannosay.com/happenings]. This page shows which [[Happenings#The collection|happenings]] you have found.
+
 == Reduced motion ==
 There is no switch for this on the website. Visitors whose system asks for reduced motion get a calmer [[404 page]], on which only two [[Happenings|happenings]] appear.
 

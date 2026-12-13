@@ -1,5 +1,5 @@
 {{File information
-| description = Screenshot of yannosay.com/explore, taken on 12 December 2026
+| description = Screenshot of yannosay.com/explore, taken on 13 December 2026
 | source = https://yannosay.com/explore
 | owner = Yannosay Productions
 }}

@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "cathedral" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=cathedral
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

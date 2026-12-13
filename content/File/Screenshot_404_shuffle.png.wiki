@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "shuffle" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=shuffle
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "wool" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=wool
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

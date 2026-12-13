@@ -1,6 +1,6 @@
 {{File information
-| description = The happening "genesis" on the [[404 page]]
-| source = https://yannosay.com/nowhere?happening=genesis
+| description = The ending of the happening "odyssey" on the [[404 page]], taken when it was still the separate happening "genesis"
+| source = https://yannosay.com/nowhere
 | owner = Yannosay Productions
 }}
 [[Category:Screenshots]]

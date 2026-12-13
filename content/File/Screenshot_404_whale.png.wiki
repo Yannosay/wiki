@@ -1,6 +1,6 @@
 {{File information
-| description = The happening "whale" on the [[404 page]]
-| source = https://yannosay.com/nowhere?happening=whale
+| description = The former happening "whale" on the [[404 page]], removed on 13 December 2026
+| source = https://yannosay.com/nowhere
 | owner = Yannosay Productions
 }}
 [[Category:Screenshots]]

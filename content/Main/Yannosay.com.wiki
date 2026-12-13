@@ -18,11 +18,9 @@
 The opening screen shows the wordmark over a night landscape with twinkling stars, a shooting star, a crescent moon and mountain ridges. The layers move at different speeds when you scroll. Below it are the current projects, an index of the studio and the latest news.
 
 === Explore ===
-Cards in three groups lead straight to the products. A card shows only a logo. Resting the mouse on it moves the logo up and fades in a tagline and a description.
+Cards in two groups lead straight to the products. A card shows only a logo. Resting the mouse on it moves the logo up and fades in a tagline and a description.
 {| class="wikitable"
 ! Group !! Cards
-|-
-| Coding || GitHub ("Open source, out in the open."), npm ("One install away.")
 |-
 | Yannosay Developer Collection || [[Minist]], [[Sinth]]
 |-
@@ -43,8 +41,8 @@ Shows the featured video "[[Meet Sinth]]" and explains the kinds of videos on th
 Lists everything the studio makes and where to follow along, and answers common questions.
 
 == Finding more ==
-* Any address that does not exist leads to the [[404 page]], where something different happens on every visit.
-* The [[Website settings|settings]] include a [[Website settings#Dynamic Cursor|dynamic cursor]] and the language.
+* Any address that does not exist leads to the [[404 page]], where something different happens on every visit. The page [https://yannosay.com/happenings /happenings] shows which [[Happenings|happenings]] you have found.
+* The [[Website settings|settings]] include a [[Website settings#Dynamic Cursor|dynamic cursor]], the language and a link to this collection.
 * The file [[btw.txt]] hints at pages that are not linked anywhere.
 
 == Gallery ==
@@ -56,7 +54,7 @@ File:Screenshot_Website_about.png|About
 </gallery>
 
 == Earlier versions ==
-The news page was added on 31 May 2026. The redesign began on 7 November 2026 with a new About page. [[SOREDA]] and [[Pretupid]] joined on 17 November 2026, when the sections Movies and Illustrations were dropped.
+The news page was added on 31 May 2026. The redesign began on 7 November 2026 with a new About page. [[SOREDA]] and [[Pretupid]] joined on 17 November 2026, when the sections Movies and Illustrations were dropped. On 13 December 2026, Explore lost its group "Coding" with the cards for GitHub and npm.
 
 == References ==
 <references />

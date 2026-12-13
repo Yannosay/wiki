@@ -1,6 +1,6 @@
 {{File information
-| description = The happening "liftoff" on the [[404 page]]
-| source = https://yannosay.com/nowhere?happening=liftoff
+| description = The former happening "liftoff" on the [[404 page]], removed on 13 December 2026
+| source = https://yannosay.com/nowhere
 | owner = Yannosay Productions
 }}
 [[Category:Screenshots]]

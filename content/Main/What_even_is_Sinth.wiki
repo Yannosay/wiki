@@ -8,7 +8,7 @@
 | label4 = Reading time | data4 = 1 minute
 | below = [https://yannosay.com/news/what-even-is-sinth Read the article]
 }}
-'''What even is Sinth?''' is a [[News|news article]] on [[yannosay.com]], published on 27 September 2026 and pinned on the news page. It explains the name and the goal of [[Sinth]]: "Being easy!" It also says where to install Sinth and where to learn it.
+'''What even is Sinth?''' is a [[News|news article]] on [[yannosay.com]], published on 27 September 2026. It explains the name and the goal of [[Sinth]]: "Being easy!" It also says where to install Sinth and where to learn it.
 
 The article is older than the release of Sinth 5 and says that version will come out "someday". Sinth 5.0.0 was released on 7 November 2026, and the promised [https://sinth.yannosay.com/docs/reference/migration migration guide] came with it. The article also calls Sinth a command-line tool that is "more like a language" than a framework. The current website calls it a compiled language.
 

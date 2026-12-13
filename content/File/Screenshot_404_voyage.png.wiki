@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "voyage" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=voyage
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

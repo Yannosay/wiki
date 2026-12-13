@@ -5,13 +5,13 @@ These are all articles {{As of}}.
 {| class="wikitable sortable"
 ! Date !! Article !! Tags !! Pinned
 |-
-| 2026-09-27 || [[What even is Sinth|What even is Sinth?]] || sinth, info || Yes
+| 2026-09-27 || [[What even is Sinth|What even is Sinth?]] || sinth, info || No
 |-
 | 2026-09-27 || [[Website Overhaul]] || || No
 |-
 | 2026-09-28 || [[New Video Dropping Soon]] || announcement, youtube || No
 |-
-| 2026-12-13 || [[The new website is here]] || announcement, website || No
+| 2026-12-13 || [[The new website is here]] || announcement, website || Yes
 |}
 
 == On an article page ==
