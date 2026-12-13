@@ -1,10 +1,10 @@
-{{Spoiler warning|This article describes all 45 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
-'''Happenings''' are the 45 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=whale yannosay.com/nowhere?happening=whale].
+{{Spoiler warning|This article describes all 50 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
+'''Happenings''' are the 50 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=whale yannosay.com/nowhere?happening=whale].
 
 In the tables, "Loose" means that the digits can be picked up and thrown.
 
 == Common ==
-Each has a chance of about 3.4 %.
+Each has a chance of about 3 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do !! Loose
 |-
@@ -49,10 +49,14 @@ Each has a chance of about 3.4 %.
 | [https://yannosay.com/nowhere?happening=clock clock] || The 0 is a clock that shows the real time || Click a digit to let a whole day pass || No
 |-
 | [https://yannosay.com/nowhere?happening=sonar sonar] || It is dark. Sound waves make things visible for a moment || Click to send a wave || No
+|-
+| [https://yannosay.com/nowhere?happening=lens lens] || The pointer becomes a magnifying glass. Tiny notes are [[#Notes of lens|hidden on the page]] || Search the page for them || No
+|-
+| [https://yannosay.com/nowhere?happening=ants ants] || Ants carry the last 4 away, bring it back upside down and put it right on the next trip || Click the 4 while they carry it to scare them off || No
 |}
 
 == Uncommon ==
-Each has a chance of about 1.7 %.
+Each has a chance of about 1.5 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do !! Loose
 |-
@@ -83,10 +87,14 @@ Each has a chance of about 1.7 %.
 | [https://yannosay.com/nowhere?happening=snake snake] || A snake lives between the digits and plays by itself || Click to put down food, or steer with the arrow keys or {{Key|W}} {{Key|A}} {{Key|S}} {{Key|D}} || No
 |-
 | [https://yannosay.com/nowhere?happening=bubbles bubbles] || The 0 blows soap bubbles || Blow them away with the pointer, click one to pop it, or click a digit for more || No
+|-
+| [https://yannosay.com/nowhere?happening=pinball pinball] || The page is a pinball table with a score. Digits give 100 points, words and buttons 10 || Hit the balls with the pointer. Click to add one, up to 5 at a time || No
+|-
+| [https://yannosay.com/nowhere?happening=fireworks fireworks] || Rockets go up behind the digits. Now and then one writes 404 into the sky || Click to send one up || No
 |}
 
 == Rare ==
-Each has a chance of about 0.7 %.
+Each has a chance of about 0.6 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do
 |-
@@ -104,20 +112,36 @@ Each has a chance of about 0.7 %.
 |-
 | [https://yannosay.com/nowhere?happening=eclipse eclipse] || The 0 becomes a sun, and something dark moves in front of it until only the corona is left || Click a digit to shorten the wait
 |-
-| [https://yannosay.com/nowhere?happening=encounter encounter] || "A wild 404 appears!" A battle like in a role-playing game, and a nod to [[SOREDA]] || Choose [[#The encounter|Fight, Light, Item or Run]]
+| [https://yannosay.com/nowhere?happening=encounter encounter] || Somebody drew a 404, and it wants to fight. A hand-drawn battle in which feelings count || Choose [[#The encounter|Attack, Feel, Snack or Run]]
 |-
 | [https://yannosay.com/nowhere?happening=tetromino tetromino] || The 404 is stacked from falling blocks || Click a digit to knock it over. It is then stacked again
+|-
+| [https://yannosay.com/nowhere?happening=overgrowth overgrowth] || Plants climb up the digits, and butterflies visit || Click to make flowers bloom
 |}
 
 === The cat ===
 The cat always lands on its feet: on a digit, a word, a button or the floor. A click pets it, and hearts appear. A digit that is put back in its place stays there until the cat comes by again. A fallen word returns when it is clicked.
 
 === The encounter ===
-{{Spoiler begin|How the battle can end}}
-* '''Fight''' weakens the 404 until it falls over: "You gain 404 XP. The page is still gone."
-* '''Light''' helps it. After three lights: "The 404 is not lost any more. It joins you!" It adds a hint: "You just have to find something."
-* '''Item''' uses your only item, a broken link: "It leads here."
-* '''Run''' leads to the main page: "Got away safely!"
+[[File:Screenshot_404_encounter.png|thumb|Both sides are happy]]
+A fight drawn with a wobbly pen, in the spirit of the game ''OMORI''. The 404 gets a face, two arms and a crayon background in the colour of its mood. You are a mouse pointer with a portrait, a mood and a courage bar.
+{| class="wikitable"
+! Command !! What it does
+|-
+| Attack || Hurts the 404. Your mood decides how much
+|-
+| Feel || Laugh makes you happy, Sigh sad and Grumble angry. This costs your turn. Back does not
+|-
+| Snack || Gives back some courage. You have two per fight: "You eat a cookie. You even accepted it yourself."
+|-
+| Run || Leads to the main page: "You walk off the edge of the paper."
+|}
+"Happy beats sad. Sad beats angry. Angry beats happy." The better mood does 1.6 times the damage, the worse one only 0.6 times. This also counts for the attacks of the 404. Both start calm, and calm has no advantage or disadvantage. The 404 can change its mood instead of attacking.
+
+{{Spoiler begin|How the fight can end}}
+* '''You win:''' "The 404 has had enough. It sits down next to you." Then it draws you a map: "It is a straight line to the home page."
+* '''You lose:''' "You have no courage left. The 404 lends you its blanket."
+After both you can choose "Once more" or "Go home".
 {{Spoiler end}}
 
 == Legendary ==
@@ -171,6 +195,23 @@ The happening "rewrite" shows four of these at random on each visit.
 | 777 || "Jackpot. You win this page."
 |}
 
+== Notes of lens ==
+{| class="wikitable"
+! English !! German
+|-
+| not here either || hier auch nicht
+|-
+| please do not zoom || bitte nicht zoomen
+|-
+| small print || Kleingedrucktes
+|-
+| you have good eyes || du hast gute Augen
+|-
+| page 404 of 404 || Seite 404 von 404
+|-
+| made of pixels || aus Pixeln gemacht
+|}
+
 == Gallery ==
 <gallery mode="packed" heights="150">
 File:Screenshot_404_hands.png|hands
@@ -179,6 +220,8 @@ File:Screenshot_404_collapse.png|collapse
 File:Screenshot_404_whale.png|whale
 File:Screenshot_404_snowfall.png|snowfall
 File:Screenshot_404_constellation.png|constellation
+File:Screenshot_404_ants.png|ants
+File:Screenshot_404_overgrowth.png|overgrowth
 </gallery>
 
 {{Navbox Website}}
