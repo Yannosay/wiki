@@ -1,0 +1,111 @@
+{{Spoiler warning|This article discusses the ending of [[The Projects]] and its hidden scenes.}}
+{{Notice|'''These are theories.''' This wiki put them together from what the videos show. None of them is confirmed by Yannosay. What the videos say outright is in [[Lore of The Projects]].}}
+'''Theories about [[The Projects]]''' start where the finale stops explaining: with a sign that should not be there, and a computer that receives a message after everything is over.
+
+== The hidden terminal ==
+[[File:Saga_Terminal.jpg|thumb|The last seconds of the finale]]
+After the credits of the finale, a terminal appears for about half a minute {{Episode|4|866}}. This is its text:
+<pre>
+ANCHOR TIMELINE RESTORATION
+v.9.4.2
+
+[WARNING] Chain integrity: BROKEN
+[WARNING] Anchor connection: SEVERED
+[WARNING] The Inbetween: COLLAPSING
+
+INITIALIZING BROKEN UNIVERSES
+[X] Simulation #1 - "How to Start A Channel" ... OFFLINE
+[X] Simulation #2 - "I Was Wanted Again" ....... OFFLINE
+[X] Simulation #3 - "The Christmas Party" ...... OFFLINE
+[X] The Desert of Time ......................... SEALED
+[X] The Inbetween .............................. COLLAPSED
+[X] T.A.I.G.A. simulation.engine.ya ............ PURGED
+
+RESTORING TIMELINE
+100%
+
+[SUCCESS] Chain broken.
+[SUCCESS] Original timeline restored.
+[INFO] Returning to village.anchor
+
+TIMELINE RESTORATION COMPLETE
+</pre>
+Then three lines of broken characters come in, followed by:
+<pre>
+[0x7F3A:9E2C] >> signal.origin: ?
+[0x7F3A:9E2D] >> anchor.residue: DETECTED
+[0x7F3A:9E2E] >> t0astey.sig: null
+[0x7F3A:9E2F] >> ???.??? : UNKNOWN
+</pre>
+One more broken line appears, and the last words are <code>[SYSTEM] standby ...</code>
+
+== Theories ==
+=== The chain is not broken ===
+''Everything will happen again.''
+* '''For:''' The last picture before "THE END" is the sign that started it all. The restored day is the opening of the episode again. The terminal finds a residue of Anchor and goes to standby. And T.A.I.G.A. has a task to find Yannosay.
+* '''Against:''' The terminal clearly says "Chain broken" and "Original timeline restored". If time was only turned back to before the mistake, the sign has to be there, and Yannosay can still decide differently.
+
+=== T.A.I.G.A. wrote the sign ===
+''The organisation could not open the gates from outside, so it made someone inside do it.''
+* '''For:''' T.A.I.G.A. gained the most from it. Yannosay says that the sign "made me do" it, and he does not remember exactly what it said. T.A.I.G.A. is known to make him forget things.
+* '''Against:''' No scene connects the two. How the sign got behind the walls is open as well.
+
+=== The village was not real either ===
+''Anchor is just one more simulation.''
+* '''For:''' Yannosay has taken a simulation for the real world before. "Anchor" is also in the name of the program that restores it, and the village is written like a computer address, <code>village.anchor</code>.
+* '''Against:''' T0astey calls it "the real village", and the terminal speaks of the original timeline and does not list it among the broken universes.
+
+=== T0astey did not come back ===
+''The T0astey of the restored village is not the one who saved Yannosay.''
+* '''For:''' <code>t0astey.sig: null</code>. The system finds no signature of him, although it finds something of Anchor. He was in the Inbetween, and it collapsed.
+* '''Against:''' He is seen in the restored village {{Episode|4|755}}. The entry may only mean that his signal from outside has stopped, since it is no longer needed.
+
+=== The helpers were sent by T0astey ===
+''More of the strange characters were his NPCs than he says.''
+* '''Confirmed part:''' He loaded NPCs into the system to help, gave Yannosay the pickaxe and showed him the exit {{Episode|4|540}}. This fits the villager in the tunnel.
+* '''Possible part:''' The YouTube house, where strangers fight for Yannosay against agents they do not know, and Snowfriend, who says "I had only one friend, and that was you" although they have just met.
+
+=== Projects are simulations ===
+''The Project Institute is the place where T.A.I.G.A. runs its tests, and "The Projects" are the tests.''
+* '''For:''' The sign in the corridor says "PROJECT 1", the third episode calls itself "Project 3", and the terminal counts the simulations in the same way.
+* '''Against:''' The name T.A.I.G.A. is not mentioned in episode 3, and the Institute itself is reached from inside a simulation.
+
+=== Who is the voice? ===
+It knows how often Yannosay uses the word "escape", so it has been watching. It says that it is not the one behind all this.
+* '''T0astey:''' He was watching from outside and is indeed not behind it. But "You'll be trapped forever" is a strange thing to say for someone who wants to get him out.
+* '''Someone from T.A.I.G.A.:''' An employee who only does a job. This would fit the running joke about badly paid staff.
+* '''The Inbetween:''' It "wants revenge", and it seems to act on its own.
+
+=== The time of D3ATH ===
+T0astey says that Yannosay escaped from a simulation called death and was then made to forget. It is missing in the terminal's list.
+* '''Before the first episode:''' The wiped memory explains why Yannosay starts the saga without knowing about the village or his friend.
+* '''It is the second episode:''' This is the one he leaves through an exit, and the one with the most deaths. But he still remembers it in episode 3, which speaks against it.
+
+=== Yannosay made the machine ===
+''He is not only its prisoner.''
+* '''For:''' The engine is called <code>simulation.engine.ya</code>, and his name starts with those letters. T0astey says: "You created this world" {{Episode|4|570}}. In the first simulation he founds the channel, and in the second he has a film crew {{Episode|2|20}}.
+* '''Against:''' T0astey gives a simpler reason: the world was created when Yannosay lifted the protection of the village.
+
+=== Who left whom? ===
+Yannosay remembers T0astey leaving the bunker for a better life without looking back. T0astey says that he was not captured and that his life has been sad and empty since. Both can be true. But Yannosay admits that he remembers it "very faintly" {{Episode|4|272}}, and T.A.I.G.A. changed what he believed. The memory itself could be planted.
+
+== Open questions ==
+* What did the sign say, and who put it there?
+* What does T.A.I.G.A. stand for, and what did it want to learn from the tests?
+* Who is the dark figure, and who gave the task?
+* Where did the last signal come from?
+* Who was the secret maker of the Christmas party?
+* Why was nobody in the lab?
+* Would Yannosay follow the sign again?
+
+== Details that are easy to miss ==
+* The base of episode 2 is protected with the code 12345 {{Episode|2|198}}.
+* The channel in episode 1 is created in German: the button reads "Kanal erstellen" {{Episode|1|210}}.
+* Bad pay is a running joke. Episode 2 has an underpaid employee {{Episode|2|81}}, and episode 3 gives the exact amount {{Episode|3|436}}.
+* Episode 2 ends with "NOT to be continued". It was continued eight months later.
+* In the credits of episode 2, the sign for Yannosay only says "missing" {{Episode|2|628}}. The finale explains where he was.
+* The finale plays the first lines of episode 1 again, as the start of the list of what Yannosay has done {{Episode|4|607}}.
+* The exit sign of the desert reads "timedsrt", a shortened "time desert" {{Episode|4|380}}.
+
+{{Navbox The Projects}}
+[[Category:The Projects]]

@@ -3,6 +3,7 @@ This '''style guide''' keeps the articles of the Yannosay Wiki consistent.
 == Content ==
 * Write only what a public source says, and name the source with <code><nowiki>{{Cite web}}</nowiki></code>.
 * Do not guess. If something is unknown, say so or leave it out.
+* Theories are welcome in articles that are marked as theories. Name what speaks for and against them.
 * Give facts that change a date: <code><nowiki>{{As of|12 December 2026}}</nowiki></code>.
 * Keep the spelling of official quotes, for example "FIGHT or LIGHT".
 * Use "they" for people whose pronouns are not stated, and do not publish private details.

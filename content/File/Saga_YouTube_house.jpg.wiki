@@ -1,0 +1,7 @@
+{{File information
+| description = A resident of the YouTube house
+| source = [https://www.youtube.com/watch?v=SDsw1m5_pWQ&t=175s "How To Start A Channel" at 2:55]
+| owner = Yannosay Productions. Minecraft content belongs to Mojang
+}}
+[[Category:Screenshots]]
+[[Category:The Projects]]

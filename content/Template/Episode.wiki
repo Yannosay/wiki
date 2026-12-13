@@ -1,0 +1,5 @@
+<includeonly><span class="nowrap">([https://www.youtube.com/watch?v={{#switch:{{{1}}}|1=SDsw1m5_pWQ|2=l-TROFGLsyc|3=kxmnOZP7CWE|4=6mpk3kaysOc}}&t={{{2}}}s Ep.&nbsp;{{{1}}}, {{#expr:floor({{{2}}}/60)}}:{{padleft:{{#expr:{{{2}}} mod 60}}|2|0}}])</span></includeonly><noinclude>
+Links a moment in an episode of [[The Projects]]. The first parameter is the episode, the second one the time in seconds: <code><nowiki>{{Episode|4|517}}</nowiki></code> gives {{Episode|4|517}}.
+
+[[Category:Templates]]
+</noinclude>

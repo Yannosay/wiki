@@ -1,0 +1,7 @@
+{{File information
+| description = The exit of the desert, marked "EXIT SIMULATION TEST timedsrt"
+| source = [https://www.youtube.com/watch?v=6mpk3kaysOc&t=380s "How I Ruined a Village" at 6:20]
+| owner = Yannosay Productions. Minecraft content belongs to Mojang
+}}
+[[Category:Screenshots]]
+[[Category:The Projects]]

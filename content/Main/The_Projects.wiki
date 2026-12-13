@@ -13,30 +13,68 @@
 }}
 '''The Projects''', also called '''The Projects Saga''', is a four-part Minecraft roleplay series on the [[YouTube channel]] of [[Yannosay Productions]]. It ran from April 2025 to May 2026. The name comes from the description of the last episode, "The final chapter of The Projects Saga."<ref name="e4">{{Cite web |url=https://www.youtube.com/watch?v=6mpk3kaysOc |title=How I Ruined a Village |website=YouTube |date=8 May 2026 |access-date=12 December 2026}}</ref>
 
+This article is free of spoilers, except for the closed box below. The plot is told in [[Story of The Projects]], the people and places are in [[Lore of The Projects]], and open questions are in [[Theories about The Projects]].
+
+== Premise ==
+Yannosay is on the run. In a desert, Agent 5 and his men hunt him for things he has done, and his way out leads from one strange place to the next: a house full of YouTubers, a village behind walls, a party in the snow. The episodes start as comedy that does not take itself seriously. Little by little, the question changes from how Yannosay gets away to where he really is, and the finale goes back to the day on which everything began.
+
+{{Spoiler begin|The whole story in short}}
+Yannosay and T0astey are friends in the walled [[Lore of The Projects#Anchor Village|Anchor Village]]. One day Yannosay follows a sign and opens the gates, and the organisation [[Lore of The Projects#T.A.I.G.A.|T.A.I.G.A.]] burns the village down. It locks Yannosay into simulations and makes him forget. The first three episodes are such simulations, and the T0astey who hunts him there is only a computer-controlled copy. The real T0astey has been helping him from outside. He explains that the false worlds only fall if he kills Yannosay. Yannosay agrees, and the village is back as if nothing had happened. But the sign is back too.
+{{Spoiler end}}
+
 == Episodes ==
 === How To Start A Channel ===
 [[File:Video_How_To_Start_A_Channel.jpg|thumb|Thumbnail of episode 1]]
-Episode 1 was published on 10 April 2025 and is the first video of the channel. Its description reads "Yep, my first video - wait why am I being hunted :(". T0astey plays Agent 5.<ref name="e1">{{Cite web |url=https://www.youtube.com/watch?v=SDsw1m5_pWQ |title=How To Start A Channel |website=YouTube |date=10 April 2025 |access-date=12 December 2026}}</ref>
+{{Hatnote|Full plot: [[Story of The Projects#How To Start A Channel|Story of The Projects, episode 1]]}}
+Episode 1 was published on 10 April 2025 and is the first video of the channel. Its description reads "Yep, my first video - wait why am I being hunted :(". In it, Yannosay runs from Agent 5 through a desert and gets an unusual offer of help. T0astey plays Agent 5.<ref name="e1">{{Cite web |url=https://www.youtube.com/watch?v=SDsw1m5_pWQ |title=How To Start A Channel |website=YouTube |date=10 April 2025 |access-date=12 December 2026}}</ref>
 
 <br clear="all">
 === I Was Wanted Again ===
 [[File:Video_I_Was_Wanted_Again.jpg|thumb|Thumbnail of episode 2]]
-Episode 2 was published on 27 April 2025. The description says that it took more than 30 hours of work and that it was made with the Blockbuster mod. It was first announced as a possible end of the series. The credits name T0astey, Joyamiku as the guard and burgerkill1423 as the sheep.<ref name="e2">{{Cite web |url=https://www.youtube.com/watch?v=l-TROFGLsyc |title=I Was Wanted Again |website=YouTube |date=27 April 2025 |access-date=12 December 2026}}</ref>
+{{Hatnote|Full plot: [[Story of The Projects#I Was Wanted Again|Story of The Projects, episode 2]]}}
+Episode 2 was published on 27 April 2025. The description says that it took more than 30 hours of work and that it was made with the Blockbuster mod. It was first announced as a possible end of the series. In the episode, Yannosay breaks into the base of T0astey, who hates him, and takes things too far. The credits name T0astey, Joyamiku as the guard and burgerkill1423 as the sheep.<ref name="e2">{{Cite web |url=https://www.youtube.com/watch?v=l-TROFGLsyc |title=I Was Wanted Again |website=YouTube |date=27 April 2025 |access-date=12 December 2026}}</ref>
 
 <br clear="all">
 === The Christmas Party ===
 [[File:Video_The_Christmas_Party.jpg|thumb|Thumbnail of episode 3]]
-Episode 3 was published on 25 December 2025, eight months after episode 2. Its description is "Yannosay finds an interesting party!" The thumbnail reads "Project 3: Xmas Party".<ref name="e3">{{Cite web |url=https://www.youtube.com/watch?v=kxmnOZP7CWE |title=The Christmas Party |website=YouTube |date=25 December 2025 |access-date=12 December 2026}}</ref>
+{{Hatnote|Full plot: [[Story of The Projects#The Christmas Party|Story of The Projects, episode 3]]}}
+Episode 3 was published on 25 December 2025, eight months after episode 2. Its description is "Yannosay finds an interesting party!" The thumbnail reads "Project 3: Xmas Party". One of the guests looks very familiar, but does not seem to know Yannosay.<ref name="e3">{{Cite web |url=https://www.youtube.com/watch?v=kxmnOZP7CWE |title=The Christmas Party |website=YouTube |date=25 December 2025 |access-date=12 December 2026}}</ref>
 
 <br clear="all">
 === How I Ruined a Village ===
 [[File:Video_How_I_Ruined_a_Village.jpg|thumb|Thumbnail of episode 4]]
-Episode 4, the finale, was published on 8 May 2026. At 15 minutes it is the longest episode. The credits name the voice actors T0astey, Nilosardo and Cool Red Man.<ref name="e4" />
+{{Hatnote|Full plot: [[Story of The Projects#How I Ruined a Village|Story of The Projects, episode 4]]}}
+Episode 4, the finale, was published on 8 May 2026. At 15 minutes it is the longest episode. It shows what happened two years before it all began, and what is behind it. The credits name the voice actors T0astey, Nilosardo and Cool Red Man.<ref name="e4" />
 
 <br clear="all">
+== Cast ==
+{| class="wikitable"
+! Role !! Played by !! Episodes
+|-
+| Yannosay || Yannosay || 1 to 4
+|-
+| T0astey, also Agent 5 || T0astey || 1 to 4
+|-
+| Guards || Joyamiku in episode 2, Nilosardo and Yannosay in episode 3 || 2, 3
+|-
+| The sheep || burgerkill1423 || 2
+|-
+| Two arguing girls || Joyamiku and Jacky || 3
+|}
+The description of the finale lists T0astey, Nilosardo and Cool Red Man as voice actors without their roles.
+
+== Production ==
+Yannosay wrote, made and edited the series. The scenes are acted in Minecraft with the Blockbuster mod. The credits of episode 3 also name Light Emitting Diode Mod, Sodium, Iris and Axiom, and say that Yannosay composed music for it.<ref name="e3" /> Episode 2 uses Sildur's Vibrant Shaders. Further music and sounds come from Epidemic Sound, Pixabay and Myinstants. The city of the finale is Mosslorn City by Cool Red Man.<ref name="e4" />
+
+In the first two episodes, parts are seen through Yannosay's own eyes, with the hearts of the game on screen. The last two are in widescreen.
+
+The Projects is fan-made. It is not an official Minecraft product and not associated with Mojang or Microsoft.
+
 == References ==
 <references />
 
+{{Navbox The Projects}}
 {{Navbox Yannosay}}
+[[Category:The Projects]]
 [[Category:Videos]]
 [[Category:Minecraft]]

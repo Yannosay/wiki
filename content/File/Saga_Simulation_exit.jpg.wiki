@@ -1,0 +1,7 @@
+{{File information
+| description = The exit of the second simulation, marked "EXIT SIMULATION TEST 1#x5"
+| source = [https://www.youtube.com/watch?v=l-TROFGLsyc&t=565s "I Was Wanted Again" at 9:25]
+| owner = Yannosay Productions. Minecraft content belongs to Mojang
+}}
+[[Category:Screenshots]]
+[[Category:The Projects]]

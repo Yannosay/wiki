@@ -1,0 +1,89 @@
+{{Spoiler warning|This article explains who and what is behind [[The Projects]], including the ending.}}
+The '''lore of [[The Projects]]''' covers the characters, places and things of the saga. Everything here is shown or said in the videos. Interpretations are kept apart in [[Theories about The Projects]].
+
+== Characters ==
+=== Yannosay ===
+The main character, played by the creator of the series. He wears black, talks to the viewers and rarely thinks ahead. He steals, burns and runs, but he also keeps looking for friends.
+
+He used to live in [[#Anchor Village|Anchor Village]] and was the one who opened its gates. T.A.I.G.A. took that memory from him, so he believes that he is simply wanted. In the finale he learns what he has done, refuses to play the hero and lets T0astey kill him to undo it {{Episode|4|659}}.
+
+=== T0astey ===
+[[File:Saga_T0astey.jpg|thumb|The real T0astey in the finale]]
+There is more than one of him.
+
+'''The copies''' are NPCs inside the simulations. The first is ''Agent 5'', who hunts Yannosay through the desert. The second is the angry boss of the base, whom Yannosay kills. The third is a friendly guest at the Christmas party who has never heard of any of it. More of them are in the city.
+
+'''The real T0astey''' was Yannosay's friend in Anchor Village. He was not captured by T.A.I.G.A. {{Episode|4|510}}. From outside he built a way into the simulations, sent helpers and led Yannosay to the exit. By the time they meet, he is bitter and tells Yannosay that he does not deserve to be brought back {{Episode|4|564}}.
+
+=== Snowfriend ===
+A snow golem with a carved pumpkin in episode 2. It asks to be Yannosay's friend and melts so that he can pass a gap. The finale gives it its name and counts it among those he killed {{Episode|4|635}}.
+
+=== First Friend ===
+[[File:Saga_First_Friend_grave.jpg|thumb|The grave of First Friend]]
+The dog from episode 2, which follows Yannosay over the wall and does not survive the jump. Its grave reads "Woof". The finale adds: "Yannosay forgot about him" {{Episode|4|670}}.
+
+=== The villager in the tunnel ===
+Speaks in riddles below the base and vanishes. Right after that, Yannosay finds the iron pickaxe {{Episode|2|509}}. T0astey later says that the pickaxe came from him {{Episode|4|552}}.
+
+=== The voice ===
+Speaks to Yannosay in the Project Institute, tells him that he is trapped forever and says that it is not the one behind all this {{Episode|3|490}}. Its owner is never shown.
+
+=== The dark figure ===
+[[File:Saga_Dark_figure.jpg|thumb|The dark figure]]
+A black figure with pale eyes and a large orange mouth. It appears right after the task to get Yannosay "DEATH OR ALIVE", when the village has already been restored {{Episode|4|801}}. A very similar figure sits among the mourners in the credits of episode 2 {{Episode|2|633}}.
+
+=== Others ===
+* '''The residents of the YouTube house''' wear blue hoodies with a play button and only help people who own a channel {{Episode|1|180}}.
+* '''The sheep''' can talk and considers the plan of episode 2 too dangerous {{Episode|2|92}}.
+* '''The guards''' are badly paid, and they know it {{Episode|3|429}}.
+* '''Justin''' is part of Yannosay's team for a few seconds {{Episode|3|306}}.
+
+== T.A.I.G.A. ==
+[[File:Saga_TAIGA_logo.jpg|thumb|The sign of T.A.I.G.A.]]
+The organisation behind the simulations. Its sign is a white ring that breaks apart into pixels, on a black banner. What the letters stand for is never said.
+
+T.A.I.G.A. destroyed Anchor Village once the gates were open, with fire and the order to spare nobody {{Episode|4|190}}. It took Yannosay prisoner, put him into simulations to see how much his mind could take, and made him forget when he escaped {{Episode|4|510}}. Its system is called <code>simulation.engine.ya</code> and is reported as purged at the end {{Episode|4|884}}.
+
+== Places ==
+=== Anchor Village ===
+[[File:Saga_Anchor_Village.jpg|thumb|Anchor Village]]
+The home of Yannosay and T0astey, a green village inside huge walls. A sign at the gate reads "Welcome to Anchor", and two iron golems guard it {{Episode|4|693}}. The gates are controlled from the '''Control Room'''. The rule there is "Lights off = Gates open!", surrounded by warnings about T.A.I.G.A. {{Episode|4|131}}. The village also has a bunker.
+
+[[File:Saga_Anchor_gate.jpg|thumb|none|The gate of Anchor]]
+
+=== The simulations ===
+The worlds in which T.A.I.G.A. holds Yannosay.
+{| class="wikitable"
+! Simulation !! What it is !! Exit !! Status at the end
+|-
+| Simulation #1 || "How to Start A Channel": the desert || Not shown || Offline
+|-
+| Simulation #2 || "I Was Wanted Again": the base in the village || "EXIT SIMULATION TEST '1#x5'" {{Episode|2|564}} || Offline
+|-
+| Simulation #3 || "The Christmas Party": the snow and the party || The corridor of the Project Institute {{Episode|3|517}} || Offline
+|-
+| [[#Desert of Time|Desert of Time]] || The desert behind the gate with four lamps || "EXIT SIMULATION TEST 'timedsrt'" {{Episode|4|380}} || Sealed
+|-
+| D3ATH || A test of pain. Only its entrance is seen, "Entry Simulation D3ATH" {{Episode|4|517}} || Not shown, but Yannosay found one || Not listed
+|}
+
+=== Project Institute ===
+A dark corridor behind a "NO ENTRY" sign near the party. A glowing sign reads "PROJECT 1", and there is another one further down {{Episode|3|509}}. Its name is mentioned by the voice that speaks there. It leads to the Desert of Time.
+
+=== Desert of Time ===
+A desert, also called "Time desert". Yannosay enters through a gate with four lamps and leaves through a door in a cave. The sign at the door marks it as another simulation {{Episode|4|385}}.
+
+=== The city ===
+A modern city where Yannosay meets several copies of T0astey {{Episode|4|395}}. It is bright when he arrives and dark when the real T0astey tells him the truth.
+
+=== The Inbetween ===
+According to T0astey, the Inbetween has appeared by itself, "wants revenge", and is the only place where Yannosay's death can end everything {{Episode|4|574}}. It has collapsed at the end.
+
+== Things ==
+* '''The sign''' in front of Yannosay's house made him open the gates. Its text is not shown. It returns in the last picture {{Episode|4|69}} {{Episode|4|775}}.
+* '''The iron pickaxe''' opens the way out of the second simulation. It came from T0astey {{Episode|4|552}}.
+* '''The intersection point''' is T0astey's backdoor into the simulations, on a mountain {{Episode|4|540}}.
+* '''The chain''' is what Yannosay wants to break. The terminal reports it as broken {{Episode|4|884}}.
+
+{{Navbox The Projects}}
+[[Category:The Projects]]
