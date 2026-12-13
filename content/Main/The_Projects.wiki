@@ -1,3 +1,4 @@
+{{Spoiler warning|This article tells the whole story of the series, including the ending and the scenes after the credits.}}
 {{Infobox
 | class = infobox-dark
 | title = The Projects
@@ -13,40 +14,103 @@
 }}
 '''The Projects''', also called '''The Projects Saga''', is a four-part Minecraft roleplay series on the [[YouTube channel]] of [[Yannosay Productions]]. It ran from April 2025 to May 2026. The name comes from the description of the last episode, "The final chapter of The Projects Saga."<ref name="e4">{{Cite web |url=https://www.youtube.com/watch?v=6mpk3kaysOc |title=How I Ruined a Village |website=YouTube |date=8 May 2026 |access-date=12 December 2026}}</ref>
 
-This article is free of spoilers, except for the closed box below. The plot is told in [[Story of The Projects]], the people and places are in [[Lore of The Projects]], and open questions are in [[Theories about The Projects]].
+It follows Yannosay, who is hunted by his enemy T0astey from one strange world to the next, until he learns that the worlds are simulations, that the enemy is an old friend, and that he caused all of it himself by opening the gates of his village. Every scene is retold in [[Story of The Projects]], the people and places are described in [[Lore of The Projects]], and what the ending leaves open is discussed in [[Theories about The Projects]].
 
-== Premise ==
-Yannosay is on the run. In a desert, Agent 5 and his men hunt him for things he has done, and his way out leads from one strange place to the next: a house full of YouTubers, a village behind walls, a party in the snow. The episodes start as comedy that does not take itself seriously. Little by little, the question changes from how Yannosay gets away to where he really is, and the finale goes back to the day on which everything began.
+== Story ==
+=== What really happened ===
+[[File:Saga_Anchor_Village.jpg|thumb|Anchor Village before the attack]]
+Two years before the first episode, Yannosay and T0astey are friends in [[Lore of The Projects#Anchor Village|Anchor Village]]. Huge walls protect it from the organisation [[Lore of The Projects#T.A.I.G.A.|T.A.I.G.A.]] One day Yannosay finds a sign in front of his house. He no longer knows what it said, only that it made him walk to the Control Room, ignore every warning and switch off the lights that keep the gates closed {{Episode|4|62}}.
 
-{{Spoiler begin|The whole story in short}}
-Yannosay and T0astey are friends in the walled [[Lore of The Projects#Anchor Village|Anchor Village]]. One day Yannosay follows a sign and opens the gates, and the organisation [[Lore of The Projects#T.A.I.G.A.|T.A.I.G.A.]] burns the village down. It locks Yannosay into simulations and makes him forget. The first three episodes are such simulations, and the T0astey who hunts him there is only a computer-controlled copy. The real T0astey has been helping him from outside. He explains that the false worlds only fall if he kills Yannosay. Yannosay agrees, and the village is back as if nothing had happened. But the sign is back too.
-{{Spoiler end}}
+T.A.I.G.A. comes at night and burns the village down. Yannosay is taken prisoner and put into simulations that test how much pain a mind can take. When he finds a way out, T.A.I.G.A. makes him forget: the village, his friend and what he has done. From then on he takes the simulations for real life {{Episode|4|514}}. This is where the first episode starts.
+
+=== What the viewers see first ===
+In the order of the episodes, none of this is known. Yannosay is simply wanted. He flees through a desert, founds a channel to get help, breaks into T0astey's base and destroys it together with everyone inside. At the end of episode 2 he finds the first proof that his world is not real, a door marked as the exit of a simulation test. In episode 3 he believes that he is free, until he meets a T0astey who has never seen him before and finds the [[Lore of The Projects#Project Institute|Project Institute]], where a voice tells him that there is no escape.
+
+=== The truth about T0astey ===
+[[File:Saga_T0astey.jpg|thumb|The real T0astey]]
+In the finale, Yannosay reaches a city and meets the real T0astey. The enemies from the first episodes were NPCs, copies that T.A.I.G.A.'s simulations are filled with. The real one was never captured. He spent the time building a backdoor into the simulations, sent helpers through it, left the pickaxe and showed Yannosay the exit {{Episode|4|535}}. Meanwhile Yannosay had killed his copy, a snow golem that wanted to be his friend, 34 villagers and his dog.
+
+=== The ending explained ===
+[[File:Saga_Anchor_gate.jpg|thumb|The restored gate of Anchor]]
+The two are now in [[Lore of The Projects#The Inbetween|the Inbetween]], the place between the simulations and reality. According to T0astey, the false worlds exist because Yannosay exists. If he dies here, they all fall, and the real village comes back {{Episode|4|570}}. Yannosay refuses at first, then sees what he has done and lets T0astey kill him: "I just want to break this chain" {{Episode|4|659}}.
+
+It works. The gate is closed, the village stands, and the two are friends again as if nothing had happened. Then the last picture shows the sign in front of Yannosay's house {{Episode|4|775}}. Whether he will follow it again is left open.
+
+Three things after "THE END" suggest that it is not over:
+* T.A.I.G.A. still has a task: "Yannosay DEATH OR ALIVE" {{Episode|4|796}}.
+* A [[Lore of The Projects#The dark figure|dark figure]] looks into the camera {{Episode|4|801}}.
+* A terminal confirms that the chain is broken, then picks up a signal of unknown origin and reports <code>anchor.residue: DETECTED</code> and <code>t0astey.sig: null</code> {{Episode|4|896}}.
 
 == Episodes ==
 === How To Start A Channel ===
 [[File:Video_How_To_Start_A_Channel.jpg|thumb|Thumbnail of episode 1]]
 {{Hatnote|Full plot: [[Story of The Projects#How To Start A Channel|Story of The Projects, episode 1]]}}
-Episode 1 was published on 10 April 2025 and is the first video of the channel. Its description reads "Yep, my first video - wait why am I being hunted :(". In it, Yannosay runs from Agent 5 through a desert and gets an unusual offer of help. T0astey plays Agent 5.<ref name="e1">{{Cite web |url=https://www.youtube.com/watch?v=SDsw1m5_pWQ |title=How To Start A Channel |website=YouTube |date=10 April 2025 |access-date=12 December 2026}}</ref>
+Episode 1 was published on 10 April 2025 and is the first video of the channel. Its description reads "Yep, my first video - wait why am I being hunted :(". T0astey plays Agent 5.<ref name="e1">{{Cite web |url=https://www.youtube.com/watch?v=SDsw1m5_pWQ |title=How To Start A Channel |website=YouTube |date=10 April 2025 |access-date=12 December 2026}}</ref>
+
+'''Plot:''' Agent 5 and his men search a desert for Yannosay, who has robbed two villages, blown one of them up and destroyed their secret base. He dies by falling, wakes up next to a cactus and is found at once. On the run he reaches a "YouTube house", whose residents will only fight for him if he owns a channel. He creates one, and they attack. Nobody knows why any of this is happening, as the video itself points out. In a last scene, Agent 5 is waiting among flames.
+
+'''What it means later:''' This is Simulation #1. Agent 5 is an NPC with the looks of Yannosay's old friend.
 
 <br clear="all">
 === I Was Wanted Again ===
 [[File:Video_I_Was_Wanted_Again.jpg|thumb|Thumbnail of episode 2]]
 {{Hatnote|Full plot: [[Story of The Projects#I Was Wanted Again|Story of The Projects, episode 2]]}}
-Episode 2 was published on 27 April 2025. The description says that it took more than 30 hours of work and that it was made with the Blockbuster mod. It was first announced as a possible end of the series. In the episode, Yannosay breaks into the base of T0astey, who hates him, and takes things too far. The credits name T0astey, Joyamiku as the guard and burgerkill1423 as the sheep.<ref name="e2">{{Cite web |url=https://www.youtube.com/watch?v=l-TROFGLsyc |title=I Was Wanted Again |website=YouTube |date=27 April 2025 |access-date=12 December 2026}}</ref>
+Episode 2 was published on 27 April 2025. The description says that it took more than 30 hours of work and that it was made with the Blockbuster mod. It was first announced as a possible end of the series. The credits name T0astey, Joyamiku as the guard and burgerkill1423 as the sheep.<ref name="e2">{{Cite web |url=https://www.youtube.com/watch?v=l-TROFGLsyc |title=I Was Wanted Again |website=YouTube |date=27 April 2025 |access-date=12 December 2026}}</ref>
+
+'''Plot:''' T0astey has turned a village into a base. Yannosay sets out to destroy it. A snow golem melts itself to help him through a gap. He walks in with the code 12345, kills T0astey, and then cannot stop: he burns the houses, kills guards and villagers and blows up the tower. He finds a dog and loses it when it follows him over the wall. Under the base, a villager speaks in riddles, and a pickaxe opens the way to a red door: "EXIT SIMULATION TEST '1#x5'".
+
+'''What it means later:''' This is Simulation #2. The pickaxe and the exit came from the real T0astey. The finale adds up the dead.
 
 <br clear="all">
 === The Christmas Party ===
 [[File:Video_The_Christmas_Party.jpg|thumb|Thumbnail of episode 3]]
 {{Hatnote|Full plot: [[Story of The Projects#The Christmas Party|Story of The Projects, episode 3]]}}
-Episode 3 was published on 25 December 2025, eight months after episode 2. Its description is "Yannosay finds an interesting party!" The thumbnail reads "Project 3: Xmas Party". One of the guests looks very familiar, but does not seem to know Yannosay.<ref name="e3">{{Cite web |url=https://www.youtube.com/watch?v=kxmnOZP7CWE |title=The Christmas Party |website=YouTube |date=25 December 2025 |access-date=12 December 2026}}</ref>
+Episode 3 was published on 25 December 2025, eight months after episode 2. Its description is "Yannosay finds an interesting party!" The thumbnail reads "Project 3: Xmas Party".<ref name="e3">{{Cite web |url=https://www.youtube.com/watch?v=kxmnOZP7CWE |title=The Christmas Party |website=YouTube |date=25 December 2025 |access-date=12 December 2026}}</ref>
+
+'''Plot:''' Yannosay leaves an empty lab and believes that he is in the real world. In the snow he finds a Christmas party, and at the party T0astey, who welcomes him like a stranger. Yannosay plans to defeat him and to find out the truth, then simply talks to him. T0astey calls his memories "old dreams". Yannosay searches on, passes a "NO ENTRY" sign and finds the Project Institute. A voice tells him that he will be trapped forever. He walks on and comes out in another desert.
+
+'''What it means later:''' This is Simulation #3. The friendly T0astey is one more NPC, and the desert is a simulation as well.
 
 <br clear="all">
 === How I Ruined a Village ===
 [[File:Video_How_I_Ruined_a_Village.jpg|thumb|Thumbnail of episode 4]]
 {{Hatnote|Full plot: [[Story of The Projects#How I Ruined a Village|Story of The Projects, episode 4]]}}
-Episode 4, the finale, was published on 8 May 2026. At 15 minutes it is the longest episode. It shows what happened two years before it all began, and what is behind it. The credits name the voice actors T0astey, Nilosardo and Cool Red Man.<ref name="e4" />
+Episode 4, the finale, was published on 8 May 2026. At 15 minutes it is the longest episode. The credits name the voice actors T0astey, Nilosardo and Cool Red Man.<ref name="e4" />
+
+'''Plot:''' The episode opens with the day on which Yannosay opened the gates, and the night on which T.A.I.G.A. destroyed the village. In the present he crosses the desert, finds another exit and reaches a city full of T0asteys. The real one tells him the truth in the burning city and demands his life for the village. Yannosay looks back at everyone he has killed and agrees. The village returns, and so does the sign.
 
 <br clear="all">
+== Characters ==
+{{Main|Lore of The Projects}}
+{| class="wikitable"
+! Character !! Who it is !! What happens
+|-
+| [[Lore of The Projects#Yannosay|Yannosay]] || Main character. Opened the gates of Anchor Village and has forgotten it || Lets T0astey kill him. Alive in the restored village
+|-
+| [[Lore of The Projects#T0astey|T0astey]] || Yannosay's old friend, who helps him from outside || Kills Yannosay to end the simulations. Friends again in the restored village
+|-
+| Agent 5 and the other copies || NPCs with the looks of T0astey || One is killed by Yannosay in episode 2, the others fall with the simulations
+|-
+| [[Lore of The Projects#Snowfriend|Snowfriend]] || Snow golem that wants to be Yannosay's friend || Melts itself to help him
+|-
+| [[Lore of The Projects#First Friend|First Friend]] || The dog from episode 2 || Dies when it follows Yannosay over the wall
+|-
+| The villager in the tunnel || Speaks in riddles under the base || Vanishes before the pickaxe is found
+|-
+| [[Lore of The Projects#The voice|The voice]] || Speaks in the Project Institute || Never shown
+|-
+| [[Lore of The Projects#T.A.I.G.A.|T.A.I.G.A.]] || The organisation that runs the simulations || Its system is purged, but it is still looking for Yannosay
+|-
+| [[Lore of The Projects#The dark figure|The dark figure]] || Unknown || Appears after the end
+|}
+
+== Themes ==
+* '''Guilt:''' Yannosay starts as a joke villain. "It's just Minecraft", he says about his crimes in episode 1. The finale replays the same scenes without jokes and lists the dead.
+* '''Friendship:''' He keeps looking for a friend and loses every one he finds: the snow golem, the dog and T0astey. He does not know that he already has one who is trying to save him.
+* '''What is real:''' Each episode ends by leaving a world that he believed in. Even the restored village begins with exactly the same pictures as the lost one.
+* '''Breaking the chain:''' Running, fighting and asking do not get him out. Only giving up his own life does.
+* '''Jokes about the video itself:''' A film crew that should stay hidden, a fake ending after ten seconds, a minor character who is proud of the screen time, and badly paid guards in two episodes.
+
 == Cast ==
 {| class="wikitable"
 ! Role !! Played by !! Episodes
