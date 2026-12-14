@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "honeycomb" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=honeycomb
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

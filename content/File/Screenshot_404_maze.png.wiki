@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "maze" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=maze
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

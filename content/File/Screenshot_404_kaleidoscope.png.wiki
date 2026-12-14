@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "kaleidoscope" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=kaleidoscope
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

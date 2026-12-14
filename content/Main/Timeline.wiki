@@ -61,7 +61,9 @@ This '''timeline''' lists public events in the history of [[Yannosay Productions
 |-
 | 12 December || Relaunch of [[yannosay.com]] with a new logo, a new Explore page, [[Secret pages|secret pages]], 32 [[Happenings|happenings]] and extended [[News formatting|article formatting]]
 |-
-| 13 December || The article "[[The new website is here]]", 31 more [[Happenings|happenings]], three of which were removed again, which makes 60, a page that collects them, and a new [[Website settings#Dynamic Cursor|dynamic cursor]] on [[yannosay.com]]
+| 13 December || The article "[[The new website is here]]", 31 more [[Happenings|happenings]], three of which were removed again, which made 60, a page that collects them, and a new [[Website settings#Dynamic Cursor|dynamic cursor]] on [[yannosay.com]]
+|-
+| 14 December || 40 more [[Happenings|happenings]] and a new mythic one, which makes 100
 |}
 
 == See also ==

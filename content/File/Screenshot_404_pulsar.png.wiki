@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "pulsar" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=pulsar
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

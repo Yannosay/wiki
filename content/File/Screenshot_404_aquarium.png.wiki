@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "aquarium" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=aquarium
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

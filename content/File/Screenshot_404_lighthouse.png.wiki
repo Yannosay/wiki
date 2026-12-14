@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "lighthouse" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=lighthouse
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

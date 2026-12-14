@@ -5,7 +5,7 @@
 | image = Screenshot_404_collapse.png
 | caption = The happening "collapse"
 | label1 = Appears at | data1 = Any address that does not exist
-| label2 = Happenings | data2 = 60
+| label2 = Happenings | data2 = 100
 | label3 = Collection | data3 = [https://yannosay.com/happenings /happenings]
 | below = [https://yannosay.com/nowhere Visit a missing page]
 }}
@@ -13,19 +13,19 @@ The '''404 page''' of [[yannosay.com]] appears at any address that does not exis
 
 == Happenings ==
 {{Main|Happenings}}
-There are 60 '''happenings'''. One is picked at random on each visit, and the last 12 you saw are skipped, so you keep getting new ones. The page [https://yannosay.com/happenings yannosay.com/happenings] shows [[Happenings#The collection|which ones you have found]].
+There are 100 '''happenings'''. One is picked at random on each visit, and the last 24 you saw are skipped, so you keep getting new ones. The page [https://yannosay.com/happenings yannosay.com/happenings] shows [[Happenings#The collection|which ones you have found]].
 {| class="wikitable"
 ! Rarity !! Number !! Chance for each one per visit
 |-
-| Common || 22 || About 3 %
+| Common || 36 || About 1.8 %
 |-
-| Uncommon || 16 || About 1.5 %
+| Uncommon || 28 || About 0.9 %
 |-
-| Rare || 14 || About 0.6 %
+| Rare || 24 || About 0.4 %
 |-
-| Legendary || 7 || 1 in 404
+| Legendary || 11 || 1 in 404
 |-
-| Mythic || 1 || Unlocked by finding the other 59
+| Mythic || 1 || Unlocked by finding the other 99
 |}
 The chances apply when nothing is skipped. The legendary happenings are drawn separately.
 
@@ -33,7 +33,7 @@ The chances apply when nothing is skipped. The legendary happenings are drawn se
 * Normally the digits stand still. You can only pick them up and throw them in happenings where they are visibly loose.
 * If something goes wrong, the plain page stays.
 * If your system asks for reduced motion, only the calm happenings "rewrite" and "dial" appear. The collection cannot be completed that way.
-* The digits floated for the first time on 18 November 2026. The first 32 happenings came with the relaunch on 12 December 2026, and 31 more followed on 13 December. Three were removed again on the same day, which makes 60.
+* The digits floated for the first time on 18 November 2026. The first 32 happenings came with the relaunch on 12 December 2026, and 31 more followed on 13 December. Three were removed again on the same day, which made 60. On 14 December, 40 new ones were added and the mythic one was replaced, which makes 100.
 
 {{Spoiler begin|How to see a certain happening}}
 Add <code>?happening=</code> and the name to any missing address, for example <code><nowiki>https://yannosay.com/nowhere?happening=dragon</nowiki></code>. All names are listed in [[Happenings]]. This does not work for the mythic one while it is locked.

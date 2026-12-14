@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "volcano" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=volcano
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "crane" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=crane
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

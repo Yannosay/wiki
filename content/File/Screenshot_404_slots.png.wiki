@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "slots" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=slots
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "spider" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=spider
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

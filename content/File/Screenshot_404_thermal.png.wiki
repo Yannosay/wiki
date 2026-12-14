@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "thermal" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=thermal
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

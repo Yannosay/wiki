@@ -24,8 +24,9 @@ Cards in two groups lead straight to the products. A card shows only a logo. Res
 |-
 | Yannosay Developer Collection || [[Minist]], [[Sinth]]
 |-
-| For games || [[Pretupid]]
+| For games || [[Pretupid]], [https://boredoom.yannosay.com Boredoom]
 |}
+Two cards stand next to each other, or below each other on phones. A group with three or more cards turns into a row that slides when they do not fit next to each other, but no group has that many {{As of|14 December 2026}}.
 
 === News ===
 {{Main|News}}
@@ -54,7 +55,7 @@ File:Screenshot_Website_about.png|About
 </gallery>
 
 == Earlier versions ==
-The news page was added on 31 May 2026. The redesign began on 7 November 2026 with a new About page. [[SOREDA]] and [[Pretupid]] joined on 17 November 2026, when the sections Movies and Illustrations were dropped. On 13 December 2026, Explore lost its group "Coding" with the cards for GitHub and npm.
+The news page was added on 31 May 2026. The redesign began on 7 November 2026 with a new About page. [[SOREDA]] and [[Pretupid]] joined on 17 November 2026, when the sections Movies and Illustrations were dropped. On 13 December 2026, Explore lost its group "Coding" with the cards for GitHub and npm. On 14 December 2026, the bullet points under the projects on the main page were removed, and so were three boxes on the Games page about [[Yannosay Productions#Approach|how the studio makes games]].
 
 == References ==
 <references />

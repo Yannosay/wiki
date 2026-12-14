@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "rocket" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=rocket
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

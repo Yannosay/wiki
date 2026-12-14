@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "billboard" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=billboard
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

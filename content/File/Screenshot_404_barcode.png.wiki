@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "barcode" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=barcode
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

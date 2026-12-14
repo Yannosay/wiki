@@ -1,0 +1,6 @@
+{{File information
+| description = A scene of the [[Happenings#Mythic|mythic happening]] on the [[404 page]]
+| source = https://yannosay.com/happenings
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

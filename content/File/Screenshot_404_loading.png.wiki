@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "loading" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=loading
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

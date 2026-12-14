@@ -17,7 +17,7 @@
 The studio's best-known projects are the role-playing game [[SOREDA]], the programming language [[Sinth]] and the Minecraft launcher and client [[Pretupid]].
 
 == Approach ==
-The studio names three promises for its games:<ref name="games">{{Cite web |url=https://yannosay.com/games |title=Games |website=yannosay.com |access-date=12 December 2026}}</ref>
+Until 14 December 2026, the Games page named three promises for the games of the studio:<ref name="games">{{Cite web |url=https://yannosay.com/games |title=Games |website=yannosay.com |access-date=12 December 2026}}</ref>
 ; Built by hand
 : Art, music, story and code are made by hand.
 ; Worlds worth exploring

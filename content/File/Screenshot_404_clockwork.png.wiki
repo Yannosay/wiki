@@ -1,6 +1,6 @@
 {{File information
-| description = The happening "clockwork" on the [[404 page]]
+| description = The happening "clockwork" on the [[404 page]]. The bird is a photo by Charles J. Sharp, Sharp Photography: [https://commons.wikimedia.org/wiki/File:Blue_Tit_(Cyanistes_caeruleus)_portrait.jpg Eurasian blue tit (Cyanistes caeruleus)], cut out and cropped, licensed under [https://creativecommons.org/licenses/by-sa/3.0/ CC BY-SA 3.0]. This screenshot is shared under the same license
 | source = https://yannosay.com/nowhere?happening=clockwork
-| owner = Yannosay Productions
+| owner = Yannosay Productions, bird by Charles J. Sharp
 }}
 [[Category:Screenshots]]

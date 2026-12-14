@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "scratchcard" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=scratchcard
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

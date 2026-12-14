@@ -19,7 +19,7 @@ break=no
 {{Card|image=Harmony_icon.png|link=Yannosay Harmony|title=Harmony|text=A dark, pattern-based music program that hosts plugins.}}
 {{Card|image=Everything_preview.png|link=Everything|text=A zoomable map from the Planck length to the multiverse.}}
 {{Card|image=Video_How_I_Ruined_a_Village.jpg|link=The Projects|text=The four-part Minecraft roleplay saga on YouTube.}}
-{{Card|image=Screenshot_404_collapse.png|link=404 page|text=60 different things that happen when a page is missing.}}
+{{Card|image=Screenshot_404_collapse.png|link=404 page|text=100 different things that happen when a page is missing.}}
 </div>
 
 <div class="main-columns"><div>
@@ -28,12 +28,13 @@ break=no
 </div><div>
 == Did you know ==
 * Sinth stands for "'''S'''inth '''I'''s '''N'''ot '''T'''hat '''H'''ard", so the name contains itself. ([[Sinth]])
-* The last of the 60 scenes on the 404 page stays locked until you have found the other 59. ([[Happenings]])
+* The last of the 100 scenes on the 404 page stays locked until you have found the other 99. ([[Happenings]])
 * The teapot page answers with the real HTTP status 418. ([[Secret pages]])
 * The finale of [[The Projects]] hides a computer message after its credits. ([[Theories about The Projects|Theories]])
 * Pressing [[The Button]] does nothing, and it says so many times.
 </div><div>
 == Latest from the studio ==
+* '''14 December 2026''': The [[404 page]] gets 40 new [[Happenings|happenings]] and a new finale, which makes 100.
 * '''13 December 2026''': The article "[[The new website is here]]" presents the new [[yannosay.com]].
 * '''12 December 2026''': [[yannosay.com]] relaunches with a new logo and Explore page.
 * '''29 November 2026''': [[Sinth version history|Sinth 5.6.2]] and [[Sinth IDE]] 0.2.1 are released.

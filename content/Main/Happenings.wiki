@@ -1,7 +1,7 @@
-{{Spoiler warning|This article describes all 60 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
-'''Happenings''' are the 60 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=dragon yannosay.com/nowhere?happening=dragon]. Only the [[#Mythic|mythic]] one has to be unlocked first.
+{{Spoiler warning|This article describes all 100 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
+'''Happenings''' are the 100 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=dragon yannosay.com/nowhere?happening=dragon]. Only the [[#Mythic|mythic]] one has to be unlocked first.
 
-The website shows most of them under the same names. Five differ: "leader" is called Film leader, "nighttrain" Night train, "lava" Lava lamp, "domino" Dominoes and "casefile" Crime report.
+The website shows most of them under the same names. These differ: "scratchcard" is called Scratch card, "yoyo" Yo-yo, "leader" Film leader, "popups" Pop-ups, "contour" Contour map, "slots" Slot machine, "nighttrain" Night train, "lava" Lava lamp, "domino" Dominoes, "tesla" Tesla coil, "thermal" Thermal camera, "casefile" Crime report and "snowglobe" Snow globe.
 
 In the tables, "Loose" means that the digits can be picked up and thrown.
 
@@ -14,7 +14,7 @@ The page [https://yannosay.com/happenings yannosay.com/happenings] lists all hap
 * The progress is saved in your browser only and can be reset there.
 
 == Common ==
-Each has a chance of about 3 %.
+Each has a chance of about 1.8 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do !! Loose
 |-
@@ -61,10 +61,38 @@ Each has a chance of about 3 %.
 | [https://yannosay.com/nowhere?happening=lens lens] || The pointer becomes a magnifying glass. Tiny notes are [[#Notes of lens|hidden on the page]] || Search the page for them || No
 |-
 | [https://yannosay.com/nowhere?happening=ants ants] || Ants carry the last 4 away, bring it back upside down and put it right on the next trip || Click the 4 while they carry it to scare them off || No
+|-
+| [https://yannosay.com/nowhere?happening=compass compass] || The page is covered in compass needles, and all of them point at the pointer || Move the pointer, or click to make every needle spin || No
+|-
+| [https://yannosay.com/nowhere?happening=barcode barcode] || The 404 is a barcode on a price tag. A red laser reads it, and a receipt is printed: "Your page ?.??", "Confusion tax 4.04" and "No returns." || Guide the laser with the pointer, or click a digit to scan it || No
+|-
+| [https://yannosay.com/nowhere?happening=halftone halftone] || The digits are printed in dots of red, green and blue ink that never quite line up || Move the pointer to shift the inks, or click a digit to throw them apart || No
+|-
+| [https://yannosay.com/nowhere?happening=ascii ascii] || The digits are made of typed characters || Click to send a wave through them || No
+|-
+| [https://yannosay.com/nowhere?happening=billboard billboard] || A roadside billboard that turns between three sides: 404, "YOUR PAGE COULD BE HERE" and "BUT IT IS NOT." || Click it to turn to the next side || No
+|-
+| [https://yannosay.com/nowhere?happening=orbit orbit] || The 0 is a sun, and the two 4s circle it together with a belt of rocks || Move the pointer to tilt the orbit, or click a digit to speed it up || No
+|-
+| [https://yannosay.com/nowhere?happening=equalizer equalizer] || The digits are the bars of an equalizer that moves to a beat nobody can hear || Move the pointer to raise the bars around it, or click a digit to raise all of them || No
+|-
+| [https://yannosay.com/nowhere?happening=loading loading] || The digits fill up like a loading bar, which gets stuck at 99 %. "Almost there." Then it turns red: "It was not there after all." It starts again from zero || Click a digit to load faster || No
+|-
+| [https://yannosay.com/nowhere?happening=screensaver screensaver] || The 404 bounces from wall to wall and changes its colour each time. If it hits a corner exactly, there is confetti || Click it, and it flies straight into the next corner || No
+|-
+| [https://yannosay.com/nowhere?happening=copycat copycat] || Seven small coloured pointers follow yours and nudge the digits on their way || Move the pointer and click. They copy both || No
+|-
+| [https://yannosay.com/nowhere?happening=ghost ghost] || A small ghost lives behind the digits, which tremble where it peeks out. It hides when the pointer gets close || Click a digit while it is hidden to make it jump out || No
+|-
+| [https://yannosay.com/nowhere?happening=pulsar pulsar] || A plot of white lines, like the famous one of the signal of a pulsar. The signal says 404 || Move the pointer to raise the lines, or click a digit for a stronger signal || No
+|-
+| [https://yannosay.com/nowhere?happening=scratchcard scratchcard] || The 404 is under the silver layer of a scratch card. When enough is uncovered, it says "Sorry, not this page." and a new card follows || Scratch with the pointer, which is a coin || No
+|-
+| [https://yannosay.com/nowhere?happening=yoyo yoyo] || The 0 is a yo-yo. It rolls down, sometimes swings around in a full circle and comes back up || Move the pointer to lead the string, or click the 0 to throw it || No
 |}
 
 == Uncommon ==
-Each has a chance of about 1.5 %.
+Each has a chance of about 0.9 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do !! Loose
 |-
@@ -99,10 +127,34 @@ Each has a chance of about 1.5 %.
 | [https://yannosay.com/nowhere?happening=pinball pinball] || The page is a pinball table with a score. Digits give 100 points, words and buttons 10 || Hit the balls with the pointer. Click to add one, up to 5 at a time || No
 |-
 | [https://yannosay.com/nowhere?happening=fireworks fireworks] || Rockets go up behind the digits. Now and then one writes 404 into the sky || Click to send one up || No
+|-
+| [https://yannosay.com/nowhere?happening=vinyl vinyl] || The 0 is a record on a turntable, and coloured notes rise from it || Grab the record to hold it, turn it back or spin it || No
+|-
+| [https://yannosay.com/nowhere?happening=sonar sonar] || A green sonar screen. The digits only light up as echoes when the beam passes over them, and a few other things are down there as well || Click to send out an extra ping || No
+|-
+| [https://yannosay.com/nowhere?happening=popups popups] || Error windows of an old computer pile up, with messages such as "Are you sure that you are sure?" and "No keyboard found. Press any key." || Drag the windows or close them. New ones tend to follow || No
+|-
+| [https://yannosay.com/nowhere?happening=captcha captcha] || "Select all squares with a missing page". Whatever you choose, the answer is "Not quite. Try again." || Select squares and click "VERIFY" || No
+|-
+| [https://yannosay.com/nowhere?happening=disco disco] || The 0 is a disco ball that comes down from the ceiling. Beams and spots of coloured light cross the page || Click a digit for other colours and a faster spin || No
+|-
+| [https://yannosay.com/nowhere?happening=maze maze] || A maze covers the whole page, and a red trail finds its way through it to the pointer || Move the pointer to lead the trail, or click a digit for a new maze || No
+|-
+| [https://yannosay.com/nowhere?happening=contour contour] || A hiking map on which the digits are the highest mountains, at 404 m. A hiker walks along a dashed route || Move the pointer to read the height of any spot || No
+|-
+| [https://yannosay.com/nowhere?happening=frost frost] || Ice flowers grow in from the edges and around the digits, which are made of ice || Melt them with the pointer. Hold the mouse button to melt more. They grow back || No
+|-
+| [https://yannosay.com/nowhere?happening=printer printer] || A printer prints the 404 line by line: in black, as a rainbow, with inks that do not line up, and with a cartridge that runs dry || Click while it prints to tear the page off || No
+|-
+| [https://yannosay.com/nowhere?happening=crane crane] || A tower crane lifts the 0 out of its place, carries it around and puts it back || Steer the crane with the pointer, or click the 0 to make it swing || No
+|-
+| [https://yannosay.com/nowhere?happening=slots slots] || A slot machine with three reels. 4, 0 and 4 is the jackpot: "You have won a missing page." || Pull the lever or click the reels || No
+|-
+| [https://yannosay.com/nowhere?happening=moles moles] || The digits have eyes and pop up out of three holes in the grass. The hits are counted || Hit them with the hammer || No
 |}
 
 == Rare ==
-Each has a chance of about 0.6 %.
+Each has a chance of about 0.4 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do
 |-
@@ -112,7 +164,7 @@ Each has a chance of about 0.6 %.
 |-
 | [https://yannosay.com/nowhere?happening=collapse collapse] || The hole in the 0 turns into a black hole that pulls in the digits and the text. The bent light is really calculated, ray by ray || Watch
 |-
-| [https://yannosay.com/nowhere?happening=nighttrain nighttrain] || A steam train crosses a stone bridge in a moonlit valley with mountains and a village. Everything is mirrored in the water, and the digits shake when the train passes. Another one comes after a few seconds. About one lit window in twenty holds a cat || Click to whistle, which startles a flock of birds and calls a train if none is there. Look for the cats
+| [https://yannosay.com/nowhere?happening=nighttrain nighttrain] || A steam train comes in from outside the screen, its headlight first, and crosses a stone bridge in a moonlit valley with mountains and a village. Everything is mirrored in the water, and the digits shake when the train passes. Another one comes after a few seconds. About one lit window in twenty holds a cat || Click for more steam, which startles a flock of birds, or to call a train if none is there. Look for the cats
 |-
 | [https://yannosay.com/nowhere?happening=aurora aurora] || Northern lights move over a lake with snowy mountains, and the water mirrors them. They are brighter around the pointer || Click to send a wave of light through the sky
 |-
@@ -133,6 +185,26 @@ Each has a chance of about 0.6 %.
 | [https://yannosay.com/nowhere?happening=wool wool] || The digits are knitted with two needles from a ball of red wool. The thread and the ball move like real ones || Pull the ball, or click it or a digit, to unravel the 404. It is then knitted again
 |-
 | [https://yannosay.com/nowhere?happening=domino domino] || A long line of dominoes runs across the page, and the digits are part of it. The first one tips over, and the wave turns the whole line into the colours of the rainbow. Then they all stand up again || Click anywhere to tip the nearest domino. The wave runs in both directions from there
+|-
+| [https://yannosay.com/nowhere?happening=tesla tesla] || The digits are copper coils under high voltage, and violet lightning jumps between them || Go near them, and the lightning strikes the pointer. Click a digit for a big discharge
+|-
+| [https://yannosay.com/nowhere?happening=spider spider] || A web is spun across the digits, and a spider comes down on a thread and moves in || Touch the web, and the spider runs to that spot. Click a digit to shake the web
+|-
+| [https://yannosay.com/nowhere?happening=aquarium aquarium] || The page is a fish tank with about twenty fish of four kinds, water plants and bubbles || Click to feed the fish. Otherwise they avoid the pointer
+|-
+| [https://yannosay.com/nowhere?happening=volcano volcano] || The digits are black rock with glowing cracks, and lava erupts from the 0 || Click a digit for a big eruption
+|-
+| [https://yannosay.com/nowhere?happening=tornado tornado] || A tornado crosses the page, lifts the digits and carries them around. It puts them back before it moves on, and returns a little later || Move the pointer to lead the tornado
+|-
+| [https://yannosay.com/nowhere?happening=campfire campfire] || A campfire at night with a tent, a forest and a marshmallow on a stick || Hold the marshmallow over the fire with the pointer. It turns brown and then burns, and a new one follows. Click to stir up sparks
+|-
+| [https://yannosay.com/nowhere?happening=honeycomb honeycomb] || The digits are honeycombs, and bees fill them with honey cell by cell. When all of them are full, the honey drains and the work starts again || Click a digit to startle the bees, or push them away with the pointer
+|-
+| [https://yannosay.com/nowhere?happening=kaleidoscope kaleidoscope] || A kaleidoscope of coloured shapes and small 404s fills the page || Move the pointer sideways to turn it, or click a digit for other colours
+|-
+| [https://yannosay.com/nowhere?happening=thermal thermal] || The page through a thermal camera. The pointer leaves warmth behind, and the digits keep it longest || Warm the page up. The temperature is shown next to the pointer. Click for an extra patch of warmth
+|-
+| [https://yannosay.com/nowhere?happening=circuit circuit] || The digits are golden chips on a green circuit board, and signals run along its traces || Click a digit to send a signal down every trace. The ends of traces near the pointer send signals back
 |}
 
 === The cat ===
@@ -171,7 +243,7 @@ After both you can choose "Once more" or "Go home".
 # Music
 
 == Legendary ==
-Each of the seven has a chance of 1 in 404.
+Each of the eleven has a chance of 1 in 404.
 
 {{Spoiler begin|dragon}}
 [[File:Screenshot_404_dragon.png|thumb|The dragon breathes fire]]
@@ -195,8 +267,8 @@ Dusk falls over a city by the water, and the 404 is a pink and blue neon sign ab
 {{Spoiler end}}
 
 {{Spoiler begin|clockwork}}
-[[File:Screenshot_404_clockwork.png|thumb|The cuckoo on its spring]]
-The digits are golden cases full of turning gears in brass, copper and steel. A click on them winds the clockwork up, and the gears run faster. After the third click, a blue cuckoo on a spring comes out of the hole in the 0. Left alone, it also appears by itself now and then.
+[[File:Screenshot_404_clockwork.png|thumb|The blue tit on its spring. Bird: photo by Charles J. Sharp, [https://creativecommons.org/licenses/by-sa/3.0/ CC BY-SA 3.0]]]
+The digits are golden cases full of turning gears in brass, copper and steel. A click on them winds the clockwork up, and the gears run faster. After the third click, a blue tit on a spring comes out of the hole in the 0. Left alone, it also appears by itself now and then. The bird is a [https://commons.wikimedia.org/wiki/File:Blue_Tit_(Cyanistes_caeruleus)_portrait.jpg real photo]. Until 14 December 2026 it was a drawn cuckoo.
 
 [https://yannosay.com/nowhere?happening=clockwork Wind it up]
 {{Spoiler end}}
@@ -232,36 +304,70 @@ The report is stamped "Unsolved". A little later, the culprit walks past: a grey
 [https://yannosay.com/nowhere?happening=casefile Open the case]
 {{Spoiler end}}
 
+{{Spoiler begin|fairground}}
+[[File:Screenshot_404_fairground.png|thumb|The big wheel and a firework]]
+Night at a fair. The 0 is a big wheel with ten coloured cabins, and light bulbs run along the edges of the red 4s. Below are striped tents, a swing ride and strings of lights, and fireworks go up behind them. The pointer decides which way the wheel turns and how fast. Click the 0 to give it a push, or a 4 to launch a firework.
+
+[https://yannosay.com/nowhere?happening=fairground Go to the fair]
+{{Spoiler end}}
+
+{{Spoiler begin|lighthouse}}
+[[File:Screenshot_404_lighthouse.png|thumb|The ship in the light]]
+A storm at sea, with rain and lightning. The pointer turns the beam of a lighthouse, and the digits can only be seen properly where the light falls on them. A ship is looking for the harbour and hardly moves in the dark, so keep the light on it. When it arrives, the rain stops, the sea calms down and the whole 404 lights up. After a while the ship sails out again. A click calls down lightning.
+
+[https://yannosay.com/nowhere?happening=lighthouse Light the way]
+{{Spoiler end}}
+
+{{Spoiler begin|rocket}}
+[[File:Screenshot_404_rocket.png|thumb|On the way up]]
+The 0 is the window of a rocket, and a small pilot with shining eyes looks out of it. The headline counts down from 5: "We have lift-off." The rocket climbs through the clouds into space and passes planets, one of them with a ring. The pilot looks at the pointer, and the rocket leans towards it. Click a digit during the flight for a boost.
+
+[https://yannosay.com/nowhere?happening=rocket Start the countdown]
+{{Spoiler end}}
+
+{{Spoiler begin|snowglobe (Snow globe)}}
+[[File:Screenshot_404_snowglobe.png|thumb|The village after a shake]]
+The whole page is inside a snow globe on a wooden base, with a small village, a church and fir trees at the bottom. Move the pointer quickly from side to side or click a digit to shake the globe, and the snow whirls up. When it is quiet again, snow settles on the digits.
+
+[https://yannosay.com/nowhere?happening=snowglobe Shake it]
+{{Spoiler end}}
+
 == Mythic ==
-There is only one, "Odyssey", and it never comes up by chance while it is locked. It unlocks when you have met all 59 others. Until then, [https://yannosay.com/happenings the collection] only says "Something is missing here", and the address with <code>?happening=odyssey</code> plays a random happening instead.
+There is only one, number 100, and it never comes up by chance while it is locked. It unlocks when you have met all 99 others. Until then, [https://yannosay.com/happenings the collection] only says "Something is missing here", and calling it up through the address plays a random happening instead. Those who had already found all 59 others before 14 December 2026 have to find the 40 new ones as well.
 
 After the last one is found, the next visit to the collection plays a scene once: all the pictures fly into the gap between two 4s, and the mythic happening appears. It can then be started from there, and it also plays on the next missing page you open.
 
-{{Spoiler begin|odyssey}}
-[[File:Screenshot_404_odyssey.png|thumb|The zero and the other pages in the morning]]
-"A flight of about three minutes that is best with sound." You play the 0 of the 404 and chase the missing page, which flies ahead of you as a paper plane.
+{{Spoiler begin|Another way to unlock it}}
+Pressing the locked picture in the collection 1000 times unlocks it as well, and marks all the others as found.
+{{Spoiler end}}
+
+{{Spoiler begin|What happens in it. This gives away the finale of the website}}
+[[File:Screenshot_404_mythic_shadows.png|thumb|"You’ve explored so many versions of me."]]
+It is called '''D0D''' and is a film of about two and a half minutes. "That makes 99 of 99. There is one more thing." The 404 page speaks to you and works out what you have been looking for all this time.
 
 '''Story:'''
-# '''The valley:''' "The wind has blown the missing page away." It takes the words and the two 4s as well, and the 0 sets off after the page at sunset.
-# '''The sea:''' "It is heading out to sea." Night falls, and the moon shines on the waves.
-# '''The storm:''' "There is a storm between you and the page." Gusts push the 0 aside, and dark rocks rise out of the water. Then lightning strikes the page, and it falls.
-# '''The canyon:''' "It must have come down somewhere in here." Only the light of the 0 shows the way. The page lies on the ground, and then it takes off again.
-# '''The morning:''' "All the pages you have found so far came to help." 59 paper planes rise from the clouds and fly along, one for each of the other happenings. "Stay right behind it to catch up."
+# A counter runs up to 99, and the page cannot believe it: "99!!"
+# A lamp shines on the 404, and its shadow takes the shapes of other happenings. "You’ve explored so many versions of me."
+# A typewriter writes: "I thought that was just a mistake!" The sheet is stamped "ERROR".
+# The page remembers your visits. Seasons pass on a hill with a tree, and a pointer stays next to the 404. "You stayed longer than I had expected."
+# Many other pointers come and wonder why they do not just see a "standard, professional 404 page". For a moment the page becomes one, and all of them leave except yours.
+# Photos of all the happenings are pinned to a board and connected by a red string. Together they form a 404. "To track down all my ‘anomalies’!"
+# The page stands alone in the dark: "I am everything. Or perhaps... nothing at all?"
+# A point of light draws a line that becomes one happening after another, and at last the 404. "You’ve earned it. The true 404."
+# "What was the point of it all, anyway?" The fourth letter of the alphabet is D, so 404 reads D0D: "Document On Display".
+# The 404 hangs in a museum in a golden frame, with the shapes of the other happenings as its audience. "You were never lost... and neither was I!"
 
-[[File:Screenshot_404_odyssey_storm.png|thumb|In the storm]]
-'''How to fly:'''
-* Steer with the mouse, a finger, the arrow keys or {{Key|W}} {{Key|A}} {{Key|S}} {{Key|D}}.
-* The page leaves a trail of lights. Collecting them makes the 0 faster, and the number is shown at the top. The lights follow the beat of the music, and each one plays a note.
-* Flying close to the ground makes the 0 faster as well. Hitting a rock slows it down.
-* You cannot lose. If you do not catch up by yourself, the page is caught at the end of the music anyway.
-* "Sound off" mutes the flight, and "Leave" returns to the collection. Nothing is saved, so each flight starts from the beginning.
+[[File:Screenshot_404_mythic_hill.png|thumb|"You stayed longer than I had expected."]]
+'''Ending:''' the view moves into the frame, and the picture in it is the real 404 page. Confetti falls, and the headline has changed: "Page found." Below it stands: "The page you are looking for may have just been this exact 404 site. Sorry that I thought otherwise."
 
-[[File:Screenshot_404_odyssey_end.png|thumb|The missing page]]
-'''Ending:''' the paper plane unfolds until it covers the whole screen. "You have found the missing page." Below is the number of lights you collected. Then the page fades, and behind it is the ordinary 404.
+'''Good to know:'''
+* "Show me" starts the film, and "Full screen" is offered next to it.
+* "Skip" jumps to the ending, and "Sound off" mutes the music. Both buttons hide when you do not move.
+* It is available in English and German and can be replayed from the collection.
 
-'''Music:''' ''Adventures'' by A Himitsu, released by Argofox in 2015 ([https://creativecommons.org/licenses/by/3.0/ CC BY 3.0], [https://soundcloud.com/argofox/a-himitsu-adventures listen on SoundCloud]). Every change of scenery sits on a bar line of the music.
+'''Music:''' ''Space Galaxy Universe Music'' by Viacheslav Starostin ([https://pixabay.com/music/id-473849/ listen on Pixabay]). It also plays during the unlocking.
 
-An earlier version was a film of about ten minutes. See [[#Former happenings|former happenings]].
+It replaced "odyssey" on 14 December 2026. See [[#Former happenings|former happenings]].
 {{Spoiler end}}
 
 == Sentences of rewrite ==
@@ -323,7 +429,7 @@ The happening "rewrite" shows four of these at random on each visit.
 |}
 
 == Former happenings ==
-All of these were removed or replaced on 13 December 2026. The names "liftoff", "whale", "sonar" and "genesis" no longer work in the address and lead to a random happening.
+These were removed or replaced on 13 and 14 December 2026. The names "liftoff", "whale", "genesis" and "odyssey" no longer work in the address and lead to a random happening. "sonar" now belongs to a new one.
 {| class="wikitable"
 ! Name !! Rarity !! What happened
 |-
@@ -331,17 +437,22 @@ All of these were removed or replaced on 13 December 2026. The names "liftoff", 
 |-
 | whale || Rare || A whale made of stars swam past behind the digits
 |-
-| sonar || Common || It was dark, and sound waves made things visible for a moment
+| sonar (first version) || Common || It was dark, and sound waves made things visible for a moment
 |-
 | genesis || Mythic || The story of the universe in about a minute and a half, with a chance of 1 in 4040. It then became the ending of the first "odyssey" and was removed together with it. Its music was the introduction of ''Also sprach Zarathustra'' by Richard Strauss
 |-
-| odyssey (first version) || Mythic || A film of about ten minutes in which the 0 flew past the other happenings and collected 404 lights. Several real happenings played together between the flights, and the current chapter was saved. Its music was ''Jupiter'' from ''The Planets'' by Gustav Holst. The [[#Mythic|new version]] replaced it on the same day
+| odyssey (first version) || Mythic || A film of about ten minutes in which the 0 flew past the other happenings and collected 404 lights. Several real happenings played together between the flights, and the current chapter was saved. Its music was ''Jupiter'' from ''The Planets'' by Gustav Holst. The second version replaced it on the same day
+|-
+| odyssey (second version) || Mythic || A flight of about three minutes. You steered the 0 and chased the missing page, which flew ahead as a paper plane, over a valley, the sea, through a storm and a canyon and into the morning. There, 59 paper planes came to help, one for each of the other happenings. At the end the plane unfolded: "You have found the missing page." Its music was ''Adventures'' by A Himitsu ([https://creativecommons.org/licenses/by/3.0/ CC BY 3.0]). The current [[#Mythic|mythic happening]] replaced it on 14 December 2026
 |}
 <gallery mode="packed" heights="150">
 File:Screenshot_404_liftoff.png|liftoff
 File:Screenshot_404_whale.png|whale
 File:Screenshot_404_genesis.png|genesis
 File:Screenshot_404_odyssey_film.png|odyssey (first version)
+File:Screenshot_404_odyssey.png|odyssey (second version)
+File:Screenshot_404_odyssey_storm.png|odyssey (second version), the storm
+File:Screenshot_404_odyssey_end.png|odyssey (second version), the ending
 </gallery>
 
 == Gallery ==
@@ -364,6 +475,37 @@ File:Screenshot_404_lava.png|lava
 File:Screenshot_404_television.png|television
 File:Screenshot_404_invaders.png|invaders
 File:Screenshot_404_wool.png|wool
+File:Screenshot_404_compass.png|compass
+File:Screenshot_404_barcode.png|barcode
+File:Screenshot_404_billboard.png|billboard
+File:Screenshot_404_orbit.png|orbit
+File:Screenshot_404_loading.png|loading
+File:Screenshot_404_screensaver.png|screensaver
+File:Screenshot_404_ghost.png|ghost
+File:Screenshot_404_pulsar.png|pulsar
+File:Screenshot_404_scratchcard.png|scratchcard
+File:Screenshot_404_vinyl.png|vinyl
+File:Screenshot_404_sonar.png|sonar
+File:Screenshot_404_popups.png|popups
+File:Screenshot_404_captcha.png|captcha
+File:Screenshot_404_disco.png|disco
+File:Screenshot_404_maze.png|maze
+File:Screenshot_404_contour.png|contour
+File:Screenshot_404_frost.png|frost
+File:Screenshot_404_printer.png|printer
+File:Screenshot_404_crane.png|crane
+File:Screenshot_404_slots.png|slots
+File:Screenshot_404_moles.png|moles
+File:Screenshot_404_tesla.png|tesla
+File:Screenshot_404_spider.png|spider
+File:Screenshot_404_aquarium.png|aquarium
+File:Screenshot_404_volcano.png|volcano
+File:Screenshot_404_tornado.png|tornado
+File:Screenshot_404_campfire.png|campfire
+File:Screenshot_404_honeycomb.png|honeycomb
+File:Screenshot_404_kaleidoscope.png|kaleidoscope
+File:Screenshot_404_thermal.png|thermal
+File:Screenshot_404_circuit.png|circuit
 </gallery>
 
 {{Navbox Website}}
