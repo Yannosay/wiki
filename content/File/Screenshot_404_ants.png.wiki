@@ -1,6 +1,6 @@
 {{File information
-| description = The happening "ants" on the [[404 page]]
-| source = https://yannosay.com/nowhere?happening=ants
+| description = The former happening "ants" on the [[404 page]], replaced on 14 December 2026
+| source = https://yannosay.com/nowhere
 | owner = Yannosay Productions
 }}
 [[Category:Screenshots]]

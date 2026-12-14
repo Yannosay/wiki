@@ -33,7 +33,7 @@ The chances apply when nothing is skipped. The legendary happenings are drawn se
 * Normally the digits stand still. You can only pick them up and throw them in happenings where they are visibly loose.
 * If something goes wrong, the plain page stays.
 * If your system asks for reduced motion, only the calm happenings "rewrite" and "dial" appear. The collection cannot be completed that way.
-* The digits floated for the first time on 18 November 2026. The first 32 happenings came with the relaunch on 12 December 2026, and 31 more followed on 13 December. Three were removed again on the same day, which made 60. On 14 December, 40 new ones were added and the mythic one was replaced, which makes 100.
+* The digits floated for the first time on 18 November 2026. The first 32 happenings came with the relaunch on 12 December 2026, and 31 more followed on 13 December. Three were removed again on the same day, which made 60. On 14 December, 40 new ones were added and the mythic one was replaced, which makes 100. On the same day, five were replaced by [[Happenings#Undertale and Deltarune|references to ''Undertale'' and ''Deltarune'']].
 
 {{Spoiler begin|How to see a certain happening}}
 Add <code>?happening=</code> and the name to any missing address, for example <code><nowiki>https://yannosay.com/nowhere?happening=dragon</nowiki></code>. All names are listed in [[Happenings]]. This does not work for the mythic one while it is locked.

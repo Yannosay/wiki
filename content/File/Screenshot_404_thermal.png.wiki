@@ -1,6 +1,6 @@
 {{File information
-| description = The happening "thermal" on the [[404 page]]
-| source = https://yannosay.com/nowhere?happening=thermal
+| description = The former happening "thermal" on the [[404 page]], replaced on 14 December 2026
+| source = https://yannosay.com/nowhere
 | owner = Yannosay Productions
 }}
 [[Category:Screenshots]]

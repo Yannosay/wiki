@@ -1,6 +1,6 @@
 {{DISPLAYTITLE:btw.txt}}
 {{Spoiler warning|This article says what is hidden in the file.}}
-'''btw.txt''' is a text file on [[yannosay.com]] at https://yannosay.com/btw.txt. At first it looks like a normal credits file, with the sections TEAM, SITE and THANKS. It thanks "Everyone who plays, reads, watches and breaks our stuff." It also credits the fonts of the website and the music of the [[Happenings#Mythic|mythic happening]].
+'''btw.txt''' is a text file on [[yannosay.com]] at https://yannosay.com/btw.txt. At first it looks like a normal credits file, with the sections TEAM, SITE and THANKS. It thanks "Everyone who plays, reads, watches and breaks our stuff." It also credits the fonts of the website and the music of the [[Happenings#Mythic|mythic happening]], and names Toby Fox for the sprites from [[Happenings#Undertale and Deltarune|''Undertale'' and ''Deltarune'']].
 
 The section PS is the official hint that the website has [[Secret pages|secret pages]]: "some pages are not linked anywhere, but they still exist."
 

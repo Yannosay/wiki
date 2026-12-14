@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "souls" on the [[404 page]]. The sprites are from ''Undertale'' and belong to Toby Fox. They are used as an unofficial fan reference, and their sources are listed in [https://yannosay.com/assets/images/happenings/parts/CREDITS.txt CREDITS.txt]
+| source = https://yannosay.com/nowhere?happening=souls
+| owner = Yannosay Productions, sprites from ''Undertale'' by Toby Fox
+}}
+[[Category:Screenshots]]

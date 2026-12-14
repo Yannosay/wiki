@@ -1,7 +1,7 @@
 {{Spoiler warning|This article describes all 100 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
 '''Happenings''' are the 100 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=dragon yannosay.com/nowhere?happening=dragon]. Only the [[#Mythic|mythic]] one has to be unlocked first.
 
-The website shows most of them under the same names. These differ: "scratchcard" is called Scratch card, "yoyo" Yo-yo, "leader" Film leader, "popups" Pop-ups, "contour" Contour map, "slots" Slot machine, "nighttrain" Night train, "lava" Lava lamp, "domino" Dominoes, "tesla" Tesla coil, "thermal" Thermal camera, "casefile" Crime report and "snowglobe" Snow globe.
+The website shows most of them under the same names. These differ: "scratchcard" is called Scratch card, "yoyo" Yo-yo, "leader" Film leader, "popups" Pop-ups, "contour" Contour map, "slots" Slot machine, "nighttrain" Night train, "lava" Lava lamp, "domino" Dominoes, "tesla" Tesla coil, "casefile" Crime report, "snowglobe" Snow globe, "souls" Seven souls, "susie" Snack, "sans" Bad time, "dog" Small white dog and "spamton" Special deal.
 
 In the tables, "Loose" means that the digits can be picked up and thrown.
 
@@ -60,9 +60,9 @@ Each has a chance of about 1.8 %.
 |-
 | [https://yannosay.com/nowhere?happening=lens lens] || The pointer becomes a magnifying glass. Tiny notes are [[#Notes of lens|hidden on the page]] || Search the page for them || No
 |-
-| [https://yannosay.com/nowhere?happening=ants ants] || Ants carry the last 4 away, bring it back upside down and put it right on the next trip || Click the 4 while they carry it to scare them off || No
+| [https://yannosay.com/nowhere?happening=dog dog] || A small white dog walks in, absorbs a digit and dances in its place. If nobody looks after it, it falls asleep. [[#Undertale and Deltarune|Undertale]] || Click the dog. It gives the digit back and drives away || No
 |-
-| [https://yannosay.com/nowhere?happening=compass compass] || The page is covered in compass needles, and all of them point at the pointer || Move the pointer, or click to make every needle spin || No
+| [https://yannosay.com/nowhere?happening=spamton spamton] || A salesman dances on the 0 and wants to sell you the digits. They all have a price. [[#Undertale and Deltarune|Deltarune]] || Click a digit to buy it, or click him for another price || No
 |-
 | [https://yannosay.com/nowhere?happening=barcode barcode] || The 404 is a barcode on a price tag. A red laser reads it, and a receipt is printed: "Your page ?.??", "Confusion tax 4.04" and "No returns." || Guide the laser with the pointer, or click a digit to scan it || No
 |-
@@ -100,7 +100,7 @@ Each has a chance of about 0.9 %.
 |-
 | [https://yannosay.com/nowhere?happening=torch torch] || Power cut. The pointer is a torch || Click to find the light switch. The light returns by itself after about 20 seconds || No
 |-
-| [https://yannosay.com/nowhere?happening=pendulum pendulum] || The digits hang on strings and knock into each other || Grab one and its string snaps || Yes
+| [https://yannosay.com/nowhere?happening=sans sans] || A skeleton stands on the 0. It has not seen the page either, and then it attacks with bones, with blasters and with the digits. [[#Undertale and Deltarune|Undertale]] || Move the red soul with the pointer, the arrow keys or WASD and dodge. You have 20 HP. Try to click the skeleton || No
 |-
 | [https://yannosay.com/nowhere?happening=snowfall snowfall] || It snows, and snow settles on the digits || Shake a digit to get rid of the snow || Yes
 |-
@@ -202,10 +202,22 @@ Each has a chance of about 0.4 %.
 |-
 | [https://yannosay.com/nowhere?happening=kaleidoscope kaleidoscope] || A kaleidoscope of coloured shapes and small 404s fills the page || Move the pointer sideways to turn it, or click a digit for other colours
 |-
-| [https://yannosay.com/nowhere?happening=thermal thermal] || The page through a thermal camera. The pointer leaves warmth behind, and the digits keep it longest || Warm the page up. The temperature is shown next to the pointer. Click for an extra patch of warmth
+| [https://yannosay.com/nowhere?happening=souls souls] || Seven souls fly into the 0 and turn the 404 into a [[#The seven souls|monster]]. [[#Undertale and Deltarune|Undertale]] || Click the souls that circle around it to set them free. A click on the monster only makes it laugh
 |-
-| [https://yannosay.com/nowhere?happening=circuit circuit] || The digits are golden chips on a green circuit board, and signals run along its traces || Click a digit to send a signal down every trace. The ends of traces near the pointer send signals back
+| [https://yannosay.com/nowhere?happening=susie susie] || Susie eats the 404 bite by bite, and Kris stands next to it. [[#Susie and Kris|More about them]]. [[#Undertale and Deltarune|Deltarune]] || Walk around as Kris with the arrow keys or WASD, and press Z to look at something. On a phone, tap where Kris should go
 |}
+
+=== The seven souls ===
+[[File:Screenshot_404_souls.png|thumb|The monster and the seven souls. Sprites from ''Undertale'' by Toby Fox]]
+The seven souls circle around the 404 faster and faster until they disappear in the 0. After a flash, the monster grows piece by piece: a television above the 0, tubes, green arms with thorns and claws, eyes in both 4s and a mouth in the 0. The eyes follow the pointer.
+
+The souls want to get out again. Each one that is set free takes a part of the monster with it, and after the seventh, the 404 is only a 404 again. A few seconds later it starts over.
+
+=== Susie and Kris ===
+[[File:Screenshot_404_susie.png|thumb|Susie at work. Sprites from ''Deltarune'' by Toby Fox]]
+Susie asks whether Kris is going to eat the 404, and does not wait for an answer. She takes one digit after the other, and every bite really removes that piece. When all three are gone, she needs a break. Then new digits fall down, and she is happy about it.
+
+Kris can walk across the whole page. Holding Shift makes Kris run. Looking at a digit describes it, with a different text for the 0 and for a digit that has been eaten already, and looking at Susie makes her say something. Without any input, Kris sits down after a while.
 
 === The cat ===
 The cat always lands on its feet: on a digit, a word, a button or the floor. A click pets it, and hearts appear. A digit that is put back in its place stays there until the cat comes by again. A fallen word returns when it is clicked.
@@ -428,8 +440,14 @@ The happening "rewrite" shows four of these at random on each visit.
 | made of pixels || aus Pixeln gemacht
 |}
 
+== Undertale and Deltarune ==
+[[File:Screenshot_404_sans.png|thumb|"sans". Sprites from ''Undertale'' by Toby Fox]]
+Five happenings refer to the games ''Undertale'' and ''Deltarune'' by Toby Fox: "souls", "sans" and "dog" to [https://undertale.com Undertale], "susie" and "spamton" to [https://deltarune.com Deltarune]. They were added on 14 December 2026 and use the original sprites with their original animations.
+
+The games, the characters and the sprites belong to Toby Fox. The happenings are unofficial fan references, and Yannosay Productions owns none of the sprites. Each of these happenings says so at the bottom of the page. The sources are listed in [https://yannosay.com/assets/images/happenings/parts/CREDITS.txt CREDITS.txt]: the [https://undertale.wiki Undertale Wiki], the [https://deltarune.wiki Deltarune Wiki], the engine [https://github.com/KristalTeam/Kristal Kristal] and the fan projects [https://github.com/joshay12/PhotoshopFlowey PhotoshopFlowey] and [https://github.com/ajan9038/omega-flowey omega-flowey].
+
 == Former happenings ==
-These were removed or replaced on 13 and 14 December 2026. The names "liftoff", "whale", "genesis" and "odyssey" no longer work in the address and lead to a random happening. "sonar" now belongs to a new one.
+These were removed or replaced on 13 and 14 December 2026. The names "liftoff", "whale", "genesis", "odyssey", "ants", "compass", "pendulum", "thermal" and "circuit" no longer work in the address and lead to a random happening. "sonar" now belongs to a new one.
 {| class="wikitable"
 ! Name !! Rarity !! What happened
 |-
@@ -444,6 +462,16 @@ These were removed or replaced on 13 and 14 December 2026. The names "liftoff", 
 | odyssey (first version) || Mythic || A film of about ten minutes in which the 0 flew past the other happenings and collected 404 lights. Several real happenings played together between the flights, and the current chapter was saved. Its music was ''Jupiter'' from ''The Planets'' by Gustav Holst. The second version replaced it on the same day
 |-
 | odyssey (second version) || Mythic || A flight of about three minutes. You steered the 0 and chased the missing page, which flew ahead as a paper plane, over a valley, the sea, through a storm and a canyon and into the morning. There, 59 paper planes came to help, one for each of the other happenings. At the end the plane unfolded: "You have found the missing page." Its music was ''Adventures'' by A Himitsu ([https://creativecommons.org/licenses/by/3.0/ CC BY 3.0]). The current [[#Mythic|mythic happening]] replaced it on 14 December 2026
+|-
+| ants || Common || Ants carried the last 4 away, brought it back upside down and put it right on the next trip. Replaced by "dog"
+|-
+| compass || Common || The page was covered in compass needles, and all of them pointed at the pointer. Replaced by "spamton"
+|-
+| pendulum || Uncommon || The digits hung on strings and knocked into each other. Replaced by "sans"
+|-
+| thermal || Rare || The page through a thermal camera. The pointer left warmth behind, and the digits kept it longest. Replaced by "souls"
+|-
+| circuit || Rare || The digits were golden chips on a green circuit board, and signals ran along its traces. Replaced by "susie"
 |}
 <gallery mode="packed" heights="150">
 File:Screenshot_404_liftoff.png|liftoff
@@ -453,6 +481,10 @@ File:Screenshot_404_odyssey_film.png|odyssey (first version)
 File:Screenshot_404_odyssey.png|odyssey (second version)
 File:Screenshot_404_odyssey_storm.png|odyssey (second version), the storm
 File:Screenshot_404_odyssey_end.png|odyssey (second version), the ending
+File:Screenshot_404_ants.png|ants
+File:Screenshot_404_compass.png|compass
+File:Screenshot_404_thermal.png|thermal
+File:Screenshot_404_circuit.png|circuit
 </gallery>
 
 == Gallery ==
@@ -461,7 +493,6 @@ File:Screenshot_404_shuffle.png|shuffle
 File:Screenshot_404_balloon.png|balloon
 File:Screenshot_404_watcher.png|watcher
 File:Screenshot_404_constellation.png|constellation
-File:Screenshot_404_ants.png|ants
 File:Screenshot_404_hands.png|hands
 File:Screenshot_404_snowfall.png|snowfall
 File:Screenshot_404_abduction.png|abduction
@@ -475,7 +506,6 @@ File:Screenshot_404_lava.png|lava
 File:Screenshot_404_television.png|television
 File:Screenshot_404_invaders.png|invaders
 File:Screenshot_404_wool.png|wool
-File:Screenshot_404_compass.png|compass
 File:Screenshot_404_barcode.png|barcode
 File:Screenshot_404_billboard.png|billboard
 File:Screenshot_404_orbit.png|orbit
@@ -504,8 +534,8 @@ File:Screenshot_404_tornado.png|tornado
 File:Screenshot_404_campfire.png|campfire
 File:Screenshot_404_honeycomb.png|honeycomb
 File:Screenshot_404_kaleidoscope.png|kaleidoscope
-File:Screenshot_404_thermal.png|thermal
-File:Screenshot_404_circuit.png|circuit
+File:Screenshot_404_dog.png|dog (''Undertale'', Toby Fox)
+File:Screenshot_404_spamton.png|spamton (''Deltarune'', Toby Fox)
 </gallery>
 
 {{Navbox Website}}
