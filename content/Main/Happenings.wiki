@@ -1,7 +1,7 @@
 {{Spoiler warning|This article describes all 100 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
 '''Happenings''' are the 100 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=dragon yannosay.com/nowhere?happening=dragon]. Only the [[#Mythic|mythic]] one has to be unlocked first.
 
-The website shows most of them under the same names. These differ: "scratchcard" is called Scratch card, "yoyo" Yo-yo, "leader" Film leader, "popups" Pop-ups, "contour" Contour map, "slots" Slot machine, "nighttrain" Night train, "lava" Lava lamp, "domino" Dominoes, "tesla" Tesla coil, "casefile" Crime report, "snowglobe" Snow globe, "souls" Seven souls, "susie" Snack, "sans" Bad time, "dog" Small white dog and "spamton" Special deal.
+The website shows most of them under the same names. These differ: "scratchcard" is called Scratch card, "yoyo" Yo-yo, "leader" Film leader, "popups" Pop-ups, "contour" Contour map, "slots" Slot machine, "nighttrain" Night train, "lava" Lava lamp, "domino" Dominoes, "tesla" Tesla coil, "casefile" Crime report, "snowglobe" Snow globe, "souls" Seven souls, "susie" Kick-off, "sans" Bad time, "dog" Small white dog and "spamton" Special deal.
 
 In the tables, "Loose" means that the digits can be picked up and thrown.
 
@@ -204,7 +204,7 @@ Each has a chance of about 0.4 %.
 |-
 | [https://yannosay.com/nowhere?happening=souls souls] || Seven souls fly into the 0 and turn the 404 into a [[#The seven souls|monster]]. [[#Undertale and Deltarune|Undertale]] || Click the souls that circle around it to set them free. A click on the monster only makes it laugh
 |-
-| [https://yannosay.com/nowhere?happening=susie susie] || Susie eats the 404 bite by bite, and Kris stands next to it. [[#Susie and Kris|More about them]]. [[#Undertale and Deltarune|Deltarune]] || Walk around as Kris with the arrow keys or WASD, and press Z to look at something. On a phone, tap where Kris should go
+| [https://yannosay.com/nowhere?happening=susie susie] || Susie kicks the 404 off the page digit by digit, and Kris stands next to it. [[#Susie and Kris|More about them]]. [[#Undertale and Deltarune|Deltarune]] || Walk around as Kris with the arrow keys or WASD, and press Z to look at something. On a phone, tap where Kris should go
 |}
 
 === The seven souls ===
@@ -214,10 +214,10 @@ The seven souls circle around the 404 faster and faster until they disappear in 
 The souls want to get out again. Each one that is set free takes a part of the monster with it, and after the seventh, the 404 is only a 404 again. A few seconds later it starts over.
 
 === Susie and Kris ===
-[[File:Screenshot_404_susie.png|thumb|Susie at work. Sprites from ''Deltarune'' by Toby Fox]]
-Susie asks whether Kris is going to eat the 404, and does not wait for an answer. She takes one digit after the other, and every bite really removes that piece. When all three are gone, she needs a break. Then new digits fall down, and she is happy about it.
+[[File:Screenshot_404_susie.png|thumb|Susie kicks the second 4 away. Sprites from ''Deltarune'' by Toby Fox]]
+Susie asks whether anybody is using the 404, and does not wait for an answer. She takes a run-up for every digit and kicks them off the page from right to left. The second 4 flies away in a high arc, the 0 hops and rolls off to the side, and the first 4 disappears in the distance with a flash. Then she laughs and takes a break until new digits fall down. In the first version, she ate the digits instead.
 
-Kris can walk across the whole page. Holding Shift makes Kris run. Looking at a digit describes it, with a different text for the 0 and for a digit that has been eaten already, and looking at Susie makes her say something. Without any input, Kris sits down after a while.
+Kris can walk across the whole page. Holding Shift makes Kris run. Looking at a digit describes it, with a different text for the 0 and for the empty spot of a digit that is gone, and looking at Susie makes her say something. The page does not explain the controls. Without any input, Kris sits down after a while.
 
 === The cat ===
 The cat always lands on its feet: on a digit, a word, a button or the floor. A click pets it, and hearts appear. A digit that is put back in its place stays there until the cat comes by again. A fallen word returns when it is clicked.
@@ -444,7 +444,7 @@ The happening "rewrite" shows four of these at random on each visit.
 [[File:Screenshot_404_sans.png|thumb|"sans". Sprites from ''Undertale'' by Toby Fox]]
 Five happenings refer to the games ''Undertale'' and ''Deltarune'' by Toby Fox: "souls", "sans" and "dog" to [https://undertale.com Undertale], "susie" and "spamton" to [https://deltarune.com Deltarune]. They were added on 14 December 2026 and use the original sprites with their original animations.
 
-The games, the characters and the sprites belong to Toby Fox. The happenings are unofficial fan references, and Yannosay Productions owns none of the sprites. Each of these happenings says so at the bottom of the page. The sources are listed in [https://yannosay.com/assets/images/happenings/parts/CREDITS.txt CREDITS.txt]: the [https://undertale.wiki Undertale Wiki], the [https://deltarune.wiki Deltarune Wiki], the engine [https://github.com/KristalTeam/Kristal Kristal] and the fan projects [https://github.com/joshay12/PhotoshopFlowey PhotoshopFlowey] and [https://github.com/ajan9038/omega-flowey omega-flowey].
+The games, the characters and the sprites belong to Toby Fox. The happenings are unofficial fan references, and Yannosay Productions owns none of the sprites. A small line at the bottom of the page says so in each of them. The sources are listed in [https://yannosay.com/assets/images/happenings/parts/CREDITS.txt CREDITS.txt]: the [https://undertale.wiki Undertale Wiki], the [https://deltarune.wiki Deltarune Wiki], the engine [https://github.com/KristalTeam/Kristal Kristal] and the fan projects [https://github.com/joshay12/PhotoshopFlowey PhotoshopFlowey] and [https://github.com/ajan9038/omega-flowey omega-flowey].
 
 == Former happenings ==
 These were removed or replaced on 13 and 14 December 2026. The names "liftoff", "whale", "genesis", "odyssey", "ants", "compass", "pendulum", "thermal" and "circuit" no longer work in the address and lead to a random happening. "sonar" now belongs to a new one.
