@@ -64,6 +64,8 @@ This '''timeline''' lists public events in the history of [[Yannosay Productions
 | 13 December || The article "[[The new website is here]]", 31 more [[Happenings|happenings]], three of which were removed again, which made 60, a page that collects them, and a new [[Website settings#Dynamic Cursor|dynamic cursor]] on [[yannosay.com]]
 |-
 | 14 December || 40 more [[Happenings|happenings]] and a new mythic one, which makes 100. Five older ones were replaced by [[Happenings#Undertale and Deltarune|references to ''Undertale'' and ''Deltarune'']]
+|-
+| 15 December || Four of the fan references and other [[Happenings|happenings]] are replaced, among them by an AI chat, an update dialog and a paywall. The mythic happening gets an [[Happenings#After the mythic one|ending]], and [[Secret pages#/moon|/moon]] opens
 |}
 
 == See also ==

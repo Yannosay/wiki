@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "sketch" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=sketch
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]

@@ -1,11 +1,11 @@
 {{DISPLAYTITLE:btw.txt}}
 {{Spoiler warning|This article says what is hidden in the file.}}
-'''btw.txt''' is a text file on [[yannosay.com]] at https://yannosay.com/btw.txt. At first it looks like a normal credits file, with the sections TEAM, SITE and THANKS. It thanks "Everyone who plays, reads, watches and breaks our stuff." It also credits the fonts of the website and the music of the [[Happenings#Mythic|mythic happening]], and names Toby Fox for the sprites from [[Happenings#Undertale and Deltarune|''Undertale'' and ''Deltarune'']].
+'''btw.txt''' is a text file on [[yannosay.com]] at https://yannosay.com/btw.txt. At first it looks like a normal credits file, with the sections TEAM, SITE and THANKS. It thanks "Everyone who plays, reads, watches and breaks our stuff." It also credits the fonts of the website and the music of the [[Happenings#Mythic|mythic happening]], and names Toby Fox for the sprites from [[Happenings#Undertale and Deltarune|''Deltarune'']].
 
 The section PS is the official hint that the website has [[Secret pages|secret pages]]: "some pages are not linked anywhere, but they still exist."
 
 {{Spoiler begin|What comes after the PS}}
-A very long empty stretch follows. At the end is a list of all secret pages under the line "SPOILERS (you scrolled. ok.)". Near its end, it says that something happens on every [[404 page]], that "one visit in 404 is worth it", and how to see the [[Happenings#Legendary|dragon]] without waiting. The last entry is [[Happenings#The collection|/happenings]]: "all of them in one place. one is locked. no, the address trick does not work for that one."
+A very long empty stretch follows. At the end is a list of all secret pages under the line "SPOILERS (you scrolled. ok.)". Near its end, it says that something happens on every [[404 page]], that "one visit in 404 is worth it", and how to see the [[Happenings#Legendary|dragon]] without waiting. Then comes [[Happenings#The collection|/happenings]]: "all of them in one place. one is locked. no, the address trick does not work for that one." The last two entries are [[Happenings#After the mythic one|/found]], "the very end", which opens only once, and the moon on the main page, which leads to [[Secret pages#/moon|/moon]] "once in a while".
 {{Spoiler end}}
 
 The old address /humans.txt leads to the same file.

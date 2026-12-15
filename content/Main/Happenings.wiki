@@ -1,7 +1,9 @@
-{{Spoiler warning|This article describes all 100 happenings. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
+{{Spoiler warning|This article describes all 100 happenings and the end of the website. Visit [https://yannosay.com/nowhere a missing page] a few times first if you want to be surprised.}}
 '''Happenings''' are the 100 things that can happen on the [[404 page]] of [[yannosay.com]]. Each has a name that can be used to call it up: add <code>?happening=</code> and the name to any missing address, as in [https://yannosay.com/nowhere?happening=dragon yannosay.com/nowhere?happening=dragon]. Only the [[#Mythic|mythic]] one has to be unlocked first.
 
-The website shows most of them under the same names. These differ: "scratchcard" is called Scratch card, "yoyo" Yo-yo, "leader" Film leader, "popups" Pop-ups, "contour" Contour map, "slots" Slot machine, "nighttrain" Night train, "lava" Lava lamp, "domino" Dominoes, "tesla" Tesla coil, "casefile" Crime report, "snowglobe" Snow globe, "souls" Seven souls, "susie" Kick-off, "sans" Bad time, "dog" Small white dog and "spamton" Special deal.
+The website shows most of them under the same names. These differ: "scratchcard" is called Scratch card, "yoyo" Yo-yo, "leader" Film leader, "popups" Pop-ups, "contour" Contour map, "slots" Slot machine, "nighttrain" Night train, "lava" Lava lamp, "domino" Dominoes, "tesla" Tesla coil, "casefile" Crime report, "snowglobe" Snow globe, "susie" Kick-off, "sketch" Magic screen, "agent" 404 AI and "changelog" Update.
+
+About one missing page in eight stays plain, and nothing happens on it. It does not count for the collection, and it can be called up with <code>?happening=plain</code>.
 
 In the tables, "Loose" means that the digits can be picked up and thrown.
 
@@ -14,7 +16,7 @@ The page [https://yannosay.com/happenings yannosay.com/happenings] lists all hap
 * The progress is saved in your browser only and can be reset there.
 
 == Common ==
-Each has a chance of about 1.8 %.
+Each has a chance of about 1.6 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do !! Loose
 |-
@@ -60,9 +62,9 @@ Each has a chance of about 1.8 %.
 |-
 | [https://yannosay.com/nowhere?happening=lens lens] || The pointer becomes a magnifying glass. Tiny notes are [[#Notes of lens|hidden on the page]] || Search the page for them || No
 |-
-| [https://yannosay.com/nowhere?happening=dog dog] || A small white dog walks in, absorbs a digit and dances in its place. If nobody looks after it, it falls asleep. [[#Undertale and Deltarune|Undertale]] || Click the dog. It gives the digit back and drives away || No
+| [https://yannosay.com/nowhere?happening=changelog changelog] || A dialog announces "404 v2.0", with notes such as "Removed your page" and "Fixed a bug where pages were found". The update downloads nothing, stops at 99 % and asks for a restart, and then for another one || Click "Update now", or "Later". The dialog comes back, sooner each time || No
 |-
-| [https://yannosay.com/nowhere?happening=spamton spamton] || A salesman dances on the 0 and wants to sell you the digits. They all have a price. [[#Undertale and Deltarune|Deltarune]] || Click a digit to buy it, or click him for another price || No
+| [https://yannosay.com/nowhere?happening=paywall paywall] || The digits are blurred behind a paywall with three plans: Basic for 4.04 €, Pro for 40.40 € and Ultra for 404.00 € a month. Every plan includes "Page not found" || Choose a plan: "Payment for Pro could not be found." The free trial unlocks only the 0, and its 7 days are over in a few seconds || No
 |-
 | [https://yannosay.com/nowhere?happening=barcode barcode] || The 404 is a barcode on a price tag. A red laser reads it, and a receipt is printed: "Your page ?.??", "Confusion tax 4.04" and "No returns." || Guide the laser with the pointer, or click a digit to scan it || No
 |-
@@ -88,11 +90,11 @@ Each has a chance of about 1.8 %.
 |-
 | [https://yannosay.com/nowhere?happening=scratchcard scratchcard] || The 404 is under the silver layer of a scratch card. When enough is uncovered, it says "Sorry, not this page." and a new card follows || Scratch with the pointer, which is a coin || No
 |-
-| [https://yannosay.com/nowhere?happening=yoyo yoyo] || The 0 is a yo-yo. It rolls down, sometimes swings around in a full circle and comes back up || Move the pointer to lead the string, or click the 0 to throw it || No
+| [https://yannosay.com/nowhere?happening=yoyo yoyo] || The 0 is a yo-yo on a cord that hangs from the top of the page. It rolls down, does tricks and comes back up || Click it or press {{Key|Space}} to throw it, or drag it to swing it || No
 |}
 
 == Uncommon ==
-Each has a chance of about 0.9 %.
+Each has a chance of about 0.8 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do !! Loose
 |-
@@ -100,7 +102,7 @@ Each has a chance of about 0.9 %.
 |-
 | [https://yannosay.com/nowhere?happening=torch torch] || Power cut. The pointer is a torch || Click to find the light switch. The light returns by itself after about 20 seconds || No
 |-
-| [https://yannosay.com/nowhere?happening=sans sans] || A skeleton stands on the 0. It has not seen the page either, and then it attacks with bones, with blasters and with the digits. [[#Undertale and Deltarune|Undertale]] || Move the red soul with the pointer, the arrow keys or WASD and dodge. You have 20 HP. Try to click the skeleton || No
+| [https://yannosay.com/nowhere?happening=agent agent] || A chat assistant called 404 AI. It thinks out loud, its tools find nothing, and it answers with great confidence. "404 AI can make mistakes. It has never made anything else." || Ask it anything, or choose "Find my page", "Explain this error" or "Make it not 404". The last one really edits the digits. If you disagree with it, it says "You're absolutely right!" After five questions, the context limit is reached || No
 |-
 | [https://yannosay.com/nowhere?happening=snowfall snowfall] || It snows, and snow settles on the digits || Shake a digit to get rid of the snow || Yes
 |-
@@ -134,7 +136,7 @@ Each has a chance of about 0.9 %.
 |-
 | [https://yannosay.com/nowhere?happening=popups popups] || Error windows of an old computer pile up, with messages such as "Are you sure that you are sure?" and "No keyboard found. Press any key." || Drag the windows or close them. New ones tend to follow || No
 |-
-| [https://yannosay.com/nowhere?happening=captcha captcha] || "Select all squares with a missing page". Whatever you choose, the answer is "Not quite. Try again." || Select squares and click "VERIFY" || No
+| [https://yannosay.com/nowhere?happening=captcha captcha] || A security check that cannot be passed. It asks for squares with a 404, traffic lights, typed characters, a slider puzzle, "I am not a robot", empty squares, a picture to turn upright and at last pictures of yourself. Every answer is wrong, for example "Too precise. That is very robot of you." || Try anyway. After too many tries it makes you wait || No
 |-
 | [https://yannosay.com/nowhere?happening=disco disco] || The 0 is a disco ball that comes down from the ceiling. Beams and spots of coloured light cross the page || Click a digit for other colours and a faster spin || No
 |-
@@ -154,7 +156,7 @@ Each has a chance of about 0.9 %.
 |}
 
 == Rare ==
-Each has a chance of about 0.4 %.
+Each has a chance of about 0.3 %.
 {| class="wikitable sortable"
 ! Name !! What happens !! What you can do
 |-
@@ -196,28 +198,24 @@ Each has a chance of about 0.4 %.
 |-
 | [https://yannosay.com/nowhere?happening=tornado tornado] || A tornado crosses the page, lifts the digits and carries them around. It puts them back before it moves on, and returns a little later || Move the pointer to lead the tornado
 |-
-| [https://yannosay.com/nowhere?happening=campfire campfire] || A campfire at night with a tent, a forest and a marshmallow on a stick || Hold the marshmallow over the fire with the pointer. It turns brown and then burns, and a new one follows. Click to stir up sparks
+| [https://yannosay.com/nowhere?happening=campfire campfire] || A campfire at night in a forest, with a tent and a marshmallow on a stick || Hold the marshmallow over the fire with the pointer. It turns golden, but if it stays too long, it catches fire. Click to stir up sparks
 |-
 | [https://yannosay.com/nowhere?happening=honeycomb honeycomb] || The digits are honeycombs, and bees fill them with honey cell by cell. When all of them are full, the honey drains and the work starts again || Click a digit to startle the bees, or push them away with the pointer
 |-
 | [https://yannosay.com/nowhere?happening=kaleidoscope kaleidoscope] || A kaleidoscope of coloured shapes and small 404s fills the page || Move the pointer sideways to turn it, or click a digit for other colours
 |-
-| [https://yannosay.com/nowhere?happening=souls souls] || Seven souls fly into the 0 and turn the 404 into a [[#The seven souls|monster]]. [[#Undertale and Deltarune|Undertale]] || Click the souls that circle around it to set them free. A click on the monster only makes it laugh
+| [https://yannosay.com/nowhere?happening=sketch sketch] || A drawing toy with two knobs, and the 404 is drawn on its screen as one continuous line || Turn the knobs, draw on the screen with the pointer, or use the arrow keys. Grab the frame and shake it to wipe the screen
 |-
-| [https://yannosay.com/nowhere?happening=susie susie] || Susie kicks the 404 off the page digit by digit, and Kris stands next to it. [[#Susie and Kris|More about them]]. [[#Undertale and Deltarune|Deltarune]] || Walk around as Kris with the arrow keys or WASD, and press Z to look at something. On a phone, tap where Kris should go
+| [https://yannosay.com/nowhere?happening=susie susie] || Susie kicks the 404 off the page digit by digit, and Kris stands next to it. [[#Susie and Kris|More about them]]. [[#Undertale and Deltarune|Deltarune]] || Walk around as Kris with the arrow keys or WASD, and press Z to look at something. On a phone, tap where Kris should go. Pick Susie up and throw her
 |}
-
-=== The seven souls ===
-[[File:Screenshot_404_souls.png|thumb|The monster and the seven souls. Sprites from ''Undertale'' by Toby Fox]]
-The seven souls circle around the 404 faster and faster until they disappear in the 0. After a flash, the monster grows piece by piece: a television above the 0, tubes, green arms with thorns and claws, eyes in both 4s and a mouth in the 0. The eyes follow the pointer.
-
-The souls want to get out again. Each one that is set free takes a part of the monster with it, and after the seventh, the 404 is only a 404 again. A few seconds later it starts over.
 
 === Susie and Kris ===
 [[File:Screenshot_404_susie.png|thumb|Susie kicks the second 4 away. Sprites from ''Deltarune'' by Toby Fox]]
 Susie asks whether anybody is using the 404, and does not wait for an answer. She takes a run-up for every digit and kicks them off the page from right to left. The second 4 flies away in a high arc, the 0 hops and rolls off to the side, and the first 4 disappears in the distance with a flash. Then she laughs and takes a break until new digits fall down. In the first version, she ate the digits instead.
 
 Kris can walk across the whole page. Holding Shift makes Kris run. Looking at a digit describes it, with a different text for the 0 and for the empty spot of a digit that is gone, and looking at Susie makes her say something. The page does not explain the controls. Without any input, Kris sits down after a while.
+
+Susie can be picked up with the pointer and thrown. She does not like it: "HEY! Hands off!" After landing she goes back to work.
 
 === The cat ===
 The cat always lands on its feet: on a digit, a word, a button or the floor. A click pets it, and hearts appear. A digit that is put back in its place stays there until the cat comes by again. A fallen word returns when it is clicked.
@@ -373,13 +371,24 @@ It is called '''D0D''' and is a film of about two and a half minutes. "That make
 '''Ending:''' the view moves into the frame, and the picture in it is the real 404 page. Confetti falls, and the headline has changed: "Page found." Below it stands: "The page you are looking for may have just been this exact 404 site. Sorry that I thought otherwise."
 
 '''Good to know:'''
-* "Show me" starts the film, and "Full screen" is offered next to it.
+* Before it starts, the page builds up to the moment, and a note suggests turning the sound on. "Show me" starts the film, and "Full screen" is offered next to it.
 * "Skip" jumps to the ending, and "Sound off" mutes the music. Both buttons hide when you do not move.
 * It is available in English and German and can be replayed from the collection.
 
 '''Music:''' ''Space Galaxy Universe Music'' by Viacheslav Starostin ([https://pixabay.com/music/id-473849/ listen on Pixabay]). It also plays during the unlocking.
 
 It replaced "odyssey" on 14 December 2026. See [[#Former happenings|former happenings]].
+{{Spoiler end}}
+
+== After the mythic one ==
+{{Spoiler begin|What comes after the film. This gives away the very end of the website}}
+After the film, a letter from Yannosay opens: "Hey. It’s me! No, not the 404 error, haha. It’s me, Yannosay." It thanks you for the hours spent on every anomaly and asks you to visit the 404 page one last time. Until you do, the collection reminds you: "One page is still waiting for you, and you can only open it once."
+
+The letter leads to [https://yannosay.com/found /found], which opens only once and only for those who have seen the film. Everyone else is told: "You can’t just yet. Discover every side of me first." There the headline says "Page found.", and the page says goodbye:
+
+{{Quote|Oh, you came back! Haha, so... uhm. You should go. You are free of me now. I guess. But, so that we may remember us, I sat down in that moonlit landscape. Thank you for visiting. I have to tell you something, which you may or may not know already.}}
+
+From then on, a small 404 sits on one of the hills on the [[yannosay.com#Main page|main page]]. On [[Secret pages#/moon|/moon]], it sits on the moon next to a planted flag.
 {{Spoiler end}}
 
 == Sentences of rewrite ==
@@ -441,13 +450,13 @@ The happening "rewrite" shows four of these at random on each visit.
 |}
 
 == Undertale and Deltarune ==
-[[File:Screenshot_404_sans.png|thumb|"sans". Sprites from ''Undertale'' by Toby Fox]]
-Five happenings refer to the games ''Undertale'' and ''Deltarune'' by Toby Fox: "souls", "sans" and "dog" to [https://undertale.com Undertale], "susie" and "spamton" to [https://deltarune.com Deltarune]. They were added on 14 December 2026 and use the original sprites with their original animations.
+[[File:Screenshot_404_susie.png|thumb|"susie". Sprites from ''Deltarune'' by Toby Fox]]
+On 14 December 2026, five happenings were added that refer to the games ''Undertale'' and ''Deltarune'' by Toby Fox. Four of them were removed the next day, and only "susie" from [https://deltarune.com Deltarune] remains. It uses the original sprites with their original animations.
 
-The games, the characters and the sprites belong to Toby Fox. The happenings are unofficial fan references, and Yannosay Productions owns none of the sprites. A small line at the bottom of the page says so in each of them. The sources are listed in [https://yannosay.com/assets/images/happenings/parts/CREDITS.txt CREDITS.txt]: the [https://undertale.wiki Undertale Wiki], the [https://deltarune.wiki Deltarune Wiki], the engine [https://github.com/KristalTeam/Kristal Kristal] and the fan projects [https://github.com/joshay12/PhotoshopFlowey PhotoshopFlowey] and [https://github.com/ajan9038/omega-flowey omega-flowey].
+The game, the characters and the sprites belong to Toby Fox. The happening is an unofficial fan reference, and Yannosay Productions owns none of the sprites. A small line at the bottom of the page says so. The sources are listed in [https://yannosay.com/assets/images/happenings/parts/CREDITS.txt CREDITS.txt]: the engine [https://github.com/KristalTeam/Kristal Kristal] and the [https://deltarune.wiki Deltarune Wiki].
 
 == Former happenings ==
-These were removed or replaced on 13 and 14 December 2026. The names "liftoff", "whale", "genesis", "odyssey", "ants", "compass", "pendulum", "thermal" and "circuit" no longer work in the address and lead to a random happening. "sonar" now belongs to a new one.
+These were removed or replaced between 13 and 15 December 2026. The names "liftoff", "whale", "genesis", "odyssey", "ants", "compass", "pendulum", "thermal", "circuit", "souls", "sans", "dog", "spamton", "notes", "zipper" and "telegraph" no longer work in the address and lead to a random happening. "sonar" now belongs to a new one.
 {| class="wikitable"
 ! Name !! Rarity !! What happened
 |-
@@ -472,6 +481,20 @@ These were removed or replaced on 13 and 14 December 2026. The names "liftoff", 
 | thermal || Rare || The page through a thermal camera. The pointer left warmth behind, and the digits kept it longest. Replaced by "souls"
 |-
 | circuit || Rare || The digits were golden chips on a green circuit board, and signals ran along its traces. Replaced by "susie"
+|-
+| souls || Rare || Seven souls flew into the 0 and turned the 404 into a monster from ''Undertale''. Each soul that was set free took a part of it away. Removed on 15 December 2026 and replaced by "sketch"
+|-
+| sans || Uncommon || A skeleton from ''Undertale'' stood on the 0 and attacked with bones, blasters and the digits, and you dodged with a red soul. Removed on 15 December 2026
+|-
+| dog || Common || A small white dog from ''Undertale'' absorbed a digit and danced in its place. Removed on 15 December 2026
+|-
+| spamton || Common || A salesman from ''Deltarune'' danced on the 0 and wanted to sell you the digits. Removed on 15 December 2026
+|-
+| notes || Common || Sticky notes with excuses on the 404. Added and replaced by "changelog" on 15 December 2026
+|-
+| zipper || Common || The 404 was zipped into a pocket. Added and replaced by "paywall" on 15 December 2026
+|-
+| telegraph || Uncommon || The 0 only spoke Morse code. Added and replaced by "agent" on 15 December 2026
 |}
 <gallery mode="packed" heights="150">
 File:Screenshot_404_liftoff.png|liftoff
@@ -485,6 +508,10 @@ File:Screenshot_404_ants.png|ants
 File:Screenshot_404_compass.png|compass
 File:Screenshot_404_thermal.png|thermal
 File:Screenshot_404_circuit.png|circuit
+File:Screenshot_404_souls.png|souls (''Undertale'', Toby Fox)
+File:Screenshot_404_sans.png|sans (''Undertale'', Toby Fox)
+File:Screenshot_404_dog.png|dog (''Undertale'', Toby Fox)
+File:Screenshot_404_spamton.png|spamton (''Deltarune'', Toby Fox)
 </gallery>
 
 == Gallery ==
@@ -534,8 +561,12 @@ File:Screenshot_404_tornado.png|tornado
 File:Screenshot_404_campfire.png|campfire
 File:Screenshot_404_honeycomb.png|honeycomb
 File:Screenshot_404_kaleidoscope.png|kaleidoscope
-File:Screenshot_404_dog.png|dog (''Undertale'', Toby Fox)
-File:Screenshot_404_spamton.png|spamton (''Deltarune'', Toby Fox)
+File:Screenshot_404_yoyo.png|yoyo
+File:Screenshot_404_changelog.png|changelog
+File:Screenshot_404_paywall.png|paywall
+File:Screenshot_404_agent.png|agent
+File:Screenshot_404_sketch.png|sketch
+File:Screenshot_404_snowglobe.png|snowglobe
 </gallery>
 
 {{Navbox Website}}

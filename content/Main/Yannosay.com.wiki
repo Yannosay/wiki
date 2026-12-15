@@ -15,7 +15,15 @@
 
 == Pages ==
 === Main page ===
-The opening screen shows the wordmark over a night landscape with twinkling stars, a shooting star, a crescent moon and mountain ridges. The layers move at different speeds when you scroll. Below it are the current projects, an index of the studio and the latest news.
+The opening screen shows the wordmark over a night landscape with twinkling stars, a shooting star, a crescent moon and mountain ridges. The layers move at different speeds when you scroll. On the first visit, the crescent in the logo lights up with a lens flare. Below are the current projects, an index of the studio and the latest news.
+
+{{Spoiler begin|Small secrets on the main page}}
+* Typing "yannosay" on the keyboard makes the logo flare again.
+* Clicking the moon moves it to its next phase, up to the full moon and back. Once in a while, the click leads to [[Secret pages#/moon|/moon]] instead.
+* Between 3 and 4 o'clock at night, the moon says something when the pointer rests on it.
+* Very rarely, a road sign with "404" stands in the landscape. Those who have seen the [[Happenings#After the mythic one|end of the happenings]] find a small 404 sitting on one of the hills.
+* The browser console holds a small postcard with a riddle.
+{{Spoiler end}}
 
 === Explore ===
 Cards in two groups lead straight to the products. A card shows only a logo. Resting the mouse on it moves the logo up and fades in a tagline and a description.
@@ -55,7 +63,7 @@ File:Screenshot_Website_about.png|About
 </gallery>
 
 == Earlier versions ==
-The news page was added on 31 May 2026. The redesign began on 7 November 2026 with a new About page. [[SOREDA]] and [[Pretupid]] joined on 17 November 2026, when the sections Movies and Illustrations were dropped. On 13 December 2026, Explore lost its group "Coding" with the cards for GitHub and npm. On 14 December 2026, the bullet points under the projects on the main page were removed, and so were three boxes on the Games page about [[Yannosay Productions#Approach|how the studio makes games]].
+The news page was added on 31 May 2026. The redesign began on 7 November 2026 with a new About page. [[SOREDA]] and [[Pretupid]] joined on 17 November 2026, when the sections Movies and Illustrations were dropped. On 13 December 2026, Explore lost its group "Coding" with the cards for GitHub and npm. On 14 December 2026, the bullet points under the projects on the main page were removed, and so were three boxes on the Games page about [[Yannosay Productions#Approach|how the studio makes games]]. On 15 December 2026, the Discord icon was removed from the header. Discord is still linked in the menu and the footer.
 
 == References ==
 <references />

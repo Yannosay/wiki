@@ -1,0 +1,6 @@
+{{File information
+| description = The happening "paywall" on the [[404 page]]
+| source = https://yannosay.com/nowhere?happening=paywall
+| owner = Yannosay Productions
+}}
+[[Category:Screenshots]]
